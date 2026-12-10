@@ -1,0 +1,58 @@
+[
+  {
+    "id": "F01",
+    "text": "In the 12-week pilot, a text reminder two days before the appointment cut missed appointments from 18.6% to 14.0%: 4.6 percentage points fewer (95% interval 2.5 to 6.6), over 5,012 randomised appointments."
+  },
+  {
+    "id": "F02",
+    "text": "At the pilot's effect, reminders for the whole cluster would cost about SAR 31 per extra attended visit (SAR 21 to 56 across the interval), against finance's ceiling of SAR 60."
+  },
+  {
+    "id": "F03",
+    "text": "The effect held in five of six clinics (3.2 to 7.6 points); in Dermatology it was 0.3 points (301 appointments, interval -8.1 to 8.8)."
+  },
+  {
+    "id": "F04",
+    "text": "Missed appointments rise with booking lead time: 11.4% for appointments booked under 7 days ahead, 27.4% for those booked over 30 days ahead (2025)."
+  },
+  {
+    "id": "F05",
+    "text": "11.9% of 2025 appointments had no registered mobile number; these patients missed 24.0% of appointments, and 31.4% of appointments for patients aged 60 or over had no mobile. The pilot could not include them."
+  },
+  {
+    "id": "F06",
+    "text": "Reminders sent on a Thursday cut missed appointments by 5.9 points (323 appointments)."
+  },
+  {
+    "id": "F07",
+    "text": "Patients who replied 'confirm' to the reminder missed only 3.0% of appointments."
+  },
+  {
+    "id": "F08",
+    "text": "The average wait in the clinic lobby was 34 minutes (2025 patient-flow audit)."
+  },
+  {
+    "id": "F09",
+    "text": "In Wadi Al-Ghaf, 2 of 7 pilot appointments were missed."
+  },
+  {
+    "id": "F10",
+    "text": "The effect was 6.2 points in weeks 1 to 4 and 1.9 points in weeks 9 to 12 (interval -1.7 to 5.5)."
+  },
+  {
+    "id": "F11",
+    "text": "In 2025 the six clinics recorded 30,000 appointments and 5,901 were missed (19.7%)."
+  },
+  {
+    "id": "F12",
+    "text": "In a patient survey, 81% said they would like reminders (420 answers, 9% response rate)."
+  },
+  {
+    "id": "F13",
+    "text": "Reminded patients cancelled ahead 6.1% of the time against 2.1% without a reminder; 62% of slots cancelled ahead were given to another patient."
+  },
+  {
+    "id": "F14",
+    "text": "An intern's model predicts who will miss an appointment (area under the curve 0.71)."
+  }
+]

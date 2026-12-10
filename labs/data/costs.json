@@ -1,0 +1,9 @@
+{
+  "annual_appointments": 540000,
+  "platform_fee_sar_per_year": 640000,
+  "sms_cost_sar": 0.07,
+  "messages_per_appointment": 1,
+  "call_cost_sar": 4.5,
+  "threshold_sar_per_extra_visit": 60,
+  "note": "Synthetic figures agreed with the cluster's finance department for this exercise."
+}

@@ -1,0 +1,21 @@
+{
+  "lead": [
+    "title states the finding with both rates",
+    "bands in order of days",
+    "one coral bar, the rest grey",
+    "legend removed: the axis already names the bands",
+    "axis titles in words"
+  ],
+  "monthly": [
+    "one cluster line instead of six clinics",
+    "title says the year was steady",
+    "y axis from zero so small wiggles look small",
+    "months by name"
+  ],
+  "mobile": [
+    "shares instead of counts",
+    "the 75 or over bar highlighted",
+    "legend removed",
+    "title states the finding"
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "100": {
+    "without": 19,
+    "with": 14,
+    "fewer": 5,
+    "fewer_lo": 3,
+    "fewer_hi": 7
+  },
+  "1000": {
+    "without": 186,
+    "with": 140,
+    "fewer": 46,
+    "fewer_lo": 25,
+    "fewer_hi": 66
+  }
+}

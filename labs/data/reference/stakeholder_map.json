@@ -1,0 +1,26 @@
+[
+  {
+    "name": "Chief Executive",
+    "knows": "misses are a problem; not the pilot's numbers",
+    "needs": "a yes or no she can defend to the board, with the cost",
+    "challenge": "Why not wait for a national platform?"
+  },
+  {
+    "name": "Operations Director",
+    "knows": "the clinics and the pilot from the inside",
+    "needs": "a rollout plan the clerks can carry",
+    "challenge": "What happens to slots freed at short notice?"
+  },
+  {
+    "name": "Finance Director",
+    "knows": "the budget and the ceiling of SAR 60 per extra visit",
+    "needs": "the cost per extra attended visit, and how sure we are",
+    "challenge": "Will the effect last after the first months?"
+  },
+  {
+    "name": "Patient Experience Lead",
+    "knows": "complaints from older patients",
+    "needs": "assurance that nobody is left worse off",
+    "challenge": "What about patients without a mobile number?"
+  }
+]

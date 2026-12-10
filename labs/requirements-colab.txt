@@ -1,0 +1,2 @@
+# Colab already ships numpy and pandas.
+altair>=5.4

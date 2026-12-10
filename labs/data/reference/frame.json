@@ -1,0 +1,20 @@
+{
+  "decision_maker": "The Chief Executive, with the executive committee",
+  "decision": "Should the cluster buy the text-reminder platform for every outpatient clinic this year?",
+  "options": [
+    "Roll out reminders to every clinic, in two phases",
+    "Remind only appointments booked over 30 days ahead",
+    "Extend the pilot for another 12 weeks before deciding",
+    "Do nothing: keep the current process"
+  ],
+  "criteria": [
+    "Cost per extra attended visit under SAR 60 (finance)",
+    "Missed-appointment rate falls by at least 2 points (operations)",
+    "No group of patients is worse served than today (patient experience)"
+  ],
+  "would_change": [
+    "An effect below 2.4 points would breach the cost ceiling",
+    "Evidence that patients without a mobile miss more appointments once others are reminded",
+    "A national platform available to the cluster within the year at no cost"
+  ]
+}

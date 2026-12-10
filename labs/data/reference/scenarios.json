@@ -1,0 +1,17 @@
+[
+  {
+    "scenario": "The pilot's effect",
+    "effect_pp": 4.6,
+    "sar_per_visit": 31
+  },
+  {
+    "scenario": "Low end of the interval",
+    "effect_pp": 2.5,
+    "sar_per_visit": 56
+  },
+  {
+    "scenario": "Weeks 9 to 12 only",
+    "effect_pp": 1.9,
+    "sar_per_visit": 76
+  }
+]

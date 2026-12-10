@@ -1,0 +1,42 @@
+[
+  {
+    "id": "C1",
+    "who": "Finance Director",
+    "q": "How sure are you the effect is not just luck?"
+  },
+  {
+    "id": "C2",
+    "who": "Finance Director",
+    "q": "What if the effect is half what the pilot showed?"
+  },
+  {
+    "id": "C3",
+    "who": "Patient Experience Lead",
+    "q": "What happens to the patients who have no mobile?"
+  },
+  {
+    "id": "C4",
+    "who": "Operations Director",
+    "q": "Dermatology saw nothing. Should we leave it out?"
+  },
+  {
+    "id": "C5",
+    "who": "Chief Executive",
+    "q": "Will this reduce emergency admissions?"
+  },
+  {
+    "id": "C6",
+    "who": "Finance Director",
+    "q": "Will the effect last after the first months?"
+  },
+  {
+    "id": "C7",
+    "who": "Chief Executive",
+    "q": "Why not remind only the appointments booked far ahead?"
+  },
+  {
+    "id": "C8",
+    "who": "Patient Experience Lead",
+    "q": "Are we allowed to use patients' numbers for this?"
+  }
+]

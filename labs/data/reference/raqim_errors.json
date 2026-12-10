@@ -1,0 +1,37 @@
+[
+  {
+    "claim": "5,200 appointments",
+    "kind": "altered",
+    "truth": "5,012 appointments (F01)"
+  },
+  {
+    "claim": "a reduction of 46%",
+    "kind": "wrong unit",
+    "truth": "4.6 percentage points, a relative reduction of 25% (F01)"
+  },
+  {
+    "claim": "interval 4.0 to 5.2",
+    "kind": "altered",
+    "truth": "2.5 to 6.6 points (F01): the draft narrowed the interval"
+  },
+  {
+    "claim": "Every clinic benefited",
+    "kind": "overstated",
+    "truth": "Dermatology 0.3 points, interval crossing zero (F03)"
+  },
+  {
+    "claim": "SAR 22 per extra attended visit",
+    "kind": "altered",
+    "truth": "SAR 31 (F02)"
+  },
+  {
+    "claim": "SAR 3.2 million a year",
+    "kind": "invented",
+    "truth": "no saving was computed in the analysis"
+  },
+  {
+    "claim": "21% of appointments",
+    "kind": "altered",
+    "truth": "11.9% (F05)"
+  }
+]

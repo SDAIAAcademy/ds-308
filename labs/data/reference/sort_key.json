@@ -1,0 +1,58 @@
+{
+  "F01": {
+    "bucket": "claim",
+    "reason": "The direct test of the option on the table, randomised, with an interval."
+  },
+  "F02": {
+    "bucket": "claim",
+    "reason": "Answers the finance criterion of the decision."
+  },
+  "F03": {
+    "bucket": "context",
+    "reason": "A small subgroup with a wide interval: report it as context, do not build a claim or an exclusion on it."
+  },
+  "F04": {
+    "bucket": "context",
+    "reason": "Explains where the problem sits and supports targeting as an alternative; not the recommendation itself."
+  },
+  "F05": {
+    "bucket": "claim",
+    "reason": "Names who the recommendation could leave behind: it changes the recommendation (a call fallback)."
+  },
+  "F06": {
+    "bucket": "discard",
+    "reason": "The best of seven weekdays, picked after the fact: a multiple-comparisons artefact."
+  },
+  "F07": {
+    "bucket": "discard",
+    "reason": "Self-selection: people who reply were coming anyway. Not an effect of replying."
+  },
+  "F08": {
+    "bucket": "discard",
+    "reason": "True and important, but it belongs to another decision."
+  },
+  "F09": {
+    "bucket": "discard",
+    "reason": "A small cell: too few to mean anything, and small enough to identify patients. Suppress it."
+  },
+  "F10": {
+    "bucket": "context",
+    "reason": "May be novelty fading or noise: it decides what to monitor after rollout."
+  },
+  "F11": {
+    "bucket": "claim",
+    "reason": "Sizes the problem the decision is about."
+  },
+  "F12": {
+    "bucket": "context",
+    "reason": "Supportive but weak: a 9% response rate. Mention at most, never as evidence of effect."
+  },
+  "F13": {
+    "bucket": "claim",
+    "reason": "Freed slots are reused: part of the capacity case."
+  },
+  "F14": {
+    "bucket": "discard",
+    "reason": "Not tested in the pilot and not one of the options: a different, later decision."
+  }
+}
