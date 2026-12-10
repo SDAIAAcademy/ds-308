@@ -1,0 +1,12 @@
+{
+  "ride_did": -7.8,
+  "ride_lo": -9.3,
+  "ride_hi": -6.4,
+  "rural_did": -3.0,
+  "on_time_did": 5.1,
+  "saving_term": 372150,
+  "long_before": 53,
+  "long_after": 61,
+  "n_rerouted": 36,
+  "n_unchanged": 74
+}

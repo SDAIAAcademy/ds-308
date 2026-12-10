@@ -1,0 +1,9 @@
+{
+  "effect_by_block": {
+    "weeks 1-4": 6.2,
+    "weeks 5-8": 5.7,
+    "weeks 9-12": 1.9
+  },
+  "refill_pct": 62,
+  "nomobile_rate": 24.0
+}

@@ -1,0 +1,1729 @@
+{
+  "format": "classpulse-bank",
+  "version": 1,
+  "course": {
+    "name": "Data Storytelling and Decision Briefings",
+    "los": [
+      {
+        "code": "LO1",
+        "description": "Analyse a decision context to name the decision maker, options, criteria and the evidence that would change the choice, given a stakeholder request and the completed analysis"
+      },
+      {
+        "code": "LO2",
+        "description": "Draft an answer-first storyline that groups and orders the supporting reasons and discards weak findings, given fourteen findings of mixed relevance"
+      },
+      {
+        "code": "LO3",
+        "description": "Prepare explanatory charts whose titles state the finding, annotated for one message in Arabic and English, given three exploratory charts from the analysis"
+      },
+      {
+        "code": "LO4",
+        "description": "Draft plain-language statements of uncertainty, assumptions and risks using ranges, natural frequencies and scenarios, given pilot estimates with intervals"
+      },
+      {
+        "code": "LO5",
+        "description": "Deliver a decision memo stating recommendation, evidence, uncertainty, alternatives and what to monitor, given a two-page limit"
+      },
+      {
+        "code": "LO6",
+        "description": "Defend a recommendation in a live briefing under questioning, given a ten-minute slot and a panel with unseen challenges"
+      }
+    ]
+  },
+  "questions": [
+    {
+      "id": "check-frame-q1",
+      "type": "single",
+      "prompt": "You are framing the chief executive's request. Which of these is a decision, written the way the frame needs it?",
+      "options": [
+        "Did the text-reminder pilot work?",
+        "Should the cluster buy the reminder platform for every clinic this year?",
+        "The pilot cut missed appointments by 4.6 points",
+        "Is the cost per extra visit under SAR 60?"
+      ],
+      "key": {
+        "indices": [
+          1
+        ]
+      },
+      "lo": [
+        "LO1"
+      ],
+      "weight": 1,
+      "scored": true,
+      "timer": 30,
+      "displayMode": "full",
+      "explanation": "A decision is a forward-looking choice between options, made by someone. The other three are the request, a finding and a criterion: all useful, none of them the decision.",
+      "misconceptions": [
+        "Treats the request as the decision: it asks about the past, so nobody has to choose anything",
+        "",
+        "Confuses a finding with a decision: it reports a result and leaves the choice unstated",
+        "Confuses a criterion with the decision: it is one of the tests, not the choice"
+      ],
+      "liveContext": false,
+      "basis": "best",
+      "confidence": true,
+      "createdAt": 1796848458000,
+      "updatedAt": 1796848458000,
+      "slide": 12
+    },
+    {
+      "id": "check-audience-q1",
+      "type": "single",
+      "prompt": "The finance director will approve spending only under SAR 60 per extra attended visit, and she will ask whether the effect lasts. Which number do you have ready for her?",
+      "options": [
+        "62% of slots cancelled ahead were refilled",
+        "81% of surveyed patients want reminders",
+        "19.7% of 2025 appointments were missed",
+        "The effect in each four-week block: 6.2, 5.7 and 1.9 points"
+      ],
+      "key": {
+        "indices": [
+          3
+        ]
+      },
+      "lo": [
+        "LO1"
+      ],
+      "weight": 1,
+      "scored": true,
+      "timer": 30,
+      "displayMode": "full",
+      "explanation": "Her challenge is durability, and the cost per visit depends on the effect. The block-by-block effect answers it, including the part that is not reassuring.",
+      "misconceptions": [
+        "Answers the operations question: refilled slots matter to the operations director, not to whether the money is well spent",
+        "Treats a reader's enthusiasm as evidence: a 9% response rate says little, and it answers neither of her questions",
+        "Sizes the problem instead of answering her challenge: the miss rate is not a cost or a durability figure",
+        ""
+      ],
+      "liveContext": false,
+      "basis": "best",
+      "confidence": true,
+      "createdAt": 1796848458000,
+      "updatedAt": 1796848458000,
+      "slide": 22
+    },
+    {
+      "id": "check-findings-q1",
+      "type": "single",
+      "prompt": "Finding F07: patients who replied \"confirm\" to the reminder missed only 3.0% of appointments, against 18.6% in the control arm. Where does it go?",
+      "options": [
+        "A claim: replying cuts misses by over 15 points",
+        "Context: it supports the recommendation",
+        "Discard, with the reason: repliers chose to reply and were coming anyway",
+        "Keep it, since the number itself is correct"
+      ],
+      "key": {
+        "indices": [
+          2
+        ]
+      },
+      "lo": [
+        "LO2"
+      ],
+      "weight": 1,
+      "scored": true,
+      "timer": 30,
+      "displayMode": "full",
+      "explanation": "The groups were not randomised: patients who reply differ from those who do not. Only the reminder against no reminder comparison is a fair test.",
+      "misconceptions": [
+        "Reads a self-selected group as an effect: replying does not cause attendance",
+        "Keeps an unsound comparison because it sounds supportive; context still has to be sound",
+        "",
+        "Treats a misleading number as harmless if it is accurate; it is accurate and still misleads"
+      ],
+      "liveContext": false,
+      "basis": "best",
+      "confidence": true,
+      "createdAt": 1796848458000,
+      "updatedAt": 1796848458000,
+      "slide": 33
+    },
+    {
+      "id": "check-answer-first-q1",
+      "type": "single",
+      "prompt": "You have ten minutes with the executive committee. Which first sentence follows the answer-first structure?",
+      "options": [
+        "We ran a 12-week randomised pilot on 5,012 appointments.",
+        "One outpatient appointment in five is missed.",
+        "Send a reminder before every appointment: it cut misses by 4.6 points.",
+        "Should we buy the reminder platform for every clinic?"
+      ],
+      "key": {
+        "indices": [
+          2
+        ]
+      },
+      "lo": [
+        "LO2"
+      ],
+      "weight": 1,
+      "scored": true,
+      "timer": 30,
+      "displayMode": "full",
+      "explanation": "Only that sentence gives the recommendation and its main reason. The others are the method, the situation and the question: they come after, or not at all.",
+      "misconceptions": [
+        "Opens with method: the reader waits for the answer while you explain how you got it",
+        "Opens with the situation and stops: true, accepted, and no answer yet",
+        "",
+        "Opens with the question: it restates the reader's problem without answering it"
+      ],
+      "liveContext": false,
+      "basis": "best",
+      "confidence": true,
+      "createdAt": 1796848458000,
+      "updatedAt": 1796848458000,
+      "slide": 43
+    },
+    {
+      "id": "review-day1-q1",
+      "type": "single",
+      "prompt": "You are sorting the analysts' findings for the chief executive's decision on reminders. Which one is a claim, not context or a discard?",
+      "options": [
+        "81% of surveyed patients said they would like reminders",
+        "The average wait in the clinic lobby was 34 minutes",
+        "Reminders cut missed appointments from 18.6% to 14.0% in a randomised pilot",
+        "Reminders sent on Thursdays cut misses by 5.9 points"
+      ],
+      "key": {
+        "indices": [
+          2
+        ]
+      },
+      "lo": [
+        "LO2"
+      ],
+      "weight": 1,
+      "scored": true,
+      "timer": 30,
+      "displayMode": "full",
+      "explanation": "It is the randomised test of the option on the table, with an interval. The others are weak, off the decision or picked after the fact.",
+      "misconceptions": [
+        "Keeps a supportive but weak survey as evidence: a 9% response rate cannot carry a claim",
+        "Keeps a true finding that belongs to another decision",
+        "",
+        "Reads the best of seven unplanned groups as an effect"
+      ],
+      "liveContext": false,
+      "basis": "best",
+      "confidence": true,
+      "createdAt": 1796848458000,
+      "updatedAt": 1796848458000,
+      "slide": 3
+    },
+    {
+      "id": "check-explanatory-q1",
+      "type": "single",
+      "prompt": "A bar chart shows the miss rate for four lead-time bands, from 11.4% to 27.4%. Which title turns it into an explanatory chart?",
+      "options": [
+        "Appointments booked over 30 days ahead were missed 27.4% of the time",
+        "Miss rate by booking lead time, 2025",
+        "Lead time and attendance: an overview",
+        "Remind only appointments booked far ahead"
+      ],
+      "key": {
+        "indices": [
+          0
+        ]
+      },
+      "lo": [
+        "LO3"
+      ],
+      "weight": 1,
+      "scored": true,
+      "timer": 30,
+      "displayMode": "full",
+      "explanation": "It states what the chart shows, with the number, so a reader who reads only the title has the finding. The recommendation belongs to the memo, not to one chart.",
+      "misconceptions": [
+        "",
+        "Thinks a descriptive label is a title: it names what is plotted, not what it shows",
+        "Believes a title should stay neutral; a finding stated plainly is still neutral if it is true",
+        "Puts a recommendation the chart does not show into its title"
+      ],
+      "liveContext": false,
+      "basis": "best",
+      "confidence": true,
+      "createdAt": 1796848458000,
+      "updatedAt": 1796848458000,
+      "slide": 13
+    },
+    {
+      "id": "check-annotation-q1",
+      "type": "single",
+      "prompt": "Your pilot chart shows the gap between the arms shrinking to 1.9 points in weeks 9 to 12. You may add one annotation. Which one?",
+      "options": [
+        "Weeks 9-12: 16.0% and 17.9%",
+        "Randomised, about 830 appointments per arm per block",
+        "Reminders stopped working after week 8",
+        "Gap 1.9 points: check monthly after rollout"
+      ],
+      "key": {
+        "indices": [
+          3
+        ]
+      },
+      "lo": [
+        "LO3"
+      ],
+      "weight": 1,
+      "scored": true,
+      "timer": 30,
+      "displayMode": "full",
+      "explanation": "It points at the moment that matters and says what it means for the decision, without claiming more than the data shows.",
+      "misconceptions": [
+        "Repeats what the axis already shows: an annotation should add meaning, not restate values",
+        "Puts the method on the chart: the reader needs what it means, not how it was measured",
+        "Overstates a noisy block as a settled fact; the interval of the last block includes zero",
+        ""
+      ],
+      "liveContext": false,
+      "basis": "best",
+      "confidence": true,
+      "createdAt": 1796848458000,
+      "updatedAt": 1796848458000,
+      "slide": 23
+    },
+    {
+      "id": "check-uncertainty-q1",
+      "type": "single",
+      "prompt": "You must tell the chief executive what the pilot found and how sure you are. Which sentence works best?",
+      "options": [
+        "The effect was 4.6 percentage points (95% CI 2.5 to 6.6)",
+        "About 5 fewer missed in every 100 appointments, and somewhere between 3 and 7",
+        "Reminders very likely reduce missed appointments",
+        "Reminders cut missed appointments by 25%"
+      ],
+      "key": {
+        "indices": [
+          1
+        ]
+      },
+      "lo": [
+        "LO4"
+      ],
+      "weight": 1,
+      "scored": true,
+      "timer": 30,
+      "displayMode": "full",
+      "explanation": "A natural frequency with both ends of the range: people out of a group, in numbers the reader can repeat.",
+      "misconceptions": [
+        "Uses jargon the reader cannot restate: interval and percentage points are analyst words",
+        "",
+        "Uses a verbal probability word that readers turn into very different numbers",
+        "Leads with a relative change that sounds larger and hides the starting point"
+      ],
+      "liveContext": false,
+      "basis": "best",
+      "confidence": true,
+      "createdAt": 1796848458000,
+      "updatedAt": 1796848458000,
+      "slide": 33
+    },
+    {
+      "id": "check-reversal-q1",
+      "type": "single",
+      "prompt": "Finance's ceiling is SAR 60 per extra attended visit, which the pilot's costs reach at an effect of 2.4 points. After rollout, which result should send you back to the committee?",
+      "options": [
+        "One month in which the effect is 2.1 points",
+        "An effect of 3.5 points, below the pilot's 4.6",
+        "An effect below 2.4 points for two months in a row",
+        "A fall in patient satisfaction with the messages"
+      ],
+      "key": {
+        "indices": [
+          2
+        ]
+      },
+      "lo": [
+        "LO4"
+      ],
+      "weight": 1,
+      "scored": true,
+      "timer": 30,
+      "displayMode": "full",
+      "explanation": "It uses the break-even that the criterion sets, and asks for a sustained result rather than one noisy month.",
+      "misconceptions": [
+        "Treats one noisy month as a trend: a single month of a few thousand appointments moves by chance",
+        "Confuses a smaller effect with a failed one: 3.5 points still passes the test",
+        "",
+        "Uses a measure that is not the criterion: satisfaction is not the cost test"
+      ],
+      "liveContext": false,
+      "basis": "best",
+      "confidence": true,
+      "createdAt": 1796848458000,
+      "updatedAt": 1796848458000,
+      "slide": 43
+    },
+    {
+      "id": "review-day2-q1",
+      "type": "single",
+      "prompt": "The pilot's effect is 4.6 points, with a 95% interval of 2.5 to 6.6. Which sentence goes in the memo's body?",
+      "options": [
+        "4.6 pp (95% CI 2.5 to 6.6)",
+        "About 5 fewer missed in every 100 appointments, somewhere between 3 and 7",
+        "Reminders very likely reduce missed appointments",
+        "A 25% reduction in missed appointments"
+      ],
+      "key": {
+        "indices": [
+          1
+        ]
+      },
+      "lo": [
+        "LO4"
+      ],
+      "weight": 1,
+      "scored": true,
+      "timer": 30,
+      "displayMode": "full",
+      "explanation": "A natural frequency with both ends of the range: what a non-specialist restates correctly after one reading.",
+      "misconceptions": [
+        "Keeps the analyst's notation, which the reader cannot restate",
+        "",
+        "Replaces the range with a verbal probability word that readers read differently",
+        "Leads with the relative change, which hides the starting point"
+      ],
+      "liveContext": false,
+      "basis": "best",
+      "confidence": true,
+      "createdAt": 1796848458000,
+      "updatedAt": 1796848458000,
+      "slide": 3
+    },
+    {
+      "id": "check-memo-q1",
+      "type": "single",
+      "prompt": "Your evidence section says \"about SAR 30 per extra visit\". The ledger holds 31. The memo goes to the committee tomorrow.",
+      "options": [
+        "Keep 30: it is close enough and easier to say",
+        "Remove the cost from the evidence section and keep the rest",
+        "Change the ledger to 30 to match the memo",
+        "Write 31, or get a rounded figure approved and added to the ledger"
+      ],
+      "key": {
+        "indices": [
+          3
+        ]
+      },
+      "lo": [
+        "LO5"
+      ],
+      "weight": 1,
+      "scored": true,
+      "timer": 30,
+      "displayMode": "full",
+      "explanation": "One number, one source. A memo that says 30 and a ledger that says 31 invite the question of which other numbers moved.",
+      "misconceptions": [
+        "Thinks rounding is harmless; a different number in two documents is the first thing a panel finds",
+        "Removes the number that answers finance's criterion instead of fixing it",
+        "Treats the memo as the record and the ledger as optional; the ledger is the single source",
+        ""
+      ],
+      "liveContext": false,
+      "basis": "best",
+      "confidence": true,
+      "createdAt": 1796848458000,
+      "updatedAt": 1796848458000,
+      "slide": 12
+    },
+    {
+      "id": "check-verify-q1",
+      "type": "single",
+      "prompt": "The analysis found 4.6 percentage points fewer missed appointments (from 18.6% to 14.0%). The assistant wrote \"a reduction of 46%\". How do you log it?",
+      "options": [
+        "Wrong unit: 4.6 points became 46%; the relative reduction is 25%",
+        "Correct: it is the relative reduction",
+        "Invented: no such number exists in the analysis",
+        "Overstated: the wording is a little strong"
+      ],
+      "key": {
+        "indices": [
+          0
+        ]
+      },
+      "lo": [
+        "LO5"
+      ],
+      "weight": 1,
+      "scored": true,
+      "timer": 30,
+      "displayMode": "full",
+      "explanation": "The real figure, 4.6 points, was turned into a percentage with the decimal moved. The relative reduction would be 25%.",
+      "misconceptions": [
+        "",
+        "Thinks 46% is a fair relative reduction; the relative figure is 4.6 / 18.6, about 25%",
+        "Calls it invented, but it comes from a real number with a slipped unit and decimal",
+        "Treats a tenfold error as a matter of wording"
+      ],
+      "liveContext": false,
+      "basis": "best",
+      "confidence": true,
+      "createdAt": 1796848458000,
+      "updatedAt": 1796848458000,
+      "slide": 21
+    },
+    {
+      "id": "check-briefing-q1",
+      "type": "single",
+      "prompt": "At your speaking rate the script takes four minutes. You must be at three. Which cut is right?",
+      "options": [
+        "Speak faster through the evidence and keep every sentence",
+        "Drop the condition about the fading effect",
+        "Cut each reason to one number; keep the answer and the condition",
+        "Drop the opening answer, since the close repeats it"
+      ],
+      "key": {
+        "indices": [
+          2
+        ]
+      },
+      "lo": [
+        "LO6"
+      ],
+      "weight": 1,
+      "scored": true,
+      "timer": 30,
+      "displayMode": "full",
+      "explanation": "The structure survives; the detail goes. A listener needs the answer, one number per reason, and what you do not know.",
+      "misconceptions": [
+        "Speeds up delivery instead of cutting text; listeners lose more at speed",
+        "Cuts the part that protects your credibility; the panel will raise it anyway",
+        "",
+        "Moves the answer to the end, where a cut-short meeting never reaches"
+      ],
+      "liveContext": false,
+      "basis": "best",
+      "confidence": true,
+      "createdAt": 1796848458000,
+      "updatedAt": 1796848458000,
+      "slide": 31
+    },
+    {
+      "id": "check-hard-questions-q1",
+      "type": "single",
+      "prompt": "A panel member asks whether reminders will reduce emergency admissions. The pilot measured only missed outpatient appointments. What do you say?",
+      "options": [
+        "Probably yes: fewer missed appointments mean better-managed patients",
+        "We do not know: the pilot did not measure admissions; here is how to find out",
+        "That is outside the scope of the decision the committee is taking today",
+        "Let me get back to you with the admissions figure after the meeting"
+      ],
+      "key": {
+        "indices": [
+          1
+        ]
+      },
+      "lo": [
+        "LO6"
+      ],
+      "weight": 1,
+      "scored": true,
+      "timer": 30,
+      "displayMode": "full",
+      "explanation": "It answers directly and honestly, says why the evidence is silent, and offers a way to close the gap.",
+      "misconceptions": [
+        "Offers a plausible guess as if it were evidence",
+        "",
+        "Deflects instead of answering, which invites the question again",
+        "Promises an answer that the evidence cannot give, to buy time"
+      ],
+      "liveContext": false,
+      "basis": "best",
+      "confidence": true,
+      "createdAt": 1796848458000,
+      "updatedAt": 1796848458000,
+      "slide": 40
+    },
+    {
+      "id": "frame-decision-question",
+      "type": "single",
+      "prompt": "A hospital director emails: 'How did the new triage desk do last quarter? The board meets next month.' Which line would you write as the decision in your frame?",
+      "options": [
+        "How did the triage desk perform last quarter?",
+        "Average waiting time at the triage desk last quarter",
+        "Should the hospital keep, expand or close the triage desk next year?",
+        "Is the triage desk a success?"
+      ],
+      "key": {
+        "indices": [
+          2
+        ]
+      },
+      "lo": [
+        "LO1"
+      ],
+      "weight": 1,
+      "scored": true,
+      "timer": 30,
+      "displayMode": "full",
+      "explanation": "A decision is a forward-looking choice between options; the quarter's results are evidence for it.",
+      "misconceptions": [
+        "Keeps the request's backward-looking question as the decision",
+        "Writes a measure in place of a choice",
+        "",
+        "A yes or no verdict on the past still names no choice between options"
+      ],
+      "liveContext": false,
+      "basis": "best",
+      "confidence": true,
+      "createdAt": 1796848458000,
+      "updatedAt": 1796848458000
+    },
+    {
+      "id": "frame-do-nothing",
+      "type": "single",
+      "prompt": "Your frame lists three options for a reminder service: roll out to all clinics, roll out to two clinics, extend the pilot. A reviewer sends it back. What is the most likely reason?",
+      "options": [
+        "It lists fewer than the five options a frame needs",
+        "It names the options before it states the criteria",
+        "It leaves out keeping the current process as it is",
+        "It should already recommend one of the options"
+      ],
+      "key": {
+        "indices": [
+          2
+        ]
+      },
+      "lo": [
+        "LO1"
+      ],
+      "weight": 1,
+      "scored": true,
+      "timer": 30,
+      "displayMode": "full",
+      "explanation": "'Do nothing' is always an option: its cost is the problem that continues, and every other option is judged against it.",
+      "misconceptions": [
+        "Thinks a frame is judged by how many options it lists",
+        "Thinks the order of sections is what a reviewer checks",
+        "",
+        "Confuses the frame with the memo: the frame comes before the recommendation"
+      ],
+      "liveContext": false,
+      "basis": "best",
+      "confidence": true,
+      "createdAt": 1796848458000,
+      "updatedAt": 1796848458000
+    },
+    {
+      "id": "frame-measurable-criterion",
+      "type": "single",
+      "prompt": "Which of these is a criterion a decision frame can use?",
+      "options": [
+        "The service should be good value",
+        "Patients should like the reminders",
+        "The service should be modern",
+        "Cost per extra attended visit under SAR 60"
+      ],
+      "key": {
+        "indices": [
+          3
+        ]
+      },
+      "lo": [
+        "LO1"
+      ],
+      "weight": 1,
+      "scored": true,
+      "timer": 30,
+      "displayMode": "full",
+      "explanation": "A criterion is a test with a threshold: you can say which result would fail it.",
+      "misconceptions": [
+        "Accepts a wish with no threshold as a criterion",
+        "Names a hope without a measure or a threshold",
+        "Treats a description as a test",
+        ""
+      ],
+      "liveContext": false,
+      "basis": "best",
+      "confidence": true,
+      "createdAt": 1796848458000,
+      "updatedAt": 1796848458000
+    },
+    {
+      "id": "frame-would-change",
+      "type": "single",
+      "prompt": "Why write 'the evidence that would change the choice' into the frame before drafting the memo?",
+      "options": [
+        "It tells you which numbers the memo must show and which challenge will come",
+        "It lets you drop findings that do not support your recommendation",
+        "It replaces the need for a stated uncertainty",
+        "It is required only when the result is negative"
+      ],
+      "key": {
+        "indices": [
+          0
+        ]
+      },
+      "lo": [
+        "LO1"
+      ],
+      "weight": 1,
+      "scored": true,
+      "timer": 30,
+      "displayMode": "full",
+      "explanation": "Naming what would reverse the choice points at the numbers that decide it, and at the question the panel will ask.",
+      "misconceptions": [
+        "",
+        "Treats the list as a filter for inconvenient findings",
+        "Thinks naming a reversal point removes the need to state the range",
+        "Thinks only a negative result could change a decision"
+      ],
+      "liveContext": false,
+      "basis": "best",
+      "confidence": true,
+      "createdAt": 1796848458000,
+      "updatedAt": 1796848458000
+    },
+    {
+      "id": "audience-prepared-number",
+      "type": "single",
+      "prompt": "The patient experience lead will ask what happens to patients without a mobile. Which number do you prepare?",
+      "options": [
+        "How often patients without a mobile miss, and their share of appointments",
+        "The overall miss rate of 19.7% across the six clinics in 2025",
+        "The cost per extra attended visit, against the SAR 60 ceiling",
+        "The number of clinics and appointments the pilot covered"
+      ],
+      "key": {
+        "indices": [
+          0
+        ]
+      },
+      "lo": [
+        "LO1"
+      ],
+      "weight": 1,
+      "scored": true,
+      "timer": 30,
+      "displayMode": "full",
+      "explanation": "His challenge is about a group the pilot could not reach: the number is how often they miss and how many they are.",
+      "misconceptions": [
+        "",
+        "Gives a number about everyone to a question about one group",
+        "Answers finance's challenge instead of the one asked",
+        "Gives a fact about the pilot's scope, not about the group at risk"
+      ],
+      "liveContext": false,
+      "basis": "best",
+      "confidence": true,
+      "createdAt": 1796848458000,
+      "updatedAt": 1796848458000
+    },
+    {
+      "id": "audience-order",
+      "type": "single",
+      "prompt": "In what order should a briefing take its readers' concerns?",
+      "options": [
+        "The most enthusiastic supporter first, to build momentum in the room",
+        "Alphabetically by department, so that no reader feels ranked",
+        "The decision maker's question first, then the test that could stop it",
+        "The most technical concern first, to show the work was rigorous"
+      ],
+      "key": {
+        "indices": [
+          2
+        ]
+      },
+      "lo": [
+        "LO1"
+      ],
+      "weight": 1,
+      "scored": true,
+      "timer": 30,
+      "displayMode": "full",
+      "explanation": "The decision maker decides, and the test that can stop the decision is the next thing they need.",
+      "misconceptions": [
+        "Orders by enthusiasm instead of by what decides the matter",
+        "Treats fairness of order as the aim of a briefing",
+        "",
+        "Puts method before the answer"
+      ],
+      "liveContext": false,
+      "basis": "best",
+      "confidence": true,
+      "createdAt": 1796848458000,
+      "updatedAt": 1796848458000
+    },
+    {
+      "id": "sort-fished-subgroup",
+      "type": "single",
+      "prompt": "Of seven weekdays, reminders sent on Thursdays showed the largest effect. The pilot did not plan a weekday comparison. Where does the finding go?",
+      "options": [
+        "A claim: send all reminders on Thursdays",
+        "Context: it shows the effect is strongest late in the week",
+        "Discard: the best of seven groups picked after the fact",
+        "A claim, if the Thursday group had over 300 appointments"
+      ],
+      "key": {
+        "indices": [
+          2
+        ]
+      },
+      "lo": [
+        "LO2"
+      ],
+      "weight": 1,
+      "scored": true,
+      "timer": 30,
+      "displayMode": "full",
+      "explanation": "With seven groups one will always come first; picking it afterwards is a multiple-comparisons artefact.",
+      "misconceptions": [
+        "Reads the best of many unplanned comparisons as a real effect",
+        "Keeps a chance result by softening its label",
+        "",
+        "Thinks a group's size alone makes a post hoc pick sound"
+      ],
+      "liveContext": false,
+      "basis": "best",
+      "confidence": true,
+      "createdAt": 1796848458000,
+      "updatedAt": 1796848458000
+    },
+    {
+      "id": "sort-self-selection",
+      "type": "single",
+      "prompt": "Patients who replied 'confirm' to a reminder missed 3% of appointments, against 18.6% without a reminder. What is wrong with reporting this as the reminder's effect?",
+      "options": [
+        "Nothing, if the numbers are correct",
+        "The repliers chose to reply and were likely to come anyway",
+        "3% is too small to report",
+        "The comparison should use relative reduction"
+      ],
+      "key": {
+        "indices": [
+          1
+        ]
+      },
+      "lo": [
+        "LO2"
+      ],
+      "weight": 1,
+      "scored": true,
+      "timer": 30,
+      "displayMode": "full",
+      "explanation": "Replying is the patient's choice, so repliers differ from non-repliers; only the randomised comparison is fair.",
+      "misconceptions": [
+        "Thinks correct numbers cannot mislead",
+        "",
+        "Confuses a small rate with an unreliable one",
+        "Thinks the unit, not the comparison, is the problem"
+      ],
+      "liveContext": false,
+      "basis": "best",
+      "confidence": true,
+      "createdAt": 1796848458000,
+      "updatedAt": 1796848458000
+    },
+    {
+      "id": "sort-small-cell",
+      "type": "single",
+      "prompt": "A finding reads 'In one village, 2 of 7 pilot appointments were missed.' What do you do with it?",
+      "options": [
+        "Report it as an early warning sign about that village",
+        "Report it with an interval, so readers see how wide it is",
+        "Merge it into a wider claim about rural patients",
+        "Discard it and suppress the count: too small to mean anything"
+      ],
+      "key": {
+        "indices": [
+          3
+        ]
+      },
+      "lo": [
+        "LO2"
+      ],
+      "weight": 1,
+      "scored": true,
+      "timer": 30,
+      "displayMode": "full",
+      "explanation": "Seven appointments carry no signal, and in a small place a count that small can point to a person.",
+      "misconceptions": [
+        "Reads a tiny count as a pattern",
+        "Thinks an interval makes a count this small safe to publish",
+        "Builds a claim on a cell that says nothing",
+        ""
+      ],
+      "liveContext": false,
+      "basis": "best",
+      "confidence": true,
+      "createdAt": 1796848458000,
+      "updatedAt": 1796848458000
+    },
+    {
+      "id": "answer-first-headline",
+      "type": "single",
+      "prompt": "Which headline is answer first and could be acted on alone?",
+      "options": [
+        "Send a reminder before every appointment: it cut misses by 4.6 points",
+        "We analysed 5,012 appointments in a randomised 12-week pilot",
+        "Missed appointments remain a challenge in all six of our clinics",
+        "The reminder pilot: main findings and proposed next steps"
+      ],
+      "key": {
+        "indices": [
+          0
+        ]
+      },
+      "lo": [
+        "LO2"
+      ],
+      "weight": 1,
+      "scored": true,
+      "timer": 30,
+      "displayMode": "full",
+      "explanation": "The headline carries the action and the one number that justifies it.",
+      "misconceptions": [
+        "",
+        "Opens with method instead of the answer",
+        "States the situation and stops",
+        "Writes a topic label instead of a statement"
+      ],
+      "liveContext": false,
+      "basis": "best",
+      "confidence": true,
+      "createdAt": 1796848458000,
+      "updatedAt": 1796848458000
+    },
+    {
+      "id": "answer-first-grouping",
+      "type": "single",
+      "prompt": "Your three supporting points both list the cost per visit: once under 'reminders work' and once under 'they pay for themselves'. What do you change?",
+      "options": [
+        "Nothing: repeating the key number helps the reader retain it",
+        "Add a fourth point that holds only the cost per visit",
+        "Move the cost to the appendix and keep both points as they are",
+        "Keep the cost under one point only, so the points do not overlap"
+      ],
+      "key": {
+        "indices": [
+          3
+        ]
+      },
+      "lo": [
+        "LO2"
+      ],
+      "weight": 1,
+      "scored": true,
+      "timer": 30,
+      "displayMode": "full",
+      "explanation": "Points that do not overlap and together leave nothing out are easier to follow and to repeat.",
+      "misconceptions": [
+        "Thinks overlap between points is emphasis, not confusion",
+        "Adds structure instead of resolving the overlap",
+        "Hides a claim that answers a criterion",
+        ""
+      ],
+      "liveContext": false,
+      "basis": "best",
+      "confidence": true,
+      "createdAt": 1796848458000,
+      "updatedAt": 1796848458000
+    },
+    {
+      "id": "answer-first-peer-test",
+      "type": "single",
+      "prompt": "After one reading, your peer repeats the action but none of the numbers. What is the best revision?",
+      "options": [
+        "Keep one rounded number with its unit in the headline",
+        "Add two more numbers to each of the three points",
+        "Remove all the numbers so that the action stands out",
+        "Run the test again with a more careful peer"
+      ],
+      "key": {
+        "indices": [
+          0
+        ]
+      },
+      "lo": [
+        "LO2"
+      ],
+      "weight": 1,
+      "scored": true,
+      "timer": 30,
+      "displayMode": "full",
+      "explanation": "One number with its unit survives a single reading; several compete and none is remembered.",
+      "misconceptions": [
+        "",
+        "Thinks more numbers make one of them memorable",
+        "Drops the evidence a decision maker needs",
+        "Treats the test result as the peer's fault"
+      ],
+      "liveContext": false,
+      "basis": "best",
+      "confidence": true,
+      "createdAt": 1796848458000,
+      "updatedAt": 1796848458000
+    },
+    {
+      "id": "chart-title-finding",
+      "type": "single",
+      "prompt": "A line chart shows a clinic's monthly waiting time falling from 41 to 26 minutes after a new booking system. Which title makes it explanatory?",
+      "options": [
+        "Clinic waiting time by month, in minutes, before and after",
+        "Waiting time fell from 41 to 26 minutes after the new booking system",
+        "Monthly waiting-time trends before and after the new system",
+        "Buy the new booking system for every clinic in the cluster"
+      ],
+      "key": {
+        "indices": [
+          1
+        ]
+      },
+      "lo": [
+        "LO3"
+      ],
+      "weight": 1,
+      "scored": true,
+      "timer": 30,
+      "displayMode": "full",
+      "explanation": "An explanatory title states what the chart shows, with the number, so the title alone carries the finding.",
+      "misconceptions": [
+        "Thinks a label of the axes is a title",
+        "",
+        "Describes the chart's content instead of its finding",
+        "Puts a recommendation the chart does not show into its title"
+      ],
+      "liveContext": false,
+      "basis": "best",
+      "confidence": true,
+      "createdAt": 1796848458000,
+      "updatedAt": 1796848458000
+    },
+    {
+      "id": "chart-remove-legend",
+      "type": "single",
+      "prompt": "Four bars in four colours with a legend that repeats the axis labels. What is the best change?",
+      "options": [
+        "Keep the four colours and move the legend above the chart",
+        "Add a data label to each bar and keep the legend as it is",
+        "Grey bars, one colour for the bar the message is about, no legend",
+        "Use a light-to-dark gradient so the order of the bars is visible"
+      ],
+      "key": {
+        "indices": [
+          2
+        ]
+      },
+      "lo": [
+        "LO3"
+      ],
+      "weight": 1,
+      "scored": true,
+      "timer": 30,
+      "displayMode": "full",
+      "explanation": "Colour should mean 'look here'; when every bar has one, the reader decodes a legend instead of reading the finding.",
+      "misconceptions": [
+        "Moves the clutter instead of removing it",
+        "Adds a third way to read the same information",
+        "",
+        "Uses colour to show what position already shows"
+      ],
+      "liveContext": false,
+      "basis": "best",
+      "confidence": true,
+      "createdAt": 1796848458000,
+      "updatedAt": 1796848458000
+    },
+    {
+      "id": "chart-zero-baseline",
+      "type": "single",
+      "prompt": "Decluttering a bar chart, a colleague removes the gridlines, the legend and the zero on the y axis so the differences look clearer. Which change should you undo?",
+      "options": [
+        "Removing the gridlines",
+        "Removing the legend",
+        "None: all three serve the finding",
+        "Removing the zero baseline"
+      ],
+      "key": {
+        "indices": [
+          3
+        ]
+      },
+      "lo": [
+        "LO3"
+      ],
+      "weight": 1,
+      "scored": true,
+      "timer": 30,
+      "displayMode": "full",
+      "explanation": "Bar length encodes the value, so a bar chart without a zero baseline exaggerates differences.",
+      "misconceptions": [
+        "Thinks gridlines protect the reader; they rarely matter in an explanatory chart",
+        "Thinks the legend is needed when the bars are labelled on the axis",
+        "Treats exaggerated differences as clarity",
+        ""
+      ],
+      "liveContext": false,
+      "basis": "best",
+      "confidence": true,
+      "createdAt": 1796848458000,
+      "updatedAt": 1796848458000
+    },
+    {
+      "id": "bilingual-same-numbers",
+      "type": "single",
+      "prompt": "You are making the Arabic version of an English chart for the same memo. What must stay identical?",
+      "options": [
+        "The numbers, drawn from the same table, in Western digits",
+        "The word order of the title",
+        "The position of every label in pixels",
+        "Nothing: each version should be designed separately"
+      ],
+      "key": {
+        "indices": [
+          0
+        ]
+      },
+      "lo": [
+        "LO3"
+      ],
+      "weight": 1,
+      "scored": true,
+      "timer": 30,
+      "displayMode": "full",
+      "explanation": "Only the words change; both versions come from one table so no number can drift.",
+      "misconceptions": [
+        "",
+        "Thinks a translation keeps the source's word order",
+        "Treats layout as content",
+        "Thinks separate design allows separate numbers"
+      ],
+      "liveContext": false,
+      "basis": "best",
+      "confidence": true,
+      "createdAt": 1796848458000,
+      "updatedAt": 1796848458000
+    },
+    {
+      "id": "annotation-one",
+      "type": "single",
+      "prompt": "Why put only one annotation on a chart that carries one message?",
+      "options": [
+        "Vega-Altair allows only one text layer per chart",
+        "Annotations are hard to translate",
+        "A second annotation competes with the first for the reader's attention",
+        "Readers ignore annotations anyway"
+      ],
+      "key": {
+        "indices": [
+          2
+        ]
+      },
+      "lo": [
+        "LO3"
+      ],
+      "weight": 1,
+      "scored": true,
+      "timer": 30,
+      "displayMode": "full",
+      "explanation": "An annotation says 'this is the point'; two make the reader choose.",
+      "misconceptions": [
+        "Mistakes a design rule for a tool limit",
+        "Treats translation cost as the reason",
+        "",
+        "Assumes annotations do not work, so any number is fine"
+      ],
+      "liveContext": false,
+      "basis": "best",
+      "confidence": true,
+      "createdAt": 1796848458000,
+      "updatedAt": 1796848458000
+    },
+    {
+      "id": "uncertainty-natural-frequency",
+      "type": "single",
+      "prompt": "A screening pilot cut missed follow-ups from 30% to 24% (interval 3 to 9 points). Which sentence will a non-specialist restate correctly?",
+      "options": [
+        "A 20% relative reduction in missed follow-ups",
+        "About 6 fewer missed in every 100 follow-ups, somewhere between 3 and 9",
+        "A statistically significant effect of 6 percentage points",
+        "Reminders probably help with follow-ups"
+      ],
+      "key": {
+        "indices": [
+          1
+        ]
+      },
+      "lo": [
+        "LO4"
+      ],
+      "weight": 1,
+      "scored": true,
+      "timer": 30,
+      "displayMode": "full",
+      "explanation": "People out of a stated group, with both ends of the range, in numbers the reader can repeat.",
+      "misconceptions": [
+        "Leads with a relative change that hides the starting point",
+        "",
+        "Uses analyst jargon the reader cannot restate",
+        "Uses a verbal probability word readers read very differently"
+      ],
+      "liveContext": false,
+      "basis": "best",
+      "confidence": true,
+      "createdAt": 1796848458000,
+      "updatedAt": 1796848458000
+    },
+    {
+      "id": "uncertainty-likely",
+      "type": "single",
+      "prompt": "Why avoid writing 'the effect is likely to last' in a decision memo?",
+      "options": [
+        "Readers give 'likely' very different probabilities",
+        "'Likely' is too informal a word for a decision memo",
+        "A memo should say nothing at all about the future",
+        "'Likely' means over 90% in statistics, which is too strong"
+      ],
+      "key": {
+        "indices": [
+          0
+        ]
+      },
+      "lo": [
+        "LO4"
+      ],
+      "weight": 1,
+      "scored": true,
+      "timer": 30,
+      "displayMode": "full",
+      "explanation": "Surveys find the same word read as anything from 40% to 90%; a number or a range removes the guesswork.",
+      "misconceptions": [
+        "",
+        "Thinks the problem is tone rather than meaning",
+        "Thinks uncertainty should be left out",
+        "Believes the word has a fixed technical meaning"
+      ],
+      "liveContext": false,
+      "basis": "best",
+      "confidence": true,
+      "createdAt": 1796848458000,
+      "updatedAt": 1796848458000
+    },
+    {
+      "id": "uncertainty-restate-test",
+      "type": "single",
+      "prompt": "Your reader restated 'about five fewer in every hundred' but no range. What does that tell you?",
+      "options": [
+        "The paragraph works: the main number came through intact",
+        "The reader was not paying attention during the test",
+        "Add the confidence interval in brackets after the number",
+        "The range did not come through: put it in the same sentence"
+      ],
+      "key": {
+        "indices": [
+          3
+        ]
+      },
+      "lo": [
+        "LO4"
+      ],
+      "weight": 1,
+      "scored": true,
+      "timer": 30,
+      "displayMode": "full",
+      "explanation": "The range is what tells a decision maker how sure to be, so it must survive one reading.",
+      "misconceptions": [
+        "Thinks the estimate alone is enough for a decision",
+        "Blames the reader for what the text did not carry",
+        "Adds jargon to fix a clarity problem",
+        ""
+      ],
+      "liveContext": false,
+      "basis": "best",
+      "confidence": true,
+      "createdAt": 1796848458000,
+      "updatedAt": 1796848458000
+    },
+    {
+      "id": "breakeven-meaning",
+      "type": "single",
+      "prompt": "Finance approves spending under SAR 60 per extra attended visit. The costs reach SAR 60 at an effect of 2.4 points, and the pilot's interval runs from 2.5 to 6.6. What follows?",
+      "options": [
+        "It fails the test, since 2.4 points lies inside the interval",
+        "The interval no longer matters once the estimate passes",
+        "Nothing follows until the effect has been measured again",
+        "It passes across the whole interval, with little margin at the low end"
+      ],
+      "key": {
+        "indices": [
+          3
+        ]
+      },
+      "lo": [
+        "LO4"
+      ],
+      "weight": 1,
+      "scored": true,
+      "timer": 30,
+      "displayMode": "full",
+      "explanation": "Even the low end clears the break-even, but only just: the effect after rollout must be monitored.",
+      "misconceptions": [
+        "Misreads where the break-even sits relative to the range",
+        "Ignores the pessimistic end of the range",
+        "Thinks a decision must wait for certainty",
+        ""
+      ],
+      "liveContext": false,
+      "basis": "best",
+      "confidence": true,
+      "createdAt": 1796848458000,
+      "updatedAt": 1796848458000
+    },
+    {
+      "id": "harm-limit",
+      "type": "single",
+      "prompt": "The pilot excluded patients without a mobile, who miss more appointments. How should the memo handle this?",
+      "options": [
+        "Leave it out: the pilot was never about those patients",
+        "Drop the recommendation until they can be included in a pilot",
+        "Name them, add a protection such as a call, and say it is untested",
+        "Assume the calls will work as well as the texts did in the pilot"
+      ],
+      "key": {
+        "indices": [
+          2
+        ]
+      },
+      "lo": [
+        "LO4"
+      ],
+      "weight": 1,
+      "scored": true,
+      "timer": 30,
+      "displayMode": "full",
+      "explanation": "A memo states its limits and who could be harmed, with the protection and what is still unknown.",
+      "misconceptions": [
+        "Hides who the recommendation could leave behind",
+        "Treats a risk with a remedy as a reason to stop",
+        "",
+        "Fills a limit with an untested assumption"
+      ],
+      "liveContext": false,
+      "basis": "best",
+      "confidence": true,
+      "createdAt": 1796848458000,
+      "updatedAt": 1796848458000
+    },
+    {
+      "id": "memo-first-paragraph",
+      "type": "single",
+      "prompt": "Which opening sentence suits section 1 of a two-page decision memo?",
+      "options": [
+        "Buy the reminder platform for every clinic, in two phases.",
+        "Following a 12-week pilot, the analytics team examined missed appointments.",
+        "This memo summarises the findings of the reminder pilot.",
+        "Missed appointments remain a significant challenge."
+      ],
+      "key": {
+        "indices": [
+          0
+        ]
+      },
+      "lo": [
+        "LO5"
+      ],
+      "weight": 1,
+      "scored": true,
+      "timer": 30,
+      "displayMode": "full",
+      "explanation": "The recommendation section leads with the action, so a reader who stops there can decide.",
+      "misconceptions": [
+        "",
+        "Opens with background instead of the answer",
+        "Describes the memo instead of recommending",
+        "States the situation and stops"
+      ],
+      "liveContext": false,
+      "basis": "best",
+      "confidence": true,
+      "createdAt": 1796848458000,
+      "updatedAt": 1796848458000
+    },
+    {
+      "id": "memo-ledger",
+      "type": "single",
+      "prompt": "What is a number ledger for, when writing a decision memo?",
+      "options": [
+        "One approved list that every number in the memo is traced to",
+        "A store of the raw data, so that the memo can be recomputed",
+        "A list of the numbers that must be left out of the memo",
+        "A check needed only when an assistant drafted the memo"
+      ],
+      "key": {
+        "indices": [
+          0
+        ]
+      },
+      "lo": [
+        "LO5"
+      ],
+      "weight": 1,
+      "scored": true,
+      "timer": 30,
+      "displayMode": "full",
+      "explanation": "One source per number: a reviewer can audit it, and a change in the analysis changes the memo in one place.",
+      "misconceptions": [
+        "",
+        "Confuses the list of approved figures with the dataset",
+        "Thinks the ledger filters numbers rather than sources them",
+        "Thinks tracing matters only for machine-drafted text"
+      ],
+      "liveContext": false,
+      "basis": "best",
+      "confidence": true,
+      "createdAt": 1796848458000,
+      "updatedAt": 1796848458000
+    },
+    {
+      "id": "memo-sections",
+      "type": "single",
+      "prompt": "A draft memo has a recommendation, evidence and uncertainty, and is under two pages. What is still missing for the decision maker?",
+      "options": [
+        "A methods section that explains the randomisation in full",
+        "The full list of the analysts' fourteen findings, in order",
+        "An executive summary placed before the recommendation",
+        "The alternatives, what will be monitored and who could be harmed"
+      ],
+      "key": {
+        "indices": [
+          3
+        ]
+      },
+      "lo": [
+        "LO5"
+      ],
+      "weight": 1,
+      "scored": true,
+      "timer": 30,
+      "displayMode": "full",
+      "explanation": "A decision memo also says why other options were not chosen, how you will know if it stops working, and its limits.",
+      "misconceptions": [
+        "Puts method where the decision maker needs alternatives and monitoring",
+        "Thinks completeness of findings serves the decision",
+        "Adds a summary above a section that should already be one",
+        ""
+      ],
+      "liveContext": false,
+      "basis": "best",
+      "confidence": true,
+      "createdAt": 1796848458000,
+      "updatedAt": 1796848458000
+    },
+    {
+      "id": "verify-invented",
+      "type": "single",
+      "prompt": "An assistant's summary says reminders 'would save the cluster SAR 3.2 million a year'. The analysis never computed a saving. How do you log it?",
+      "options": [
+        "Altered: correct it to the nearest ledger figure",
+        "Invented: there is no true value; the claim is removed",
+        "Wrong unit: it should be in points",
+        "Acceptable if the order of magnitude is plausible"
+      ],
+      "key": {
+        "indices": [
+          1
+        ]
+      },
+      "lo": [
+        "LO5"
+      ],
+      "weight": 1,
+      "scored": true,
+      "timer": 30,
+      "displayMode": "full",
+      "explanation": "A number with no source in the analysis is invented; there is nothing to correct it to.",
+      "misconceptions": [
+        "Treats a number with no source as a changed real number",
+        "",
+        "Assumes every wrong number is a unit slip",
+        "Accepts plausibility in place of a source"
+      ],
+      "liveContext": false,
+      "basis": "best",
+      "confidence": true,
+      "createdAt": 1796848458000,
+      "updatedAt": 1796848458000
+    },
+    {
+      "id": "verify-narrowed",
+      "type": "single",
+      "prompt": "The analysis gave an interval of 2.5 to 6.6 points; the assistant wrote 4.0 to 5.2. Why is this the most dangerous error in the draft?",
+      "options": [
+        "Intervals are rarely read, so it matters little in practice",
+        "It changes the central estimate of the effect itself",
+        "It breaks the rule of one decimal place in a memo",
+        "It makes the result look surer than the analysis found it"
+      ],
+      "key": {
+        "indices": [
+          3
+        ]
+      },
+      "lo": [
+        "LO5"
+      ],
+      "weight": 1,
+      "scored": true,
+      "timer": 30,
+      "displayMode": "full",
+      "explanation": "The width of the range is what tells the decision maker how sure to be; narrowing it changes the recommendation.",
+      "misconceptions": [
+        "Underrates how the range drives the decision",
+        "Misses that the centre is unchanged; the width is the error",
+        "Treats a formatting rule as the problem",
+        ""
+      ],
+      "liveContext": false,
+      "basis": "best",
+      "confidence": true,
+      "createdAt": 1796848458000,
+      "updatedAt": 1796848458000
+    },
+    {
+      "id": "verify-95",
+      "type": "single",
+      "prompt": "Checking a draft against the ledger, the tool flags '95%' as not found. What is it?",
+      "options": [
+        "An invented number to remove",
+        "An altered miss rate",
+        "The level of the interval: not an error; a person confirms and notes it",
+        "A sign that the ledger is incomplete and must be extended"
+      ],
+      "key": {
+        "indices": [
+          2
+        ]
+      },
+      "lo": [
+        "LO5"
+      ],
+      "weight": 1,
+      "scored": true,
+      "timer": 30,
+      "displayMode": "full",
+      "explanation": "Matching tools flag; people judge. That is why a person signs the verification log.",
+      "misconceptions": [
+        "Treats every unmatched number as an error",
+        "Guesses a match instead of reading the sentence",
+        "",
+        "Thinks the level of an interval belongs in the ledger"
+      ],
+      "liveContext": false,
+      "basis": "best",
+      "confidence": true,
+      "createdAt": 1796848458000,
+      "updatedAt": 1796848458000
+    },
+    {
+      "id": "brief-first-30",
+      "type": "single",
+      "prompt": "In a ten-minute briefing, what must the committee have heard by the end of the first 30 seconds?",
+      "options": [
+        "How the pilot was designed and randomised",
+        "The recommendation and the number that justifies it",
+        "The agenda for the ten minutes that follow",
+        "The main limitations of the analysis"
+      ],
+      "key": {
+        "indices": [
+          1
+        ]
+      },
+      "lo": [
+        "LO6"
+      ],
+      "weight": 1,
+      "scored": true,
+      "timer": 30,
+      "displayMode": "full",
+      "explanation": "If the meeting were cut short, the committee could still decide.",
+      "misconceptions": [
+        "Puts method before the answer",
+        "",
+        "Spends the most attentive seconds on structure",
+        "Leads with caveats before there is anything to qualify"
+      ],
+      "liveContext": false,
+      "basis": "best",
+      "confidence": true,
+      "createdAt": 1796848458000,
+      "updatedAt": 1796848458000
+    },
+    {
+      "id": "brief-script-length",
+      "type": "single",
+      "prompt": "You speak at about 120 words a minute. How long should a three-minute script be?",
+      "options": [
+        "About 200 words",
+        "About 600 words",
+        "The whole two-page memo",
+        "About 360 words"
+      ],
+      "key": {
+        "indices": [
+          3
+        ]
+      },
+      "lo": [
+        "LO6"
+      ],
+      "weight": 1,
+      "scored": true,
+      "timer": 30,
+      "displayMode": "full",
+      "explanation": "Three minutes at 120 words a minute is about 360 words; measure your own rate first.",
+      "misconceptions": [
+        "Underestimates the rate and leaves time unused",
+        "Writes for reading speed, not speaking speed",
+        "Thinks a briefing is the memo read aloud",
+        ""
+      ],
+      "liveContext": false,
+      "basis": "best",
+      "confidence": true,
+      "createdAt": 1796848458000,
+      "updatedAt": 1796848458000
+    },
+    {
+      "id": "brief-not-known",
+      "type": "single",
+      "prompt": "Why say out loud, during the briefing, that the effect was smaller in the last weeks and you do not know why yet?",
+      "options": [
+        "To lower expectations in case the rollout later fails",
+        "The panel would find it anyway; naming it first keeps your credibility",
+        "Because every briefing must list all of its limitations",
+        "It is not needed when the memo already states it"
+      ],
+      "key": {
+        "indices": [
+          1
+        ]
+      },
+      "lo": [
+        "LO6"
+      ],
+      "weight": 1,
+      "scored": true,
+      "timer": 30,
+      "displayMode": "full",
+      "explanation": "Saying what is not known, with a plan, ends that line of questioning before it starts.",
+      "misconceptions": [
+        "Treats honesty as a hedge for blame",
+        "",
+        "Thinks completeness, not relevance, decides what is said",
+        "Assumes the listeners have read the memo"
+      ],
+      "liveContext": false,
+      "basis": "best",
+      "confidence": true,
+      "createdAt": 1796848458000,
+      "updatedAt": 1796848458000
+    },
+    {
+      "id": "defend-shape",
+      "type": "single",
+      "prompt": "Finance asks: 'What if the effect is half what the pilot showed?' Which answer has the right shape?",
+      "options": [
+        "Our analysis was rigorous, randomised and checked twice, so the result is robust.",
+        "That is unlikely, given the randomised design and the size of the pilot.",
+        "Just over your limit: the cost passes SAR 60 below 2.4 points, so we check monthly.",
+        "We would need to run another pilot before anyone could answer that."
+      ],
+      "key": {
+        "indices": [
+          2
+        ]
+      },
+      "lo": [
+        "LO6"
+      ],
+      "weight": 1,
+      "scored": true,
+      "timer": 30,
+      "displayMode": "full",
+      "explanation": "A direct answer, the evidence with its number, and the limit or what you will do about it.",
+      "misconceptions": [
+        "Defends the analysis instead of answering",
+        "Dismisses the scenario without its consequence",
+        "",
+        "Avoids an answer the evidence can give"
+      ],
+      "liveContext": false,
+      "basis": "best",
+      "confidence": true,
+      "createdAt": 1796848458000,
+      "updatedAt": 1796848458000
+    },
+    {
+      "id": "defend-unanswerable",
+      "type": "single",
+      "prompt": "Asked whether reminders will reduce emergency admissions, which the pilot did not measure, what is the best answer?",
+      "options": [
+        "Probably, since patients who attend their appointments are better managed",
+        "I will send you the admissions figure straight after the meeting",
+        "That question is outside the scope of the decision before us today",
+        "We do not know: the pilot did not measure admissions; here is how to find out"
+      ],
+      "key": {
+        "indices": [
+          3
+        ]
+      },
+      "lo": [
+        "LO6"
+      ],
+      "weight": 1,
+      "scored": true,
+      "timer": 30,
+      "displayMode": "full",
+      "explanation": "Say you do not know, why the evidence is silent, and how you would find out.",
+      "misconceptions": [
+        "Offers a plausible guess as evidence",
+        "Promises a figure that does not exist",
+        "Deflects without answering",
+        ""
+      ],
+      "liveContext": false,
+      "basis": "best",
+      "confidence": true,
+      "createdAt": 1796848458000,
+      "updatedAt": 1796848458000
+    },
+    {
+      "id": "defend-hostile",
+      "type": "single",
+      "prompt": "A committee member says sharply: 'Dermatology saw nothing. Why are you wasting money there?' What comes first in your answer?",
+      "options": [
+        "An explanation of sampling error in small subgroups",
+        "A direct answer: keep it in, 301 appointments are too few to tell",
+        "Agreement with the member, to calm the room first",
+        "A reminder that the decision is for the whole cluster"
+      ],
+      "key": {
+        "indices": [
+          1
+        ]
+      },
+      "lo": [
+        "LO6"
+      ],
+      "weight": 1,
+      "scored": true,
+      "timer": 30,
+      "displayMode": "full",
+      "explanation": "Answer the question, not the tone: the direct answer first, then the evidence and its limit.",
+      "misconceptions": [
+        "Starts with method before the answer",
+        "",
+        "Concedes a point the evidence does not support",
+        "Deflects instead of answering the question asked"
+      ],
+      "liveContext": false,
+      "basis": "best",
+      "confidence": true,
+      "createdAt": 1796848458000,
+      "updatedAt": 1796848458000
+    }
+  ]
+}

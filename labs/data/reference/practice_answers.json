@@ -1,0 +1,37 @@
+{
+  "C1": {
+    "answer": "It is very unlikely to be luck.",
+    "evidence": "Patients were randomised; the effect runs from 2.5 to 6.6 points.",
+    "limit": "Randomisation rules out chance as the whole story, not a smaller effect after rollout."
+  },
+  "C2": {
+    "answer": "At half the effect it would be just over the limit.",
+    "evidence": "The cost passes SAR 60 below 2.4 points.",
+    "limit": "That is why we check monthly."
+  },
+  "C3": {
+    "answer": "They get a phone call instead.",
+    "evidence": "11.9% of appointments had no mobile; they missed 24.0%.",
+    "limit": "The pilot could not test the calls."
+  },
+  "C4": {
+    "answer": "No, keep it in.",
+    "evidence": "Only 301 appointments: too few to tell.",
+    "limit": "We look again if its monthly figures stay flat."
+  },
+  "C6": {
+    "answer": "We do not know yet.",
+    "evidence": "6.2 points in the first four weeks, 1.9 in the last four.",
+    "limit": "The monthly check will tell us."
+  },
+  "C7": {
+    "answer": "It would cost more per extra visit.",
+    "evidence": "Long-lead appointments are missed most (27.4%), but the fee is fixed.",
+    "limit": "Targeted reminders were not tested."
+  },
+  "C8": {
+    "answer": "Only once the data protection officer has cleared it.",
+    "evidence": "The Personal Data Protection Law ties use to the purpose of collection, with exceptions.",
+    "limit": "The officer decides which exception applies."
+  }
+}

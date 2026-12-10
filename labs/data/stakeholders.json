@@ -1,0 +1,22 @@
+[
+  {
+    "name": "Chief Executive",
+    "role": "Chief Executive, the decision maker",
+    "brief": "Chairs the executive committee. Knows that missed appointments are a problem, has not seen the pilot numbers. Has ten minutes. Will be asked by the board why the cluster did not wait for a national platform."
+  },
+  {
+    "name": "Operations Director",
+    "role": "Director of Outpatient Operations",
+    "brief": "Ran the pilot in the clinics and wants the platform everywhere. Knows the clinic schedules in detail. Worries about the clerks' extra work and about slots freed at short notice going unused."
+  },
+  {
+    "name": "Finance Director",
+    "role": "Finance Director",
+    "brief": "Holds the budget. Will approve only spending that costs less than SAR 60 per extra attended visit. Will ask whether the platform fee is fixed, and whether the pilot effect will last."
+  },
+  {
+    "name": "Patient Experience Lead",
+    "role": "Patient Experience Lead",
+    "brief": "Speaks for patients. Worries that older patients without a mobile are left out, that messages must be in Arabic and English, and that phone numbers are personal data used for a new purpose."
+  }
+]

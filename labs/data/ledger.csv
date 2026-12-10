@@ -1,0 +1,43 @@
+name,value,unit,source
+baseline_appointments,30000,appointments,F11; appointments_2025.csv
+baseline_missed,5901,appointments,F11
+baseline_rate,19.7,%,F11
+lead_under7_rate,11.4,%,F04
+lead_over30_rate,27.4,%,F04
+nomobile_share,11.9,%,F05
+nomobile_rate,24.0,%,F05
+old_nomobile_share,31.4,%,F05
+pilot_appointments,5012,appointments,F01; pilot.csv
+pilot_weeks,12,weeks,F01
+control_rate,18.6,%,F01
+reminder_rate,14.0,%,F01
+effect_pp,4.6,points,F01
+effect_lo,2.5,points,F01
+effect_hi,6.6,points,F01
+cost_per_visit,31,SAR,F02; costs.json
+cost_per_visit_lo,21,SAR,F02
+cost_per_visit_hi,56,SAR,F02
+cost_threshold,60,SAR,costs.json
+annual_cost,673302,SAR,costs.json; computed
+extra_visits_year,21761,visits,F01 x costs.json; computed
+breakeven_pp,2.4,points,costs.json; computed
+early_effect_pp,6.2,points,F10
+late_effect_pp,1.9,points,F10
+cancel_reminder,6.1,%,F13
+cancel_control,2.1,%,F13
+refill_pct,62,%,F13
+derm_effect_pp,0.3,points,F03
+lead_short_days,7,days,F04
+lead_long_days,30,days,F04
+relative_reduction,25,%,F01; computed
+annual_appointments,540000,appointments,costs.json
+platform_fee,640000,SAR,costs.json
+replied_rate,3.0,%,F07 (discarded)
+cost_per_visit_late,76,SAR,F10 x costs.json; computed
+call_fallback_cost,289413,SAR,F05 x costs.json; computed
+derm_appointments,301,appointments,F03
+control_per100,19,in 100,F01; computed
+reminder_per100,14,in 100,F01; computed
+fewer_per100,5,in 100,F01; computed
+fewer_per100_lo,3,in 100,F01; computed
+fewer_per100_hi,7,in 100,F01; computed

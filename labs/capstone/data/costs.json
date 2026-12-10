@@ -1,0 +1,7 @@
+{
+  "routes_total": 110,
+  "licence_sar_per_term": 210000,
+  "school_days_per_term": 90,
+  "rule": "No student's daily ride may grow beyond 60 minutes because of a routing change (directorate rule).",
+  "note": "Synthetic figures for the capstone."
+}

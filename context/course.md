@@ -1,0 +1,1539 @@
+---
+course: "Data Storytelling and Decision Briefings"
+code: "DS-308"
+version: "2027.1.0"
+scope: "course"
+language: "en"
+view: "trainee"
+source: "https://sdaiaacademy.github.io/ds-308/"
+---
+
+# Data Storytelling and Decision Briefings
+
+Turn a finished analysis into a recommendation a decision maker can act on, in two pages and ten minutes
+
+Participants turn a completed analysis into a recommendation a decision maker can act on. Analysts at Al-Nakhla Health Cluster, a fictional regional health provider, have finished a study of missed outpatient appointments and a text-reminder pilot. Participants frame the decision, build an answer-first storyline from fourteen findings of mixed value, redesign exploratory charts to explain, state uncertainty in plain Arabic and English, write a two-page decision memo and give an assessed live briefing to a panel playing the cluster's executives. Chart construction is DS-203.
+
+- **Audience:** Practitioners. Data scientists and analysts who have completed the level 200 set or can show equivalent work: an analysis they framed, carried out and explained to a stakeholder.
+- **Prerequisites:** DS-203 Exploratory Analysis and Visualisation; DS-201 Statistical Inference by Simulation; Reads confidence intervals and effect sizes; Brings a completed analysis of their own or works from the one provided
+- **Case study:** Al-Nakhla Health Cluster: Al-Nakhla Health Cluster is a fictional regional health provider whose analysts have finished a study of missed outpatient appointments (30,000 appointments in six clinics in 2025) and a randomised 12-week text-reminder pilot (5,012 appointments). Participants frame the decision for the chief executive, sort fourteen findings of mixed value, redesign the charts, put the interval into plain words, write the memo, check an assistant's summary for altered numbers and defend the recommendation. All data is synthetic and generated with a fixed seed.
+
+## Outcomes
+
+- LO1 (Applied): Analyse a decision context to name the decision maker, options, criteria and the evidence that would change the choice, given a stakeholder request and the completed analysis
+- LO2 (Applied): Draft an answer-first storyline that groups and orders the supporting reasons and discards weak findings, given fourteen findings of mixed relevance
+- LO3 (Applied): Prepare explanatory charts whose titles state the finding, annotated for one message in Arabic and English, given three exploratory charts from the analysis
+- LO4 (Applied): Draft plain-language statements of uncertainty, assumptions and risks using ranges, natural frequencies and scenarios, given pilot estimates with intervals
+- LO5 (Performance): Deliver a decision memo stating recommendation, evidence, uncertainty, alternatives and what to monitor, given a two-page limit
+- LO6 (Performance): Defend a recommendation in a live briefing under questioning, given a ten-minute slot and a panel with unseen challenges
+
+## Day 1: Find the decision
+
+From a request to a decision, and from fourteen findings to one storyline
+
+#### [day1#title] Find the decision
+
+*SDAIA Academy · Data Storytelling and Decision Briefings*
+
+Day 1: From a request to a decision, and from fourteen findings to one storyline
+
+Data Science Track · 3 teaching days + capstone day · 4 sessions · 4 labs · DS-308
+
+#### [day1#agenda] Find the decision
+
+*Today*
+
+- **Session 1 · Analyses serve decisions**: A request is not a decision: name who decides, between which options, by which test
+- **Session 2 · Know the audience**: What each reader knows, needs and will challenge, and the number that answers each challenge
+- **Session 3 · From findings to claims**: Sort findings into claims that carry the recommendation, context and discards, and see where selective reporting starts
+- **Session 4 · Answer first**: Lead with the answer, then group the reasons under three points a reader can repeat
+
+### Session 1: Analyses serve decisions
+
+#### [day1#s1] Analyses serve decisions
+
+*Session 1*
+
+- Tell a request about the past from the decision behind it
+- Name the decision maker, the options and the criteria
+- State the evidence that would change the choice
+
+#### [day1#the-case] An analysis is finished; a decision is three weeks away
+
+*Al-Nakhla Health Cluster*
+
+- **The problem:** missed outpatient appointments in six clinics
+- **The pilot:** 12 weeks, 5,012 appointments randomised to a text reminder or none
+- **The analysts** left fourteen findings, three exploratory charts and a number ledger
+- **The ask:** two pages and ten minutes on the executive committee's agenda
+
+- **The people.** The chief executive decides. The operations director runs outpatient operations, the finance director holds the budget, the patient experience lead speaks for patients. The analyst is you, for three days.
+
+#### [day1#request-is-not-decision] "Did the pilot work?" asks about the past; the decision is about next year
+
+*Read the request twice*
+
+- **What was asked.** "Did the pilot work? I need something I can decide on, not the whole analysis. Two pages at most, and ten minutes on the agenda."
+- **What must be decided.** Should the cluster buy the text-reminder platform for every outpatient clinic this year?
+
+> **What goes wrong.** Answering the literal question: "yes, it worked" leaves the chief executive to do the deciding alone.
+
+#### [day1#four-parts-of-a-frame] Four parts turn a request into a decision someone can make
+
+*A decision frame*
+
+- **Who decides.** One person or one committee, named
+- **Options.** Three or more, and "do nothing" is one
+- **Criteria.** The tests each option is judged by, each measurable
+- **What would change it.** The result that would make you recommend another option
+
+The frame fits on one page. A reviewer accepts it when they can say who decides, between what, and by which test.
+
+#### [day1#do-nothing-is-an-option] "Do nothing" stays on the list: every other option is measured against it
+
+*The baseline option*
+
+| Option | What it costs or risks |
+| --- | --- |
+| Roll out reminders to every clinic, in two phases | Platform fee and messages; patients without a mobile |
+| Remind only appointments booked over 30 days ahead | Same fee, fewer messages, misses some |
+| Extend the pilot for another 12 weeks | Three more months of misses while waiting |
+| Do nothing: keep the current process | The missed slots continue |
+
+#### [day1#size-the-problem] One appointment in five is missed: 5,901 slots in a year
+
+*Lab 1.1, recomputed from the 2025 appointments*
+
+- **30,000** appointments in six clinics, 2025
+- **5,901** missed (no-show)
+- **19.7%** miss rate
+
+Booked under 7 days ahead: 11.4% missed. Booked over 30 days ahead: 27.4% missed.
+
+#### [day1#criteria-are-measurable] A criterion is a test with a threshold, owned by someone in the room
+
+*Criteria*
+
+| Criterion | Owner | Threshold |
+| --- | --- | --- |
+| Cost per extra attended visit | Finance | under SAR 60 |
+| Fall in the miss rate | Operations | at least 2 points |
+| No group of patients worse served | Patient experience | yes or no |
+
+> **Test.** If you cannot say what number would fail it, it is a wish, not a criterion.
+
+#### [day1#what-would-change-the-choice] Write down the result that would make you recommend something else
+
+*The fourth part*
+
+- An effect too small to keep the cost per extra visit under the ceiling
+- Evidence that patients without a mobile end up worse off
+- A national platform available within the year at no cost to the cluster
+
+> **Why now.** Written before the memo, this list tells you which numbers the memo must show and which question the panel will ask.
+
+#### [day1#framing-is-ai-off] Framing is judgement: the first lab is done without an assistant
+
+*AI policy for this lab*
+
+- **AI-off.** Lab 1.1 and the supervised rewrite of the assessment
+- **AI-tutor.** Feedback on your drafts in the other labs; you write, it comments
+- **AI-full.** Polishing the capstone memo, with every number checked and logged
+
+#### [day1#check-frame] Which line belongs in the decision frame?
+
+*Checkpoint*
+
+**Question:** You are framing the chief executive's request. Which of these is a decision, written the way the frame needs it?
+
+- A. Did the text-reminder pilot work?
+- B. Should the cluster buy the reminder platform for every clinic this year?
+- C. The pilot cut missed appointments by 4.6 points
+- D. Is the cost per extra visit under SAR 60?
+
+#### [day1#lab-1-1] Decision frame (AI-off)
+
+Lab 1.1 · 25 min
+
+Recompute the size of the problem from the 2025 appointments and write a one-page decision frame for the chief executive's request, without AI, for a peer to accept.
+
+[D1_1_decision_frame.ipynb](https://sdaiaacademy.github.io/ds-308/labs/D1_1_decision_frame.ipynb)
+
+- [ ] Read the request and name what is really asked (4 min)
+- [ ] Recompute the baseline numbers from the data (7 min)
+- [ ] Decision maker, decision and options (6 min)
+- [ ] Criteria and the evidence that would change the choice (6 min)
+- [ ] Save one page and swap it with a reviewer (2 min)
+- [ ] ✱ Stretch: Frame the same request as the finance director would
+
+### Session 2: Know the audience
+
+#### [day1#s2] Know the audience
+
+*Session 2*
+
+- Map stakeholders by what they know, need and will challenge
+- Prepare the number each challenge needs
+- Order a briefing around the decision maker
+
+#### [day1#four-readers] Each reader arrives knowing something different and fearing something different
+
+*One decision, four readers*
+
+| Reader | Knows | Needs |
+| --- | --- | --- |
+| Chief executive | Misses are a problem; not the pilot numbers | A yes or no she can defend, with the cost |
+| Operations director | The clinics and the pilot from inside | A rollout the clerks can carry |
+| Finance director | The budget and the SAR 60 ceiling | Cost per extra visit, and how sure we are |
+| Patient experience lead | Complaints from older patients | Assurance nobody is left worse off |
+
+#### [day1#know-need-challenge] Three questions per reader: what they know, what they need, what they will challenge
+
+*A stakeholder map*
+
+1. **Knows** sets what you can skip and what you must explain
+2. **Needs** sets what the memo must contain for them
+3. **Will challenge** sets the number you prepare in advance
+
+> **Write the challenge as a question** in their words. You will hear it on Day 3.
+
+#### [day1#challenge-needs-a-number] Every challenge you can predict deserves a number you have already checked
+
+*Lab 1.2, computed from the pilot*
+
+| Challenge | Who | The number that answers it |
+| --- | --- | --- |
+| Will the effect last after the first months? | The finance director | 6.2, 5.7, 1.9 points in weeks 1-4, 5-8, 9-12 |
+| What happens to slots freed at short notice? | The operations director | 62% of slots cancelled ahead were refilled |
+| What about patients without a mobile? | The patient experience lead | They missed 24.0% of appointments in 2025 |
+
+#### [day1#effect-by-block] The effect was smaller in the last four weeks of the pilot
+
+*The finance director's question, answered honestly*
+
+| Item | Value |
+| --- | --- |
+| Weeks 1-4 | 6.2 points |
+| Weeks 5-8 | 5.7 points |
+| Weeks 9-12 | 1.9 points |
+
+Fewer missed appointments with a reminder than without, per four-week block (Lab 1.2).
+
+#### [day1#order-for-the-decider] Order the briefing around the decision maker, then the test that can stop it
+
+*Ordering a briefing*
+
+1. **The chief executive:** the decision and the recommendation
+2. **The finance director:** the cost criterion, which can stop it
+3. **The patient experience lead:** the risk to patients, and what protects them
+4. **The operations director:** how it is delivered
+
+> **What goes wrong.** Ordering by who is most enthusiastic. The operations director wants it most; his question matters least to whether it happens.
+
+#### [day1#curse-of-knowledge] You know the analysis too well to see what a reader does not know
+
+*The analyst's blind spot*
+
+- **The analyst writes.** "The ITT effect was 4.6 pp (95% CI 2.5 to 6.6), significant at p < 0.001."
+- **The chief executive needs.** "With a reminder, about 5 fewer appointments in every 100 were missed; the true figure could be as low as 3 or as high as 7."
+
+#### [day1#phone-numbers-are-personal-data] Using patients' phone numbers for reminders is a new use of personal data
+
+*The patient experience lead's other worry*
+
+- A phone number collected to reach a patient is personal data under the **Personal Data Protection Law**
+- The law ties processing to the purpose the data was collected for, with listed exceptions such as the person's consent
+- That question belongs to the data protection officer; the memo names it and who answers it
+
+> **For the frame.** This is a criterion with a yes or no: is the use approved?
+
+#### [day1#check-audience] Which number do you prepare for the finance director?
+
+*Checkpoint*
+
+**Question:** The finance director will approve spending only under SAR 60 per extra attended visit, and she will ask whether the effect lasts. Which number do you have ready for her?
+
+- A. 62% of slots cancelled ahead were refilled
+- B. 81% of surveyed patients want reminders
+- C. 19.7% of 2025 appointments were missed
+- D. The effect in each four-week block: 6.2, 5.7 and 1.9 points
+
+#### [day1#lab-1-2] Four stakeholders
+
+Lab 1.2 · 25 min
+
+Map the chief executive, operations, finance and patient experience by what they know, need and will challenge, and compute from the pilot the number each challenge needs.
+
+[D1_2_stakeholders.ipynb](https://sdaiaacademy.github.io/ds-308/labs/D1_2_stakeholders.ipynb)
+
+- [ ] Read the four briefs (3 min)
+- [ ] Map what each knows, needs and will challenge (8 min)
+- [ ] Compute the number each challenge needs (7 min)
+- [ ] Order the briefing for the decision maker (4 min)
+- [ ] Ask the tutor what your map misses (3 min)
+- [ ] ✱ Stretch: Add a fifth stakeholder: the clinic clerks who send the reminders
+
+### Session 3: From findings to claims
+
+#### [day1#s3] From findings to claims
+
+*Session 3*
+
+- Tell a finding, a claim and a recommendation apart
+- Discard fished subgroups, self-selected groups and small cells
+- Give a reason for every finding left out
+
+#### [day1#finding-claim-recommendation] A finding is what the data shows; a claim is why it matters; a recommendation is what to do
+
+*Three words analysts mix up*
+
+- **Finding.** Misses fell from 18.6% to 14.0% with a reminder (F01).
+- **Claim.** Reminders work: a randomised test of the option on the table.
+- **Recommendation.** Send a reminder before every outpatient appointment.
+
+#### [day1#three-buckets] Every finding goes into one of three buckets, with a reason
+
+*Sorting fourteen findings*
+
+- **Claim.** Carries the recommendation. Sound, relevant, on the decision.
+- **Context.** True and useful, but too weak or too narrow to carry weight.
+- **Discard.** Off the decision, unsound, or unsafe to publish. Kept in a list with its reason.
+
+The reference sort: 5 claims, 4 context, 5 discards.
+
+#### [day1#relevance-test] True is not enough: a finding must bear on this decision
+
+*The first test*
+
+- **F08 · lobby wait.** The average wait in the clinic lobby was 34 minutes. True, important, and about another decision.
+- **F14 · a prediction model.** An intern's model predicts who will miss (area under the curve 0.71). Not tested, not one of the options.
+
+> **Ask:** if this finding were the opposite, would the recommendation change? If not, it is not a claim.
+
+#### [day1#fished-weekday] The "best weekday" is the best of seven, picked after the fact
+
+*Lab 1.3 · trap 1*
+
+| Item | Value |
+| --- | --- |
+| Saturday | 1.9 |
+| Friday | 4.1 |
+| Monday | 4.8 |
+| Wednesday | 4.9 |
+| Tuesday | 5.1 |
+| Sunday | 5.5 |
+| Thursday | 5.9 |
+
+Points fewer missed than the control arm, by the weekday the reminder was sent (Lab 1.3). About 320 to 370 appointments each.
+
+#### [day1#self-selection] People who replied "confirm" missed 3.0%: they were coming anyway
+
+*Lab 1.3 · trap 2*
+
+- **3.0%** missed among repliers (F07)
+- **18.6%** missed in the control arm
+
+> **Self-selection.** Replying is a choice the patient makes. The randomised comparison is reminder against no reminder, never repliers against everyone else.
+
+#### [day1#small-cells] "2 of 7 in Wadi Al-Ghaf" is too small to mean anything, and small enough to identify someone
+
+*Trap 3*
+
+- **Statistically:** seven appointments say nothing about a village
+- **Privately:** in a small place, a count that small can point to a person
+- Suppress small cells in anything that leaves the analysis team, under the data classification rules
+
+#### [day1#misleading-emphasis] Every number can be true and the story still mislead
+
+*Selective reporting*
+
+| Choice | Misleading version | Honest version |
+| --- | --- | --- |
+| Which weeks | "6.2 points fewer misses" (weeks 1-4) | 4.6 points over 12 weeks, smaller at the end |
+| Which clinics | "Every clinic benefited" | Five of six; Dermatology 0.3, interval -8.1 to 8.8 |
+| Which unit | "A 25% reduction" | 4.6 points, from 18.6% to 14.0% |
+
+#### [day1#context-is-not-discard] Context findings stay in the memo, with their weakness stated
+
+*The middle bucket*
+
+- **F03 · Dermatology.** 0.3 points on 301 appointments, a wide interval. Say it; do not build an exclusion on it.
+- **F12 · the survey.** 81% want reminders, but only 9% answered. Mention at most; never as evidence of effect.
+
+#### [day1#check-findings] What do you do with the repliers' 3.0%?
+
+*Checkpoint*
+
+**Question:** Finding F07: patients who replied "confirm" to the reminder missed only 3.0% of appointments, against 18.6% in the control arm. Where does it go?
+
+- A. A claim: replying cuts misses by over 15 points
+- B. Context: it supports the recommendation
+- C. Discard, with the reason: repliers chose to reply and were coming anyway
+- D. Keep it, since the number itself is correct
+
+#### [day1#lab-1-3] Sort fourteen findings
+
+Lab 1.3 · 25 min
+
+Sort the analysts' fourteen findings into claims, context and discards with a reason each, and test two traps (the best weekday and the repliers) in the pilot data.
+
+[D1_3_sort_findings.ipynb](https://sdaiaacademy.github.io/ds-308/labs/D1_3_sort_findings.ipynb)
+
+- [ ] Read the fourteen findings against the decision (4 min)
+- [ ] Sort each into claim, context or discard, with a reason (9 min)
+- [ ] Test two traps in the data: the best weekday and the repliers (5 min)
+- [ ] Compare with a peer, then with the key (5 min)
+- [ ] Save the sorted list (2 min)
+- [ ] ✱ Stretch: Rewrite one discarded finding so it could honestly serve as context
+
+### Session 4: Answer first
+
+#### [day1#s4] Answer first
+
+*Session 4*
+
+- Write situation, complication, question and answer
+- Write a headline a reader could act on alone
+- Group findings under three supporting points
+
+#### [day1#two-orders] An analysis ends with the answer; a briefing starts with it
+
+*Answer first*
+
+1. **How you found it** data, methods, results
+2. **The answer** on the last page
+
+1. **The answer** in the first sentence
+2. **Why to believe it** three points, then the detail
+
+#### [day1#scqa] Four sentences take the reader from what they accept to what you recommend
+
+*Situation, complication, question, answer*
+
+| Part | At Al-Nakhla |
+| --- | --- |
+| Situation | One outpatient appointment in five is missed across the cluster's clinics. |
+| Complication | A 12-week randomised pilot of text reminders has ended, and the platform must be bought or dropped. |
+| Question | Should the cluster send text reminders for every outpatient appointment? |
+| Answer | Yes: roll them out in two phases, with a phone call for patients without a mobile. |
+
+#### [day1#the-headline] A headline a reader could act on alone: the action and the one number
+
+*The headline test*
+
+- Send a text reminder before every outpatient appointment: in the pilot it cut missed appointments by 4.6 points, at about SAR 31 per extra visit.
+
+- 25 words, under the 30-word limit of Lab 1.4
+- Every number in it is in the ledger
+
+#### [day1#three-points] Three points answer "why should I believe the headline?"
+
+*Group the reasons*
+
+1. **The problem is large and steady:** 5,901 missed slots in 2025 in six clinics (F11, F04)
+2. **Reminders work and pay for themselves:** 4.6 points fewer misses, SAR 31 per extra visit against a SAR 60 ceiling (F01, F02, F13)
+3. **Two risks have a plan:** a phone call for patients without a mobile, and a monthly check of the effect (F05, F10)
+
+#### [day1#mece] Points that do not overlap and together leave nothing out
+
+*Grouping rules*
+
+- No finding sits under two points
+- Every claim supports some point
+- No discarded finding comes back
+- Points ordered the way the decision maker will ask
+
+> **The name for it.** Mutually exclusive, collectively exhaustive (MECE). Use the idea, not the jargon, with your readers.
+
+#### [day1#peer-test] If a peer cannot repeat it after one reading, it is not finished
+
+*Testing a storyline*
+
+1. **30 seconds** the peer reads the headline and points
+2. **Hide it** they say back what to do and why
+3. **Compare** was the action kept? a number?
+
+> **Usual result.** The action survives; the numbers do not. Keep one number in the headline, rounded, with its unit.
+
+#### [day1#tutor-feedback] The tutor comments on your draft; it does not write it
+
+*AI-tutor*
+
+Prompt for Free hosted model:
+
+```text
+You are a tutor for analysts learning to brief decision makers.
+Give at most five short bullet points of feedback. Do not rewrite it.
+Never add a number that is not in the draft.
+```
+
+- Runs on a free hosted model when a key is set
+- Without one, a rule-based stand-in checks length, units and jargon, and says it is a stand-in
+- You decide what to change
+
+#### [day1#check-answer-first] Which opening sentence is answer first?
+
+*Checkpoint*
+
+**Question:** You have ten minutes with the executive committee. Which first sentence follows the answer-first structure?
+
+- A. We ran a 12-week randomised pilot on 5,012 appointments.
+- B. One outpatient appointment in five is missed.
+- C. Send a reminder before every appointment: it cut misses by 4.6 points.
+- D. Should we buy the reminder platform for every clinic?
+
+#### [day1#lab-1-4] Headline and three points
+
+Lab 1.4 · 25 min
+
+Write the situation, complication, question and answer, a headline of 30 words or fewer and three supporting points with their findings, then test them on a peer.
+
+[D1_4_answer_first.ipynb](https://sdaiaacademy.github.io/ds-308/labs/D1_4_answer_first.ipynb)
+
+- [ ] Situation, complication, question, answer (5 min)
+- [ ] Write the headline (5 min)
+- [ ] Group three supporting points with their findings (7 min)
+- [ ] Peer test: can they repeat it after one reading? (5 min)
+- [ ] Tutor feedback and one revision (3 min)
+- [ ] ✱ Stretch: The same storyline for the finance director in 50 words
+
+#### [day1#wrap-up] Three things to keep
+
+*Day 1 · wrap-up*
+
+- **Frame first.** Who decides, between which options, by which test, and what would change your mind.
+- **Sort with reasons.** Claims carry the recommendation; every discard has its reason written down.
+- **Answer first.** A headline a reader could act on alone, then three points they can repeat.
+
+#### [day1#next] Day 2: Make it clear
+
+*Next*
+
+Tomorrow the storyline gets its charts and its uncertainty in plain words. Finish any lab at home; each one starts from supplied files.
+
+## Day 2: Make it clear
+
+Charts that explain, and uncertainty in words a reader can use
+
+#### [day2#title] Make it clear
+
+*SDAIA Academy · Data Storytelling and Decision Briefings*
+
+Day 2: Charts that explain, and uncertainty in words a reader can use
+
+Data Science Track · 3 teaching days + capstone day · 4 sessions · 4 labs · DS-308
+
+#### [day2#agenda] Make it clear
+
+*Today*
+
+- **Session 1 · Charts that explain**: An exploratory chart answers your questions; an explanatory chart answers the reader's, with the finding in its title
+- **Session 2 · Annotation and emphasis**: One message per chart: direct labels, one colour for emphasis, one annotation, in Arabic and English
+- **Session 3 · Uncertainty people can use**: Ranges and natural frequencies, and why words such as 'likely' are read so differently
+- **Session 4 · What would change our mind**: The assumptions under a recommendation, the result that would reverse it, scenarios, and who could be harmed
+
+#### [day2#review-day1] Which finding carries the recommendation?
+
+*Review of Day 1*
+
+**Question:** You are sorting the analysts' findings for the chief executive's decision on reminders. Which one is a claim, not context or a discard?
+
+- A. 81% of surveyed patients said they would like reminders
+- B. The average wait in the clinic lobby was 34 minutes
+- C. Reminders cut missed appointments from 18.6% to 14.0% in a randomised pilot
+- D. Reminders sent on Thursdays cut misses by 5.9 points
+
+### Session 1: Charts that explain
+
+#### [day2#s1] Charts that explain
+
+*Session 1*
+
+- Tell an exploratory chart from an explanatory one
+- Write a chart title that states the finding
+- Remove what does not serve the finding
+
+#### [day2#exploratory-vs-explanatory] An exploratory chart answers your question; an explanatory chart answers the reader's
+
+*Two jobs for a chart*
+
+- **Exploratory.** For you, while you look. Many charts, default settings, titles that name variables. Fast and disposable.
+- **Explanatory.** For a reader with ten minutes. One chart per message, the finding in the title, nothing that does not serve it.
+
+> **What goes wrong.** Pasting the exploratory chart into the memo because it is correct. Correct is not the same as clear.
+
+#### [day2#recap-marks-encodings] Building a chart is DS-203; this course decides what the chart says
+
+*Recap from DS-203*
+
+- A chart maps data to **marks** (bars, lines, points) through **encodings** (position, length, colour)
+- Position and length are read most accurately; colour is for grouping and emphasis
+- The labs use Vega-Altair, a Python interface to the Vega-Lite grammar; ggplot2 or a business intelligence tool work the same way
+
+#### [day2#lead-chart-before] The analysts' lead-time chart is correct, and the reader still has to find the point
+
+*The analysts' chart*
+
+Figure: Bar chart titled no_show_rate by lead_band: four bars in alphabetical order, each a different colour, with a legend repeating the band names
+
+- The title names two variables
+- Bands in alphabetical order, not by days
+- Four colours that mean nothing, and a legend for them
+- Axis titles in code: `no_show_rate`
+
+#### [day2#title-states-finding] Write the finding in the title, with its number
+
+*The single biggest change*
+
+| Before: names variables | After: states the finding |
+| --- | --- |
+| `no_show_rate by lead_band` | Appointments booked over 30 days ahead were missed 27.4% of the time |
+| `rate by month, clinic` | About one appointment in five was missed in every month of 2025 |
+| `has_mobile x age_band` | Half the appointments of patients aged 75 or over had no mobile to remind |
+
+The subtitle says what is measured: the comparison, the population, the year.
+
+#### [day2#lead-chart-after] Same data: ordered bands, one highlight, the finding on top
+
+*Lab 2.1, the lead-time chart rebuilt*
+
+Figure: Bar chart titled: appointments booked over 30 days ahead were missed 27.4% of the time, against 11.4% when booked under 7 days ahead. Bands in order of days, grey bars with the over 30 days bar in coral
+
+#### [day2#remove-what-does-not-serve] Everything on the chart either serves the finding or competes with it
+
+*Subtract before you add*
+
+- **Legend**: replace with direct labels or an axis
+- **Colours**: one for the message, grey for the rest
+- **Gridlines and borders**: off, unless the reader reads values
+- **Code names**: replace with words
+
+> **Keep** what protects the reader from misreading: a zero baseline for bars, the unit, the population.
+
+#### [day2#monthly-before-after] Six tangled clinic lines become one line that says the year was steady
+
+*Lab 2.1, the monthly chart*
+
+Figure: Before: six coloured lines, one per clinic, crossing each other month by month, with a legend
+
+Figure: After: one line for the cluster, between 18.3% and 22.0% in every month of 2025, titled about one appointment in five was missed in every month
+
+#### [day2#mobile-after] The chart that surprises the committee is the one about who is left out
+
+*Lab 2.1, the third chart*
+
+Figure: Bar chart of the share of appointments without a registered mobile by age band: 5.0% for 0 to 17, 2.8% for 18 to 39, 5.5% for 40 to 59, 20.3% for 60 to 74 and 51.3% for 75 or over, highlighted
+
+#### [day2#check-explanatory] Which title makes the chart explanatory?
+
+*Checkpoint*
+
+**Question:** A bar chart shows the miss rate for four lead-time bands, from 11.4% to 27.4%. Which title turns it into an explanatory chart?
+
+- A. Appointments booked over 30 days ahead were missed 27.4% of the time
+- B. Miss rate by booking lead time, 2025
+- C. Lead time and attendance: an overview
+- D. Remind only appointments booked far ahead
+
+#### [day2#lab-2-1] Charts retitled as findings
+
+Lab 2.1 · 25 min
+
+Rebuild the analysts' three exploratory charts in Vega-Altair so each title states its finding and everything that does not serve it goes, with a note on each change.
+
+[D2_1_explanatory_charts.ipynb](https://sdaiaacademy.github.io/ds-308/labs/D2_1_explanatory_charts.ipynb)
+
+- [ ] Audit the three exploratory charts (4 min)
+- [ ] Compute the finding each chart shows (6 min)
+- [ ] Rebuild the lead-time chart: title, order, one highlight (6 min)
+- [ ] Rebuild the other two charts (6 min)
+- [ ] Note each change and save before and after (3 min)
+- [ ] ✱ Stretch: Rebuild one of the charts in ggplot2 or a business intelligence tool
+
+### Session 2: Annotation and emphasis
+
+#### [day2#s2] Annotation and emphasis
+
+*Session 2*
+
+- Choose the one message a chart carries
+- Replace a legend with direct labels and one annotation
+- Lay out the same chart in Arabic with the same numbers
+
+#### [day2#one-message] Decide the one message the chart carries, in one sentence
+
+*Before you draw*
+
+- Reminders cut missed appointments in every block, but the gap narrowed to 1.9 points in weeks 9 to 12.
+
+- At most 20 words, with a number: it becomes the title
+- Everything else on the chart either supports that sentence or goes
+
+#### [day2#pilot-by-block] The gap between the arms was 6.2, 5.7 and then 1.9 points
+
+*Lab 2.2, computed from the pilot*
+
+| Block | No reminder | With a reminder | Gap |
+| --- | --- | --- | --- |
+| Weeks 1-4 | 18.7% | 12.5% | 6.2 |
+| Weeks 5-8 | 19.1% | 13.4% | 5.7 |
+| Weeks 9-12 | 17.9% | 16.0% | 1.9 |
+
+#### [day2#direct-labels] Label the lines where they end, and drop the legend
+
+*Legends make readers look away*
+
+1. **With a legend** eye on the line, then the legend, then back to the line
+2. **Direct labels** the name and the last value sit at the end of each line
+
+> **Bonus.** Direct labels do not depend on telling colours apart.
+
+#### [day2#one-colour] The reminder line in colour, the comparison in grey
+
+*Colour is emphasis*
+
+- **The subject.** The line the message is about: a strong colour, thicker
+- **The comparison.** Grey: present, readable, quiet
+- **The annotation.** One accent, at the point that matters
+
+#### [day2#pilot-chart-annotated] One annotation, at the moment the message is about
+
+*Lab 2.2, the English version*
+
+Figure: Line chart of missed appointments by four-week block: the reminder line in blue at 12.5%, 13.4% and 16.0%, the no-reminder line in grey at 18.7%, 19.1% and 17.9%, labelled at their ends, with one note at weeks 9 to 12: gap 1.9 points, check monthly after rollout
+
+#### [day2#bilingual-rules] Two languages, one table of numbers
+
+*Arabic and English*
+
+- Both versions draw from the **same data**: only the words change
+- **Western digits** in both, as the memo and the ledger use them
+- The Arabic title states the same finding and is aligned to the right
+- Decide the direction of the time axis once, and keep it in every chart
+
+> **What goes wrong.** Retyping numbers into the second version. One digit changes, and the panel finds it.
+
+#### [day2#pilot-chart-arabic] The same chart for an Arabic reader, with the same numbers
+
+*Lab 2.2, the Arabic version*
+
+Figure: The same line chart with Arabic title, labels and annotation, the title aligned to the right, and the same values in Western digits: 12.5%, 13.4%, 16.0% with a reminder and 18.7%, 19.1%, 17.9% without
+
+#### [day2#check-annotation] What should the one annotation say?
+
+*Checkpoint*
+
+**Question:** Your pilot chart shows the gap between the arms shrinking to 1.9 points in weeks 9 to 12. You may add one annotation. Which one?
+
+- A. Weeks 9-12: 16.0% and 17.9%
+- B. Randomised, about 830 appointments per arm per block
+- C. Reminders stopped working after week 8
+- D. Gap 1.9 points: check monthly after rollout
+
+#### [day2#lab-2-2] The pilot chart in two languages
+
+Lab 2.2 · 25 min
+
+Annotate the pilot chart for one message, with direct labels and one annotation, then make the Arabic version with the same numbers.
+
+[D2_2_bilingual_annotation.ipynb](https://sdaiaacademy.github.io/ds-308/labs/D2_2_bilingual_annotation.ipynb)
+
+- [ ] Build the pilot chart by four-week block (4 min)
+- [ ] Choose the one message (3 min)
+- [ ] Direct labels instead of a legend (5 min)
+- [ ] One annotation where it matters (5 min)
+- [ ] The Arabic version with the same numbers (6 min)
+- [ ] Save both and compare them side by side (2 min)
+- [ ] ✱ Stretch: One bilingual chart for a printed memo
+
+### Session 3: Uncertainty people can use
+
+#### [day2#s3] Uncertainty people can use
+
+*Session 3*
+
+- Restate an interval as a range in natural frequencies
+- Avoid verbal probability words that readers misread
+- Test a statement on a non-specialist
+
+#### [day2#interval-answers-how-sure] 4.6 points fewer misses, and the interval says how sure: 2.5 to 6.6
+
+*What the analysis gives you*
+
+- **18.6%** missed without a reminder
+- **14.0%** missed with a reminder
+- **2.5 to 6.6** points fewer, 95% interval
+
+#### [day2#two-methods-agree] A bootstrap gives the same range: the method is not the message
+
+*Where the interval comes from*
+
+| Method | Interval, points |
+| --- | --- |
+| Normal approximation | 2.5 to 6.6 |
+| Bootstrap, 4,000 resamples | 2.6 to 6.5 |
+
+Resampling each arm with replacement, the middle 95% of the differences (DS-201).
+
+#### [day2#natural-frequencies] Say it as people out of a group: about 5 fewer missed in every 100
+
+*Natural frequencies*
+
+- **19 in 100** missed without a reminder
+- **14 in 100** missed with a reminder
+- **3 to 7** fewer in every 100, the range
+
+Per 1,000 appointments: 186 and 140 missed, 46 fewer (between 25 and 66).
+
+#### [day2#verbal-probability] "Likely" meant anything from 40% to 90% to the same 46 readers
+
+*Words readers misread*
+
+| Phrase | Median answer | Middle 80% of answers |
+| --- | --- | --- |
+| Almost certainly | 95% | 85% to 99% |
+| Likely | 70% | 60% to 86% |
+| We believe | 70% | 50% to 85% |
+| We doubt | 25% | 9% to 43% |
+| Unlikely | 20% | 9% to 35% |
+
+#### [day2#absolute-before-relative] "A 25% reduction" and "4.6 points fewer" are the same result; lead with the one people can picture
+
+*Absolute and relative*
+
+- **Relative.** 25% fewer missed appointments. Sounds large; hides that the start was 18.6%.
+- **Absolute.** From about 19 to about 14 in every 100. The reader sees the start and the end.
+
+> **Rule.** Absolute first, in natural frequencies. Add the relative figure only if someone asks for it.
+
+#### [day2#the-paragraph] 58 words a chief executive can restate after one reading
+
+*Lab 2.3, the reference paragraph*
+
+- Without a reminder, about 19 in every 100 appointments were missed; with a text reminder, about 14. So reminders saved about 5 appointments in every 100. The true saving could be as low as 3 or as high as 7 in every 100. Even at the low end, the cost per extra visit stays under the finance ceiling.
+
+- No "confidence interval", no "percentage points", no "significant"
+- The range as two numbers, and what the range means for the decision
+
+#### [day2#timed-restatement] The test is whether a non-specialist restates it correctly, against a timer
+
+*The evidence for this outcome*
+
+1. **Read once** 30 seconds, then hide the paragraph
+2. **Restate** in their own words, timed
+3. **Score** the saving and a range kept, within a minute
+
+#### [day2#check-uncertainty] Which sentence will a non-specialist restate correctly?
+
+*Checkpoint*
+
+**Question:** You must tell the chief executive what the pilot found and how sure you are. Which sentence works best?
+
+- A. The effect was 4.6 percentage points (95% CI 2.5 to 6.6)
+- B. About 5 fewer missed in every 100 appointments, and somewhere between 3 and 7
+- C. Reminders very likely reduce missed appointments
+- D. Reminders cut missed appointments by 25%
+
+#### [day2#lab-2-3] An interval in natural frequencies
+
+Lab 2.3 · 25 min
+
+Recompute the pilot's interval, check it with a bootstrap, rewrite it as natural frequencies per 100 and per 1,000 appointments, and time a non-specialist restating it.
+
+[D2_3_natural_frequencies.ipynb](https://sdaiaacademy.github.io/ds-308/labs/D2_3_natural_frequencies.ipynb)
+
+- [ ] Recompute the effect and its interval (5 min)
+- [ ] Bootstrap the interval and compare (4 min)
+- [ ] Rewrite it as natural frequencies per 100 and per 1,000 (6 min)
+- [ ] Write the paragraph without jargon (5 min)
+- [ ] Timed test on a non-specialist (5 min)
+- [ ] ✱ Stretch: The same paragraph in Arabic, with the same numbers
+
+### Session 4: What would change our mind
+
+#### [day2#s4] What would change our mind
+
+*Session 4*
+
+- List the assumptions a recommendation rests on
+- Compute the result that would reverse it
+- Name who could be harmed and what protects them
+
+#### [day2#assumptions-under-it] Every recommendation rests on assumptions; list them with the sign that one has failed
+
+*What the recommendation rests on*
+
+| Assumption | You would see, if it were wrong |
+| --- | --- |
+| The pilot's effect holds in every clinic | The miss rate falls by less than the break-even |
+| The effect stops fading | The monthly gap keeps shrinking |
+| Fee and message price stay as quoted | Cost per visit over the ceiling at the same effect |
+| Patients without a mobile can be reached | Their miss rate rises |
+
+#### [day2#break-even] Below 2.4 points, each extra visit costs more than SAR 60
+
+*Lab 2.4, from costs.json*
+
+```python
+# file: Lab 2.4 · break-even
+reminded = 540_000 * mobile_share
+annual = 640_000 + 0.07 * reminded
+# SAR per visit = annual / (effect/100 * reminded)
+breakeven = 100 * annual / (60 * reminded)
+```
+
+- **2.4** points: the break-even effect
+- **2.5** points: the low end of the pilot's interval
+
+#### [day2#three-scenarios] Three scenarios: two pass finance's test, one fails it
+
+*Lab 2.4*
+
+| Scenario | Effect, points | SAR per extra visit |
+| --- | --- | --- |
+| The pilot's effect | 4.6 | 31 |
+| Low end of the interval | 2.5 | 56 |
+| Weeks 9 to 12 only | 1.9 | 76 |
+
+The ceiling is SAR 60 per extra attended visit.
+
+#### [day2#cost-curve] The cost per extra visit climbs steeply as the effect shrinks
+
+*Lab 2.4 stretch*
+
+Figure: Curve of SAR per extra visit against the effect from 1 to 8 points, falling from over 140 to under 20, crossing the dashed SAR 60 ceiling at 2.4 points, with the pilot's interval from 2.5 to 6.6 shaded
+
+#### [day2#who-could-be-harmed] The patients the pilot could not include are the ones most likely to miss
+
+*Who could be harmed*
+
+- **11.9%** of 2025 appointments had no registered mobile
+- **24.0%** of their appointments were missed
+- **31.4%** of appointments for patients aged 60 or over had no mobile
+
+#### [day2#protection-costs] A phone call in place of the text adds about SAR 289,000 a year
+
+*Protecting them has a price*
+
+- Reminders alone: SAR 673,302 a year
+- With a call for every appointment without a mobile: SAR 962,715 a year
+- The pilot cannot say whether calls cut misses: that is a **limit to state**, not to hide
+
+#### [day2#reversal-statement] Say in advance what result would make you change your recommendation
+
+*The sentence that makes you credible*
+
+- If, after rollout, reminders cut missed appointments by less than 2.4 points for two months in a row, the cost per extra visit is over SAR 60 and we would return to the committee to narrow reminders to appointments booked over 30 days ahead.
+
+- The measure, the threshold, and what you would do
+- It goes into the memo's "What we will monitor"
+
+#### [day2#check-reversal] Which result should reverse the recommendation?
+
+*Checkpoint*
+
+**Question:** Finance's ceiling is SAR 60 per extra attended visit, which the pilot's costs reach at an effect of 2.4 points. After rollout, which result should send you back to the committee?
+
+- A. One month in which the effect is 2.1 points
+- B. An effect of 3.5 points, below the pilot's 4.6
+- C. An effect below 2.4 points for two months in a row
+- D. A fall in patient satisfaction with the messages
+
+#### [day2#lab-2-4] Assumptions and the reversal point
+
+Lab 2.4 · 25 min
+
+List the assumptions under the recommendation, compute the break-even effect and three scenarios, and name who could be harmed and what the fallback costs.
+
+[D2_4_what_would_change.ipynb](https://sdaiaacademy.github.io/ds-308/labs/D2_4_what_would_change.ipynb)
+
+- [ ] List the assumptions behind the recommendation (5 min)
+- [ ] Compute the break-even effect (5 min)
+- [ ] Three scenarios: cost per extra visit (6 min)
+- [ ] Who could be harmed, and the fallback's cost (5 min)
+- [ ] Write the reversal statement (4 min)
+- [ ] ✱ Stretch: A chart of cost per extra visit against the effect, with the ceiling marked
+
+#### [day2#wrap-up] Three things to keep
+
+*Day 2 · wrap-up*
+
+- **The title is the finding.** One message per chart, one colour for it, direct labels, one annotation; the same numbers in both languages.
+- **Frequencies, not jargon.** About 5 fewer in every 100, between 3 and 7. Test it on someone who is not an analyst.
+- **Name the reversal.** The assumptions, the break-even, the scenarios, and who could be harmed.
+
+#### [day2#next] Day 3: Brief and defend
+
+*Next*
+
+Tomorrow you write the memo, check an assistant's summary number by number, and brief and defend the recommendation out loud.
+
+## Day 3: Brief and defend
+
+The two-page memo, the numbers checked, the briefing defended
+
+#### [day3#title] Brief and defend
+
+*SDAIA Academy · Data Storytelling and Decision Briefings*
+
+Day 3: The two-page memo, the numbers checked, the briefing defended
+
+Data Science Track · 3 teaching days + capstone day · 4 sessions · 4 labs · DS-308
+
+#### [day3#agenda] Brief and defend
+
+*Today*
+
+- **Session 1 · The two-page memo**: A memo the decision maker can act on: recommendation, evidence, uncertainty, alternatives, what to monitor, limits
+- **Session 2 · Checking AI-drafted material**: Assistants alter and invent numbers fluently: extract every number, match it to its source, log every error
+- **Session 3 · Spoken briefings**: A briefing is not the memo read aloud: answer first, signposts, timing, and saying what is not known
+- **Session 4 · Handling hard questions**: Answer, evidence, limit; and when the evidence cannot answer, say so and say how you would find out
+
+#### [day3#review-day2] How do you state the pilot's result for the chief executive?
+
+*Review of Day 2*
+
+**Question:** The pilot's effect is 4.6 points, with a 95% interval of 2.5 to 6.6. Which sentence goes in the memo's body?
+
+- A. 4.6 pp (95% CI 2.5 to 6.6)
+- B. About 5 fewer missed in every 100 appointments, somewhere between 3 and 7
+- C. Reminders very likely reduce missed appointments
+- D. A 25% reduction in missed appointments
+
+### Session 1: The two-page memo
+
+#### [day3#s1] The two-page memo
+
+*Session 1*
+
+- Write a recommendation paragraph that leads
+- Support it with three points, each with its number and source
+- Trace every number to the number ledger
+
+#### [day3#memo-anatomy] Six sections, in the order the decision maker needs them
+
+*The two-page template*
+
+| Section | What it holds |
+| --- | --- |
+| 1. Recommendation | What to do, by when, at what cost: the answer first |
+| 2. Evidence | Three points, each one claim with its number and source |
+| 3. Uncertainty | The range in natural frequencies; the assumptions that matter |
+| 4. Alternatives considered | Each option, and why it was not chosen |
+| 5. What we will monitor | The measure, the threshold, who checks |
+| 6. Limits and who could be harmed | What the analysis cannot say; who could be left behind |
+
+#### [day3#recommendation-leads] The first paragraph must be enough to decide
+
+*Section 1, from the reference memo*
+
+- Buy the text-reminder platform and send a reminder before every outpatient appointment, in two phases, with a phone call for patients who have no registered mobile. In the pilot, reminders cut missed appointments by 4.6 points, at about SAR 31 per extra attended visit, under finance's ceiling of SAR 60. We will check the effect every month and return to the committee if it falls below 2.4 points.
+
+- The action first; then the one number, the cost against the test, the protection, the condition
+
+#### [day3#evidence-points] Each evidence point: one claim, its number, its source
+
+*Section 2*
+
+1. **Missed appointments are a large, steady loss.** 5,901 of 30,000 missed in 2025. (F11, F04)
+2. **Reminders work.** Randomised, 5,012 appointments: 18.6% missed without, 14.0% with. (F01)
+3. **They pay for themselves.** About SAR 31 per extra visit; SAR 56 at the low end. (F02, F13)
+
+> **The source in brackets** lets a reviewer audit a claim in seconds.
+
+#### [day3#number-ledger] Every number in the memo comes from one list, with its unit and its source
+
+*The number ledger*
+
+| name | value | unit | source |
+| --- | --- | --- | --- |
+| `effect_pp` | 4.6 | points | F01 |
+| `cost_per_visit` | 31 | SAR | F02; costs.json |
+| `breakeven_pp` | 2.4 | points | costs.json; computed |
+| `nomobile_share` | 11.9 | % | F05 |
+
+Four of the 42 rows of `labs/data/ledger.csv`.
+
+#### [day3#trace-every-number] Trace every number before anyone else reads the draft
+
+*Lab 3.1, step 4*
+
+```python
+# file: Lab 3.1
+draft = rec + "\n" + "\n".join(ev)
+missing = U.untraced(draft)
+U.check(not missing,
+        "every number is in the ledger")
+```
+
+- Lists each number with the ledger entry it matches
+- A number with no match is a typo, a rounding the ledger lacks, or a number nobody approved
+- Fix it, or add it to the ledger with its source: never leave it untraced
+
+#### [day3#monitor-and-limits] What you will monitor, and who could be harmed, are part of the recommendation
+
+*Sections 5 and 6*
+
+- **Monitor.** The monthly gap between clinics with and without reminders in phase one; review below 2.4 points two months running. The miss rate of patients without a mobile (24.0% in 2025) must not rise.
+- **Limits and harm.** 11.9% of appointments had no mobile; the pilot could not include them. Calls cost about SAR 289,413 a year and are untested. Dermatology: too few to decide.
+
+#### [day3#two-pages] Two pages forces the choices a decision maker would otherwise make for you
+
+*The limit is the point*
+
+- **504** words in the reference memo
+- **6** sections
+- **0** numbers outside the ledger
+
+> **What goes wrong.** Filling two pages because they are there. The limit is a ceiling, not a target.
+
+#### [day3#check-memo] A number in your draft is not in the ledger. What do you do?
+
+*Checkpoint*
+
+**Question:** Your evidence section says "about SAR 30 per extra visit". The ledger holds 31. The memo goes to the committee tomorrow.
+
+- A. Keep 30: it is close enough and easier to say
+- B. Remove the cost from the evidence section and keep the rest
+- C. Change the ledger to 30 to match the memo
+- D. Write 31, or get a rounded figure approved and added to the ledger
+
+#### [day3#lab-3-1] Recommendation and evidence
+
+Lab 3.1 · 25 min
+
+Draft the memo's recommendation and evidence sections from the two-page template, with every number traced to the number ledger.
+
+[D3_1_decision_memo.ipynb](https://sdaiaacademy.github.io/ds-308/labs/D3_1_decision_memo.ipynb)
+
+- [ ] Read the template and the reference storyline (3 min)
+- [ ] Write the recommendation paragraph (7 min)
+- [ ] Write the evidence section: three points (8 min)
+- [ ] Trace every number to the ledger (5 min)
+- [ ] Check the length and save (2 min)
+- [ ] ✱ Stretch: Draft the alternatives section
+
+### Session 2: Checking AI-drafted material
+
+#### [day3#s2] Checking AI-drafted material
+
+*Session 2*
+
+- Extract every number and its unit from a draft
+- Match each number to its source and classify the errors
+- Keep a verification log a reviewer can audit
+
+#### [day3#raqim-reads-well] Raqim's summary reads well, and seven of its claims are wrong
+
+*An assistant-drafted summary*
+
+- "The 12-week text-reminder pilot covered 5,200 appointments. Missed appointments fell from 18.6% to 14.0%, a reduction of 46% (95% interval 4.0 to 5.2 points). Every clinic benefited."
+
+The first paragraph of `labs/data/raqim_summary.md`.
+
+#### [day3#four-kinds] Four kinds of error, each with its own way of hiding
+
+*How drafted numbers go wrong*
+
+- **Altered.** A real number, changed: 5,012 became 5,200
+- **Wrong unit.** 4.6 points became "a reduction of 46%"
+- **Invented.** "SAR 3.2 million a year": never computed
+- **Overstated.** "Every clinic benefited": no number, still false
+
+#### [day3#extract-match-log] Extract every number, match it to its source, log every error
+
+*The method*
+
+1. **1 · Extract** every number with its unit
+2. **2 · Match** each against the ledger
+3. **3 · Read** the claims with no number
+4. **4 · Log** claim, kind, truth
+
+#### [day3#match-results] Eight of fifteen numbers are not in the ledger, and one of those is not an error
+
+*Lab 3.2, steps 2 and 3*
+
+| In the draft | In the ledger |
+| --- | --- |
+| 5,200 appointments | 5,012 |
+| 46% | 4.6 points; relative 25% |
+| 4.0 to 5.2 points | 2.5 to 6.6 |
+| SAR 22 | SAR 31 |
+| 21% without a mobile | 11.9% |
+| 95% | the interval's level: not an error |
+
+#### [day3#narrowed-interval] A narrowed interval makes the result look surer than it is
+
+*The most dangerous error*
+
+| Item | Value |
+| --- | --- |
+| Ledger | 2.5 to 6.6 |
+| Raqim | 4.0 to 5.2 |
+
+Width of the 95% interval, in points: 4.1 in the analysis, 1.2 in the draft.
+
+#### [day3#genai-guideline] Government guidance asks users to verify generative AI output before official use
+
+*The national reference*
+
+- SDAIA's Generative AI Guideline for Government warns that outputs may be inaccurate, outdated or misleading
+- It asks users to check accuracy, especially in official reports, and to keep a person reviewing results in decisions that affect people
+- The course's policy follows it: AI-full for polishing the capstone memo, with every number checked and logged
+
+#### [day3#check-verify] What kind of error is "a reduction of 46%"?
+
+*Checkpoint*
+
+**Question:** The analysis found 4.6 percentage points fewer missed appointments (from 18.6% to 14.0%). The assistant wrote "a reduction of 46%". How do you log it?
+
+- A. Wrong unit: 4.6 points became 46%; the relative reduction is 25%
+- B. Correct: it is the relative reduction
+- C. Invented: no such number exists in the analysis
+- D. Overstated: the wording is a little strong
+
+#### [day3#lab-3-2] Verify an assistant's summary
+
+Lab 3.2 · 25 min
+
+Check every number in Raqim's assistant-drafted summary against the ledger and log each error by kind: altered, invented, wrong unit, overstated.
+
+[D3_2_verify_numbers.ipynb](https://sdaiaacademy.github.io/ds-308/labs/D3_2_verify_numbers.ipynb)
+
+- [ ] Read the summary as the decision maker would (3 min)
+- [ ] Extract every number with its unit (6 min)
+- [ ] Match each number against the ledger (6 min)
+- [ ] Find the claims that carry no number (4 min)
+- [ ] Log the errors and their kinds (6 min)
+- [ ] ✱ Stretch: Ask a free hosted model for its own summary and check it the same way
+
+### Session 3: Spoken briefings
+
+#### [day3#s3] Spoken briefings
+
+*Session 3*
+
+- Cut a memo to a timed spoken script
+- Put the answer in the first 30 seconds
+- Use timed feedback to revise a delivery
+
+#### [day3#not-the-memo-aloud] A briefing is not the memo read aloud: a listener cannot go back
+
+*Speaking is a different text*
+
+- **The memo.** 504 words, six headings, about thirty numbers. The reader skims, rereads, checks a figure.
+- **The three-minute briefing.** 325 words, five signposts, a handful of round numbers, each said in words a listener can hold.
+
+#### [day3#speaking-rate] Measure your own speaking rate before you write a timed script
+
+*Lab 3.3, step 1*
+
+- **58** words in the test paragraph
+- **30 s** to read it at meeting pace
+- **116** words a minute: 348 words in three minutes
+
+#### [day3#spoken-structure] Answer, three reasons, one condition, the answer again
+
+*A spoken structure*
+
+1. **Answer** in the first 30 seconds, with one number
+2. **First, second, third** one reason and one number each
+3. **The condition** what you do not know, and how you will find out
+4. **Close** the answer again, then questions
+
+#### [day3#first-thirty-seconds] In 30 seconds the committee knows what you recommend and why it is affordable
+
+*The opening of the reference script*
+
+- "Chief Executive, my recommendation is to buy the text-reminder platform and send a reminder before every outpatient appointment, in two phases. In our pilot, reminders cut missed appointments by about 5 in every 100, at about SAR 31 per extra visit, well under finance's limit of SAR 60."
+
+#### [day3#say-what-is-not-known] Name the gap before the panel finds it, and say how you will close it
+
+*Saying what is not known*
+
+- "The effect was smaller in the last four weeks of the pilot. That may be chance, and we do not know yet. So we will check it every month, and if it falls below 2.4 points two months running, I will come back to this committee."
+
+> **Pattern.** What we see, what we do not know, what we will do, and when you will hear.
+
+#### [day3#timed-feedback] Two peers, a timer and three questions after the briefing
+
+*Lab 3.3, steps 4 and 5*
+
+1. What was the recommendation?
+2. Which number do you remember?
+3. Where did you lose the thread?
+
+> **Pass:** within 20 seconds of three minutes, and the recommendation heard correctly.
+
+#### [day3#ten-minutes] Ten minutes to brief, five minutes of questions, unaided
+
+*On the capstone day*
+
+- **10** minutes of briefing, with your charts
+- **5** minutes of questions from the panel
+- **2** assessors score it, recorded
+
+#### [day3#check-briefing] Your three-minute script runs four minutes. What do you cut?
+
+*Checkpoint*
+
+**Question:** At your speaking rate the script takes four minutes. You must be at three. Which cut is right?
+
+- A. Speak faster through the evidence and keep every sentence
+- B. Drop the condition about the fading effect
+- C. Cut each reason to one number; keep the answer and the condition
+- D. Drop the opening answer, since the close repeats it
+
+#### [day3#lab-3-3] A three-minute briefing
+
+Lab 3.3 · 25 min
+
+Cut the memo to a three-minute spoken script with the answer in the first 30 seconds, deliver it against a timer and record your peers' feedback.
+
+[D3_3_spoken_briefing.ipynb](https://sdaiaacademy.github.io/ds-308/labs/D3_3_spoken_briefing.ipynb)
+
+- [ ] Measure your speaking rate (3 min)
+- [ ] Cut the memo to a three-minute script (8 min)
+- [ ] Put the answer in the first 30 seconds (4 min)
+- [ ] Deliver it with a timer (6 min)
+- [ ] Record the peers' feedback (4 min)
+- [ ] ✱ Stretch: A one-minute version for a corridor conversation
+
+### Session 4: Handling hard questions
+
+#### [day3#s4] Handling hard questions
+
+*Session 4*
+
+- Classify a challenge by what it tests
+- Answer with a direct answer, the evidence and its limit
+- Say what is not known without losing the room
+
+#### [day3#question-types] Knowing what a question tests tells you which evidence to reach for
+
+*What a challenge tests*
+
+| Type | Example from the practice set |
+| --- | --- |
+| Evidence | How sure are you the effect is not just luck? |
+| Cost | What if the effect is half what the pilot showed? |
+| Scope | What happens to the patients who have no mobile? |
+| Durability | Will the effect last after the first months? |
+| Alternative | Why not remind only appointments booked far ahead? |
+| Unanswerable | Will this reduce emergency admissions? |
+
+#### [day3#answer-evidence-limit] A direct answer, the evidence, and its limit
+
+*One shape for every answer*
+
+- The finance director: "What if the effect is half what the pilot showed?"
+- answer: At half the effect it would be just over the limit.
+- evidence: The cost passes SAR 60 below 2.4 points; half of 4.6 is 2.3.
+- limit: That is why we check monthly and come back if it falls that low.
+
+#### [day3#evidence-question] "Is it just luck?" is answered by the design, then the range
+
+*Practice question C1*
+
+- **Answer.** It is very unlikely to be luck.
+- **Evidence.** Patients were randomised; the effect runs from 2.5 to 6.6 points, all above zero.
+- **Limit.** That rules out chance as the whole story, not a smaller effect after rollout.
+
+#### [day3#cannot-be-answered] "We do not know, and here is how we would find out"
+
+*The question the evidence cannot answer*
+
+- "We do not know. The pilot measured missed outpatient appointments, not admissions, so nothing in it can answer that. We could find out by linking phase one's reminded patients to their emergency visits over the following year, with the data protection officer's approval."
+
+> **What goes wrong.** A plausible guess dressed as an answer: "probably, since fewer missed appointments means better care".
+
+#### [day3#hostile-questions] Answer the question, not the tone
+
+*When the tone is hard*
+
+- Repeat the question in neutral words if it helps you and the room
+- Give the direct answer in the first sentence, even if it is "no"
+- Do not defend the analysis; show the evidence and its limit
+- Bridge back to the recommendation in one sentence, then stop
+
+#### [day3#capstone-case] A second decision: a school-bus routing tool at Al-Sarawat Education Directorate
+
+*The capstone case*
+
+- The tool ran on 36 of 110 bus routes last term
+- One person wants it everywhere, one asks if it pays for its licence, one hears that village rides got longer
+- Twelve findings of mixed value, a routes file, costs and a rule on the longest ride
+
+- **You submit.** A public GitHub repository with the two-page memo, the source charts, the verification log and the memo's drafting history. Then a ten-minute briefing and five minutes of questions.
+
+#### [day3#check-hard-questions] How do you answer a question the evidence cannot answer?
+
+*Checkpoint*
+
+**Question:** A panel member asks whether reminders will reduce emergency admissions. The pilot measured only missed outpatient appointments. What do you say?
+
+- A. Probably yes: fewer missed appointments mean better-managed patients
+- B. We do not know: the pilot did not measure admissions; here is how to find out
+- C. That is outside the scope of the decision the committee is taking today
+- D. Let me get back to you with the admissions figure after the meeting
+
+#### [day3#lab-3-4] Five unseen challenges
+
+Lab 3.4 · 25 min
+
+Practise answer, evidence and limit on the practice questions, then answer five unseen challenges from the trainer, one of which the evidence cannot answer, and frame the capstone case.
+
+[D3_4_hard_questions.ipynb](https://sdaiaacademy.github.io/ds-308/labs/D3_4_hard_questions.ipynb)
+
+- [ ] Sort the practice questions by type (3 min)
+- [ ] Answer, evidence and limit for three practice questions (8 min)
+- [ ] The question the evidence cannot answer (4 min)
+- [ ] Five unseen challenges from the trainer (8 min)
+- [ ] Frame the capstone case in three lines (2 min)
+- [ ] ✱ Stretch: Bridge back to the headline after each answer
+
+#### [day3#wrap-up] Three things to keep
+
+*Day 3 · wrap-up*
+
+- **One page decides.** The recommendation leads; every number comes from the ledger and traces back.
+- **Verify, then sign.** Extract, match, read, log: altered, invented, wrong unit, overstated.
+- **Answer, evidence, limit.** Say the answer first; say what you do not know and how you would find out.
+
+#### [day3#next] Capstone: the routing study
+
+*Next*
+
+Frame the decision, sort the twelve findings, build the charts, write the memo with its verification log, and rehearse ten minutes. The data is in the capstone folder of the labs.
+
+## Capstone: Capstone project presentations
+
+#### [capstone#title] Capstone project presentations
+
+*SDAIA Academy · Data Storytelling and Decision Briefings*
+
+Capstone
+
+Data Science Track · 3 teaching days + capstone day · 10 min talk and demo · 5 min Q&A · DS-308
+
+#### [capstone#agenda] How the day runs
+
+*Capstone*
+
+- **Supervised rewrite**: without AI: a findings list turned into a one-page answer-first summary
+- **Final preparation**: a last rehearsal of the ten-minute briefing, the charts on this screen
+- **Briefings**: ten minutes each, then five minutes of questions from the panel
+- **Review and closing**: the panel's review, what comes next
+
+#### [capstone#the-brief] Al-Sarawat Education Directorate: should the routing tool run on every bus route?
+
+*The case*
+
+- **The request.** "The routing tool ran on 36 of our 110 bus routes last term. The head of transport operations wants it on every route next term, the finance manager needs to know whether it pays for its licence, and the parent liaison officer has heard from parents in the villages that some rides got longer."
+
+- Twelve findings of mixed value, K01 to K12
+- The routes before and after, by area and school
+- The licence cost and the rule on the longest ride
+- The analysts' number ledger
+
+#### [capstone#deliverables] A public repository: the memo, the charts, the log, the history
+
+*What you submit*
+
+- **The memo.** Two pages, the six sections of the template
+- **The charts.** Source code or specs, in Arabic and English
+- **Verification log.** Every number checked; every error found, by kind
+- **Drafting history.** Commits that show how the memo was written
+
+> **AI policy.** AI-full for polishing the memo, provided every number is checked and logged. The briefing and its answers are unaided.
+
+#### [capstone#rubric] Six criteria, 100 points
+
+*How the capstone is scored*
+
+| Item | Value |
+| --- | --- |
+| Decision framed, recommendation first | 20% |
+| Evidence chosen, grouped and sourced | 20% |
+| Explanatory charts in Arabic and English | 15% |
+| Uncertainty, limits and harm, in plain words | 15% |
+| Every number verified and logged | 10% |
+| The briefing and the answers | 20% |
+
+#### [capstone#course-result] Three assessed pieces make the course result
+
+*The course result*
+
+- **20%** the supervised rewrite: 45 minutes, without AI
+- **35%** the decision memo, on the rubric
+- **45%** the live briefing and questions, two assessors
+
+> **Passing.** 70% overall, and at least 60% on the live briefing.
+
+#### [capstone#format] Ten minutes to brief, five to answer
+
+*Format*
+
+- **The answer.** In the first 30 seconds: what to do, and the one number that justifies it.
+- **The reasons.** Three, each with its chart and one number, in the order the committee will ask.
+- **The condition.** What you do not know, who could be harmed, what you will monitor.
+
+> **The panel** plays the steering committee and asks at least one question the evidence cannot answer.
+
+#### [capstone#what-the-panel-looks-for] The panel will look for what a careful analyst leaves out, and what they keep
+
+*The case's traps*
+
+- A subgroup picked after the fact, a single small route, a vendor's promise: discards, with reasons
+- A survey with a low response rate: context at most
+- The rural routes: who could be harmed, against the directorate's rule on the longest ride
+- The licence against the savings: the test the finance lead will apply
+
+#### [capstone#running-order] Who briefs when
+
+*Running order*
+
+| # | Presenter | Recommendation in one line |
+| --- | --- | --- |
+| 1 |  |  |
+| 2 |  |  |
+| 3 |  |  |
+| 4 |  |  |
+| 5 |  |  |
+| 6 |  |  |
+| 7 |  |  |
+| 8 |  |  |
+
+#### [capstone#final-prep] Final preparation · 20 minutes
+
+*Before the first briefing*
+
+Rehearse once against a timer, open your charts on this screen, check your repository link.
+
+#### [capstone#now-presenting] Briefing
+
+*Now briefing*
+
+##### Questions
+
+#### [capstone#review] What the briefings showed
+
+*Panel review*
+
+- **Strongest patterns.** What several briefings got right.
+- **Common gaps.** What most memos or answers would fix next.
+- **One surprise.** Something nobody expected.
+
+#### [capstone#what-next] Keep going
+
+*After the course*
+
+- **The follow-up task:** brief one real decision at work with a two-page memo and a verification log, and share it with your trainer
+- **Your memo and charts stay yours:** keep the repository as a portfolio piece
+- **Next Academy courses:** DS-310 Problem Framing and Analytical Review, and the DS-390 Data Science Practicum
+
+#### [capstone#thanks] Thank you
+
+*SDAIA Academy*
+
+Data Storytelling and Decision Briefings

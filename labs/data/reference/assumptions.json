@@ -1,0 +1,18 @@
+[
+  {
+    "assumption": "The pilot's effect holds when every clinic sends reminders",
+    "if_wrong": "the cluster-wide miss rate falls by less than the break-even after rollout"
+  },
+  {
+    "assumption": "The effect does not keep fading after the first weeks",
+    "if_wrong": "the monthly gap between reminded and not reminded keeps shrinking"
+  },
+  {
+    "assumption": "The platform fee and the message price stay as quoted",
+    "if_wrong": "the cost per extra visit rises above the ceiling at the same effect"
+  },
+  {
+    "assumption": "Patients without a mobile can be reached another way",
+    "if_wrong": "their miss rate rises, or a fallback call costs more than planned"
+  }
+]

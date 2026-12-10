@@ -1,0 +1,32 @@
+[
+  {
+    "block": "Weeks 1-4",
+    "arm": "With a reminder",
+    "rate": 12.5
+  },
+  {
+    "block": "Weeks 1-4",
+    "arm": "No reminder",
+    "rate": 18.7
+  },
+  {
+    "block": "Weeks 5-8",
+    "arm": "With a reminder",
+    "rate": 13.4
+  },
+  {
+    "block": "Weeks 5-8",
+    "arm": "No reminder",
+    "rate": 19.1
+  },
+  {
+    "block": "Weeks 9-12",
+    "arm": "With a reminder",
+    "rate": 16.0
+  },
+  {
+    "block": "Weeks 9-12",
+    "arm": "No reminder",
+    "rate": 17.9
+  }
+]

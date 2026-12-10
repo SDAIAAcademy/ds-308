@@ -1,0 +1,837 @@
+{
+  "v": 1,
+  "engine": "1.0.0",
+  "build": {
+    "at": "2026-12-09T20:34:18Z",
+    "version": "2027.1.0",
+    "commit": "9419da6"
+  },
+  "lang": "en",
+  "dir": "ltr",
+  "langs": [
+    "en"
+  ],
+  "alt": {},
+  "course": {
+    "id": "ds-308",
+    "code": "DS-308",
+    "version": "2027.1.0",
+    "title": "Data Storytelling and Decision Briefings",
+    "tagline": "Turn a finished analysis into a recommendation a decision maker can act on, in two pages and ten minutes",
+    "description": "Participants turn a completed analysis into a recommendation a decision maker can act on. Analysts at Al-Nakhla Health Cluster, a fictional regional health provider, have finished a study of missed outpatient appointments and a text-reminder pilot. Participants frame the decision, build an answer-first storyline from fourteen findings of mixed value, redesign exploratory charts to explain, state uncertainty in plain Arabic and English, write a two-page decision memo and give an assessed live briefing to a panel playing the cluster's executives. Chart construction is DS-203.",
+    "track": "data-science",
+    "track_name": "Data Science Track",
+    "level": 300,
+    "badge": {
+      "name": "Data Science",
+      "level": "Associate"
+    },
+    "audience": "Practitioners. Data scientists and analysts who have completed the level 200 set or can show equivalent work: an analysis they framed, carried out and explained to a stakeholder.",
+    "prerequisites": [
+      "DS-203 Exploratory Analysis and Visualisation",
+      "DS-201 Statistical Inference by Simulation",
+      "Reads confidence intervals and effect sizes",
+      "Brings a completed analysis of their own or works from the one provided"
+    ],
+    "url": "https://sdaiaacademy.github.io/ds-308/",
+    "repo": "SDAIAAcademy/ds-308",
+    "home": "../index.html",
+    "format": "intensive",
+    "format_note": "Intensive: 3 teaching days of four sessions and a capstone day, with guided pre-work and a tracked follow-up task",
+    "shape": "3 teaching days + capstone day",
+    "hours": {
+      "instruction": 5,
+      "lab": 5,
+      "guided_self_study": 5,
+      "assessment": 1,
+      "capstone": 5,
+      "total": 21
+    },
+    "unit": "day",
+    "outcomes": [
+      {
+        "id": "LO1",
+        "text": "Analyse a decision context to name the decision maker, options, criteria and the evidence that would change the choice, given a stakeholder request and the completed analysis",
+        "level": "Applied",
+        "evidence": "a one-page decision frame accepted by a reviewer"
+      },
+      {
+        "id": "LO2",
+        "text": "Draft an answer-first storyline that groups and orders the supporting reasons and discards weak findings, given fourteen findings of mixed relevance",
+        "level": "Applied",
+        "evidence": "a headline, three supporting points and a list of discarded findings with reasons"
+      },
+      {
+        "id": "LO3",
+        "text": "Prepare explanatory charts whose titles state the finding, annotated for one message in Arabic and English, given three exploratory charts from the analysis",
+        "level": "Applied",
+        "evidence": "before-and-after versions with a note on each change"
+      },
+      {
+        "id": "LO4",
+        "text": "Draft plain-language statements of uncertainty, assumptions and risks using ranges, natural frequencies and scenarios, given pilot estimates with intervals",
+        "level": "Applied",
+        "evidence": "a paragraph that a non-specialist reader restates correctly in a timed test"
+      },
+      {
+        "id": "LO5",
+        "text": "Deliver a decision memo stating recommendation, evidence, uncertainty, alternatives and what to monitor, given a two-page limit",
+        "level": "Performance",
+        "evidence": "a memo scored on a published rubric"
+      },
+      {
+        "id": "LO6",
+        "text": "Defend a recommendation in a live briefing under questioning, given a ten-minute slot and a panel with unseen challenges",
+        "level": "Performance",
+        "evidence": "a recorded briefing scored by two assessors"
+      }
+    ],
+    "case_study": {
+      "name": "Al-Nakhla Health Cluster",
+      "summary": "Al-Nakhla Health Cluster is a fictional regional health provider whose analysts have finished a study of missed outpatient appointments (30,000 appointments in six clinics in 2025) and a randomised 12-week text-reminder pilot (5,012 appointments). Participants frame the decision for the chief executive, sort fourteen findings of mixed value, redesign the charts, put the interval into plain words, write the memo, check an assistant's summary for altered numbers and defend the recommendation. All data is synthetic and generated with a fixed seed."
+    },
+    "days": [
+      {
+        "id": "day1",
+        "kind": "day",
+        "n": 1,
+        "number": 1,
+        "label": "Day 1",
+        "title": "Find the decision",
+        "subtitle": "From a request to a decision, and from fourteen findings to one storyline",
+        "shape": "4 sessions · 4 labs",
+        "deck": "../slides/day1.html",
+        "md": "../slides/day1.md",
+        "url": "https://sdaiaacademy.github.io/ds-308/slides/day1.html",
+        "sessions": [
+          {
+            "n": 1,
+            "label": "Session 1",
+            "title": "Analyses serve decisions",
+            "summary": "A request is not a decision: name who decides, between which options, by which test",
+            "outcomes": [
+              "Tell a request about the past from the decision behind it",
+              "Name the decision maker, the options and the criteria",
+              "State the evidence that would change the choice"
+            ],
+            "lo": [
+              "LO1"
+            ],
+            "minutes": 50,
+            "lab": {
+              "id": "1.1",
+              "title": "Decision frame (AI-off)",
+              "summary": "Recompute the size of the problem from the 2025 appointments and write a one-page decision frame for the chief executive's request, without AI, for a peer to accept.",
+              "minutes": 25,
+              "href": "../labs/D1_1_decision_frame.ipynb",
+              "steps": [
+                {
+                  "text": "Read the request and name what is really asked",
+                  "minutes": 4
+                },
+                {
+                  "text": "Recompute the baseline numbers from the data",
+                  "minutes": 7
+                },
+                {
+                  "text": "Decision maker, decision and options",
+                  "minutes": 6
+                },
+                {
+                  "text": "Criteria and the evidence that would change the choice",
+                  "minutes": 6
+                },
+                {
+                  "text": "Save one page and swap it with a reviewer",
+                  "minutes": 2
+                }
+              ],
+              "stretch": "Frame the same request as the finance director would"
+            }
+          },
+          {
+            "n": 2,
+            "label": "Session 2",
+            "title": "Know the audience",
+            "summary": "What each reader knows, needs and will challenge, and the number that answers each challenge",
+            "outcomes": [
+              "Map stakeholders by what they know, need and will challenge",
+              "Prepare the number each challenge needs",
+              "Order a briefing around the decision maker"
+            ],
+            "lo": [
+              "LO1"
+            ],
+            "minutes": 50,
+            "lab": {
+              "id": "1.2",
+              "title": "Four stakeholders",
+              "summary": "Map the chief executive, operations, finance and patient experience by what they know, need and will challenge, and compute from the pilot the number each challenge needs.",
+              "minutes": 25,
+              "href": "../labs/D1_2_stakeholders.ipynb",
+              "steps": [
+                {
+                  "text": "Read the four briefs",
+                  "minutes": 3
+                },
+                {
+                  "text": "Map what each knows, needs and will challenge",
+                  "minutes": 8
+                },
+                {
+                  "text": "Compute the number each challenge needs",
+                  "minutes": 7
+                },
+                {
+                  "text": "Order the briefing for the decision maker",
+                  "minutes": 4
+                },
+                {
+                  "text": "Ask the tutor what your map misses",
+                  "minutes": 3
+                }
+              ],
+              "stretch": "Add a fifth stakeholder: the clinic clerks who send the reminders"
+            }
+          },
+          {
+            "n": 3,
+            "label": "Session 3",
+            "title": "From findings to claims",
+            "summary": "Sort findings into claims that carry the recommendation, context and discards, and see where selective reporting starts",
+            "outcomes": [
+              "Tell a finding, a claim and a recommendation apart",
+              "Discard fished subgroups, self-selected groups and small cells",
+              "Give a reason for every finding left out"
+            ],
+            "lo": [
+              "LO2"
+            ],
+            "minutes": 50,
+            "lab": {
+              "id": "1.3",
+              "title": "Sort fourteen findings",
+              "summary": "Sort the analysts' fourteen findings into claims, context and discards with a reason each, and test two traps (the best weekday and the repliers) in the pilot data.",
+              "minutes": 25,
+              "href": "../labs/D1_3_sort_findings.ipynb",
+              "steps": [
+                {
+                  "text": "Read the fourteen findings against the decision",
+                  "minutes": 4
+                },
+                {
+                  "text": "Sort each into claim, context or discard, with a reason",
+                  "minutes": 9
+                },
+                {
+                  "text": "Test two traps in the data: the best weekday and the repliers",
+                  "minutes": 5
+                },
+                {
+                  "text": "Compare with a peer, then with the key",
+                  "minutes": 5
+                },
+                {
+                  "text": "Save the sorted list",
+                  "minutes": 2
+                }
+              ],
+              "stretch": "Rewrite one discarded finding so it could honestly serve as context"
+            }
+          },
+          {
+            "n": 4,
+            "label": "Session 4",
+            "title": "Answer first",
+            "summary": "Lead with the answer, then group the reasons under three points a reader can repeat",
+            "outcomes": [
+              "Write situation, complication, question and answer",
+              "Write a headline a reader could act on alone",
+              "Group findings under three supporting points"
+            ],
+            "lo": [
+              "LO2"
+            ],
+            "minutes": 50,
+            "lab": {
+              "id": "1.4",
+              "title": "Headline and three points",
+              "summary": "Write the situation, complication, question and answer, a headline of 30 words or fewer and three supporting points with their findings, then test them on a peer.",
+              "minutes": 25,
+              "href": "../labs/D1_4_answer_first.ipynb",
+              "steps": [
+                {
+                  "text": "Situation, complication, question, answer",
+                  "minutes": 5
+                },
+                {
+                  "text": "Write the headline",
+                  "minutes": 5
+                },
+                {
+                  "text": "Group three supporting points with their findings",
+                  "minutes": 7
+                },
+                {
+                  "text": "Peer test: can they repeat it after one reading?",
+                  "minutes": 5
+                },
+                {
+                  "text": "Tutor feedback and one revision",
+                  "minutes": 3
+                }
+              ],
+              "stretch": "The same storyline for the finance director in 50 words"
+            }
+          }
+        ]
+      },
+      {
+        "id": "day2",
+        "kind": "day",
+        "n": 2,
+        "number": 2,
+        "label": "Day 2",
+        "title": "Make it clear",
+        "subtitle": "Charts that explain, and uncertainty in words a reader can use",
+        "shape": "4 sessions · 4 labs",
+        "deck": "../slides/day2.html",
+        "md": "../slides/day2.md",
+        "url": "https://sdaiaacademy.github.io/ds-308/slides/day2.html",
+        "sessions": [
+          {
+            "n": 1,
+            "label": "Session 1",
+            "title": "Charts that explain",
+            "summary": "An exploratory chart answers your questions; an explanatory chart answers the reader's, with the finding in its title",
+            "outcomes": [
+              "Tell an exploratory chart from an explanatory one",
+              "Write a chart title that states the finding",
+              "Remove what does not serve the finding"
+            ],
+            "lo": [
+              "LO3"
+            ],
+            "minutes": 50,
+            "lab": {
+              "id": "2.1",
+              "title": "Charts retitled as findings",
+              "summary": "Rebuild the analysts' three exploratory charts in Vega-Altair so each title states its finding and everything that does not serve it goes, with a note on each change.",
+              "minutes": 25,
+              "href": "../labs/D2_1_explanatory_charts.ipynb",
+              "steps": [
+                {
+                  "text": "Audit the three exploratory charts",
+                  "minutes": 4
+                },
+                {
+                  "text": "Compute the finding each chart shows",
+                  "minutes": 6
+                },
+                {
+                  "text": "Rebuild the lead-time chart: title, order, one highlight",
+                  "minutes": 6
+                },
+                {
+                  "text": "Rebuild the other two charts",
+                  "minutes": 6
+                },
+                {
+                  "text": "Note each change and save before and after",
+                  "minutes": 3
+                }
+              ],
+              "stretch": "Rebuild one of the charts in ggplot2 or a business intelligence tool"
+            }
+          },
+          {
+            "n": 2,
+            "label": "Session 2",
+            "title": "Annotation and emphasis",
+            "summary": "One message per chart: direct labels, one colour for emphasis, one annotation, in Arabic and English",
+            "outcomes": [
+              "Choose the one message a chart carries",
+              "Replace a legend with direct labels and one annotation",
+              "Lay out the same chart in Arabic with the same numbers"
+            ],
+            "lo": [
+              "LO3"
+            ],
+            "minutes": 50,
+            "lab": {
+              "id": "2.2",
+              "title": "The pilot chart in two languages",
+              "summary": "Annotate the pilot chart for one message, with direct labels and one annotation, then make the Arabic version with the same numbers.",
+              "minutes": 25,
+              "href": "../labs/D2_2_bilingual_annotation.ipynb",
+              "steps": [
+                {
+                  "text": "Build the pilot chart by four-week block",
+                  "minutes": 4
+                },
+                {
+                  "text": "Choose the one message",
+                  "minutes": 3
+                },
+                {
+                  "text": "Direct labels instead of a legend",
+                  "minutes": 5
+                },
+                {
+                  "text": "One annotation where it matters",
+                  "minutes": 5
+                },
+                {
+                  "text": "The Arabic version with the same numbers",
+                  "minutes": 6
+                },
+                {
+                  "text": "Save both and compare them side by side",
+                  "minutes": 2
+                }
+              ],
+              "stretch": "One bilingual chart for a printed memo"
+            }
+          },
+          {
+            "n": 3,
+            "label": "Session 3",
+            "title": "Uncertainty people can use",
+            "summary": "Ranges and natural frequencies, and why words such as 'likely' are read so differently",
+            "outcomes": [
+              "Restate an interval as a range in natural frequencies",
+              "Avoid verbal probability words that readers misread",
+              "Test a statement on a non-specialist"
+            ],
+            "lo": [
+              "LO4"
+            ],
+            "minutes": 50,
+            "lab": {
+              "id": "2.3",
+              "title": "An interval in natural frequencies",
+              "summary": "Recompute the pilot's interval, check it with a bootstrap, rewrite it as natural frequencies per 100 and per 1,000 appointments, and time a non-specialist restating it.",
+              "minutes": 25,
+              "href": "../labs/D2_3_natural_frequencies.ipynb",
+              "steps": [
+                {
+                  "text": "Recompute the effect and its interval",
+                  "minutes": 5
+                },
+                {
+                  "text": "Bootstrap the interval and compare",
+                  "minutes": 4
+                },
+                {
+                  "text": "Rewrite it as natural frequencies per 100 and per 1,000",
+                  "minutes": 6
+                },
+                {
+                  "text": "Write the paragraph without jargon",
+                  "minutes": 5
+                },
+                {
+                  "text": "Timed test on a non-specialist",
+                  "minutes": 5
+                }
+              ],
+              "stretch": "The same paragraph in Arabic, with the same numbers"
+            }
+          },
+          {
+            "n": 4,
+            "label": "Session 4",
+            "title": "What would change our mind",
+            "summary": "The assumptions under a recommendation, the result that would reverse it, scenarios, and who could be harmed",
+            "outcomes": [
+              "List the assumptions a recommendation rests on",
+              "Compute the result that would reverse it",
+              "Name who could be harmed and what protects them"
+            ],
+            "lo": [
+              "LO4"
+            ],
+            "minutes": 50,
+            "lab": {
+              "id": "2.4",
+              "title": "Assumptions and the reversal point",
+              "summary": "List the assumptions under the recommendation, compute the break-even effect and three scenarios, and name who could be harmed and what the fallback costs.",
+              "minutes": 25,
+              "href": "../labs/D2_4_what_would_change.ipynb",
+              "steps": [
+                {
+                  "text": "List the assumptions behind the recommendation",
+                  "minutes": 5
+                },
+                {
+                  "text": "Compute the break-even effect",
+                  "minutes": 5
+                },
+                {
+                  "text": "Three scenarios: cost per extra visit",
+                  "minutes": 6
+                },
+                {
+                  "text": "Who could be harmed, and the fallback's cost",
+                  "minutes": 5
+                },
+                {
+                  "text": "Write the reversal statement",
+                  "minutes": 4
+                }
+              ],
+              "stretch": "A chart of cost per extra visit against the effect, with the ceiling marked"
+            }
+          }
+        ]
+      },
+      {
+        "id": "day3",
+        "kind": "day",
+        "n": 3,
+        "number": 3,
+        "label": "Day 3",
+        "title": "Brief and defend",
+        "subtitle": "The two-page memo, the numbers checked, the briefing defended",
+        "shape": "4 sessions · 4 labs",
+        "deck": "../slides/day3.html",
+        "md": "../slides/day3.md",
+        "url": "https://sdaiaacademy.github.io/ds-308/slides/day3.html",
+        "sessions": [
+          {
+            "n": 1,
+            "label": "Session 1",
+            "title": "The two-page memo",
+            "summary": "A memo the decision maker can act on: recommendation, evidence, uncertainty, alternatives, what to monitor, limits",
+            "outcomes": [
+              "Write a recommendation paragraph that leads",
+              "Support it with three points, each with its number and source",
+              "Trace every number to the number ledger"
+            ],
+            "lo": [
+              "LO5"
+            ],
+            "minutes": 50,
+            "lab": {
+              "id": "3.1",
+              "title": "Recommendation and evidence",
+              "summary": "Draft the memo's recommendation and evidence sections from the two-page template, with every number traced to the number ledger.",
+              "minutes": 25,
+              "href": "../labs/D3_1_decision_memo.ipynb",
+              "steps": [
+                {
+                  "text": "Read the template and the reference storyline",
+                  "minutes": 3
+                },
+                {
+                  "text": "Write the recommendation paragraph",
+                  "minutes": 7
+                },
+                {
+                  "text": "Write the evidence section: three points",
+                  "minutes": 8
+                },
+                {
+                  "text": "Trace every number to the ledger",
+                  "minutes": 5
+                },
+                {
+                  "text": "Check the length and save",
+                  "minutes": 2
+                }
+              ],
+              "stretch": "Draft the alternatives section"
+            }
+          },
+          {
+            "n": 2,
+            "label": "Session 2",
+            "title": "Checking AI-drafted material",
+            "summary": "Assistants alter and invent numbers fluently: extract every number, match it to its source, log every error",
+            "outcomes": [
+              "Extract every number and its unit from a draft",
+              "Match each number to its source and classify the errors",
+              "Keep a verification log a reviewer can audit"
+            ],
+            "lo": [
+              "LO5"
+            ],
+            "minutes": 50,
+            "lab": {
+              "id": "3.2",
+              "title": "Verify an assistant's summary",
+              "summary": "Check every number in Raqim's assistant-drafted summary against the ledger and log each error by kind: altered, invented, wrong unit, overstated.",
+              "minutes": 25,
+              "href": "../labs/D3_2_verify_numbers.ipynb",
+              "steps": [
+                {
+                  "text": "Read the summary as the decision maker would",
+                  "minutes": 3
+                },
+                {
+                  "text": "Extract every number with its unit",
+                  "minutes": 6
+                },
+                {
+                  "text": "Match each number against the ledger",
+                  "minutes": 6
+                },
+                {
+                  "text": "Find the claims that carry no number",
+                  "minutes": 4
+                },
+                {
+                  "text": "Log the errors and their kinds",
+                  "minutes": 6
+                }
+              ],
+              "stretch": "Ask a free hosted model for its own summary and check it the same way"
+            }
+          },
+          {
+            "n": 3,
+            "label": "Session 3",
+            "title": "Spoken briefings",
+            "summary": "A briefing is not the memo read aloud: answer first, signposts, timing, and saying what is not known",
+            "outcomes": [
+              "Cut a memo to a timed spoken script",
+              "Put the answer in the first 30 seconds",
+              "Use timed feedback to revise a delivery"
+            ],
+            "lo": [
+              "LO6"
+            ],
+            "minutes": 50,
+            "lab": {
+              "id": "3.3",
+              "title": "A three-minute briefing",
+              "summary": "Cut the memo to a three-minute spoken script with the answer in the first 30 seconds, deliver it against a timer and record your peers' feedback.",
+              "minutes": 25,
+              "href": "../labs/D3_3_spoken_briefing.ipynb",
+              "steps": [
+                {
+                  "text": "Measure your speaking rate",
+                  "minutes": 3
+                },
+                {
+                  "text": "Cut the memo to a three-minute script",
+                  "minutes": 8
+                },
+                {
+                  "text": "Put the answer in the first 30 seconds",
+                  "minutes": 4
+                },
+                {
+                  "text": "Deliver it with a timer",
+                  "minutes": 6
+                },
+                {
+                  "text": "Record the peers' feedback",
+                  "minutes": 4
+                }
+              ],
+              "stretch": "A one-minute version for a corridor conversation"
+            }
+          },
+          {
+            "n": 4,
+            "label": "Session 4",
+            "title": "Handling hard questions",
+            "summary": "Answer, evidence, limit; and when the evidence cannot answer, say so and say how you would find out",
+            "outcomes": [
+              "Classify a challenge by what it tests",
+              "Answer with a direct answer, the evidence and its limit",
+              "Say what is not known without losing the room"
+            ],
+            "lo": [
+              "LO6"
+            ],
+            "minutes": 50,
+            "lab": {
+              "id": "3.4",
+              "title": "Five unseen challenges",
+              "summary": "Practise answer, evidence and limit on the practice questions, then answer five unseen challenges from the trainer, one of which the evidence cannot answer, and frame the capstone case.",
+              "minutes": 25,
+              "href": "../labs/D3_4_hard_questions.ipynb",
+              "steps": [
+                {
+                  "text": "Sort the practice questions by type",
+                  "minutes": 3
+                },
+                {
+                  "text": "Answer, evidence and limit for three practice questions",
+                  "minutes": 8
+                },
+                {
+                  "text": "The question the evidence cannot answer",
+                  "minutes": 4
+                },
+                {
+                  "text": "Five unseen challenges from the trainer",
+                  "minutes": 8
+                },
+                {
+                  "text": "Frame the capstone case in three lines",
+                  "minutes": 2
+                }
+              ],
+              "stretch": "Bridge back to the headline after each answer"
+            }
+          }
+        ]
+      },
+      {
+        "id": "capstone",
+        "kind": "capstone",
+        "n": 4,
+        "number": null,
+        "label": "Capstone",
+        "title": "Capstone project presentations",
+        "subtitle": "",
+        "shape": "",
+        "deck": "../slides/capstone.html",
+        "md": "../slides/capstone.md",
+        "url": "https://sdaiaacademy.github.io/ds-308/slides/capstone.html",
+        "sessions": []
+      }
+    ],
+    "capstone": {
+      "summary": "A two-page decision memo and a ten-minute live briefing on a second synthetic case (a school-transport routing study), with the source charts and verification log in a repository, followed by five minutes of questions from a panel playing decision makers",
+      "submission": "A link to a public GitHub repository holding the two-page memo, the source charts, the verification log and the memo's drafting history",
+      "talk_minutes": 10,
+      "qa_minutes": 5,
+      "rubric": [
+        {
+          "criterion": "The decision framed and the recommendation stated first",
+          "weight": 20
+        },
+        {
+          "criterion": "Evidence: claims chosen, grouped and sourced; weak findings left out",
+          "weight": 20
+        },
+        {
+          "criterion": "Explanatory charts whose titles state the finding, in Arabic and English",
+          "weight": 15
+        },
+        {
+          "criterion": "Uncertainty, assumptions, limits and who could be harmed, in plain words",
+          "weight": 15
+        },
+        {
+          "criterion": "Every number verified and logged",
+          "weight": 10
+        },
+        {
+          "criterion": "The briefing and the answers to the panel's questions",
+          "weight": 20
+        }
+      ]
+    },
+    "labs": {
+      "kind": "notebooks",
+      "base": "labs/"
+    },
+    "tools": [
+      {
+        "slot": "Charting",
+        "examples": [
+          "Vega-Altair",
+          "ggplot2",
+          "a business intelligence tool"
+        ]
+      },
+      {
+        "slot": "Memo and slide authoring",
+        "examples": [
+          "Quarto",
+          "any document or slide editor"
+        ]
+      },
+      {
+        "slot": "Assistant for drafting and the verification exercise",
+        "examples": [
+          "a free hosted open-weight model",
+          "any commercial chat assistant"
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "group": "Structure and storytelling",
+        "items": [
+          {
+            "title": "Barbara Minto: the pyramid principle",
+            "url": "https://www.barbaraminto.com/"
+          }
+        ]
+      },
+      {
+        "group": "Uncertainty in plain words",
+        "items": [
+          {
+            "title": "Perceptions of probability words (survey data, zonination/perceptions)",
+            "url": "https://github.com/zonination/perceptions"
+          },
+          {
+            "title": "Sherman Kent: Words of Estimative Probability (CIA Center for the Study of Intelligence)",
+            "url": "https://www.cia.gov/resources/csi/static/Words-of-Estimative-Probability.pdf"
+          },
+          {
+            "title": "Gigerenzer and Hoffrage (1995): How to improve Bayesian reasoning without instruction: frequency formats",
+            "url": "https://doi.org/10.1037/0033-295X.102.4.684"
+          },
+          {
+            "title": "Mauboussin and Mauboussin (2018): If you say something is likely, how likely do people think it is? Harvard Business Review",
+            "url": "https://hbr.org/2018/07/if-you-say-something-is-likely-how-likely-do-people-think-it-is"
+          }
+        ]
+      },
+      {
+        "group": "Tools",
+        "items": [
+          {
+            "title": "Vega-Altair documentation",
+            "url": "https://altair-viz.github.io/"
+          },
+          {
+            "title": "Vega-Lite",
+            "url": "https://vega.github.io/vega-lite/"
+          },
+          {
+            "title": "Quarto",
+            "url": "https://quarto.org/"
+          },
+          {
+            "title": "OpenRouter: free models",
+            "url": "https://openrouter.ai/models?max_price=0"
+          }
+        ]
+      },
+      {
+        "group": "National references",
+        "items": [
+          {
+            "title": "SDAIA: Principles of AI Ethics",
+            "url": "https://sdaia.gov.sa/en/SDAIA/about/Documents/ai-principles.pdf"
+          },
+          {
+            "title": "SDAIA: Generative AI Guideline for Government",
+            "url": "https://sdaia.gov.sa/en/SDAIA/about/Files/GenAIGuidelinesForGovernmentENCompressed.pdf"
+          },
+          {
+            "title": "NDMO: Data Classification Policy",
+            "url": "https://sdaia.gov.sa/en/SDAIA/about/Documents/DataClassificationPolicy.pdf"
+          },
+          {
+            "title": "Personal Data Protection Law",
+            "url": "https://sdaia.gov.sa/en/SDAIA/about/Documents/PersonalDataProtectionLaw.pdf"
+          },
+          {
+            "title": "Implementing Regulation of the Personal Data Protection Law",
+            "url": "https://sdaia.gov.sa/en/SDAIA/about/Documents/ImplementingRegulationPersonalDataProtectionLaw.pdf"
+          }
+        ]
+      }
+    ]
+  }
+}
