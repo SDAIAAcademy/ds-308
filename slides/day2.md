@@ -141,7 +141,7 @@ Lab 2.1 · 25 min
 
 Rebuild the analysts' three exploratory charts in Vega-Altair so each title states its finding and everything that does not serve it goes, with a note on each change.
 
-[D2_1_explanatory_charts.ipynb](https://sdaiaacademy.github.io/ds-308/labs/D2_1_explanatory_charts.ipynb)
+[D2_1_explanatory_charts.ipynb](https://colab.research.google.com/github/SDAIAAcademy/ds-308/blob/main/labs/D2_1_explanatory_charts.ipynb)
 
 - [ ] Audit the three exploratory charts (4 min)
 - [ ] Compute the finding each chart shows (6 min)
@@ -236,7 +236,7 @@ Lab 2.2 · 25 min
 
 Annotate the pilot chart for one message, with direct labels and one annotation, then make the Arabic version with the same numbers.
 
-[D2_2_bilingual_annotation.ipynb](https://sdaiaacademy.github.io/ds-308/labs/D2_2_bilingual_annotation.ipynb)
+[D2_2_bilingual_annotation.ipynb](https://colab.research.google.com/github/SDAIAAcademy/ds-308/blob/main/labs/D2_2_bilingual_annotation.ipynb)
 
 - [ ] Build the pilot chart by four-week block (4 min)
 - [ ] Choose the one message (3 min)
@@ -340,7 +340,7 @@ Lab 2.3 · 25 min
 
 Recompute the pilot's interval, check it with a bootstrap, rewrite it as natural frequencies per 100 and per 1,000 appointments, and time a non-specialist restating it.
 
-[D2_3_natural_frequencies.ipynb](https://sdaiaacademy.github.io/ds-308/labs/D2_3_natural_frequencies.ipynb)
+[D2_3_natural_frequencies.ipynb](https://colab.research.google.com/github/SDAIAAcademy/ds-308/blob/main/labs/D2_3_natural_frequencies.ipynb)
 
 - [ ] Recompute the effect and its interval (5 min)
 - [ ] Bootstrap the interval and compare (4 min)
@@ -445,7 +445,7 @@ Lab 2.4 · 25 min
 
 List the assumptions under the recommendation, compute the break-even effect and three scenarios, and name who could be harmed and what the fallback costs.
 
-[D2_4_what_would_change.ipynb](https://sdaiaacademy.github.io/ds-308/labs/D2_4_what_would_change.ipynb)
+[D2_4_what_would_change.ipynb](https://colab.research.google.com/github/SDAIAAcademy/ds-308/blob/main/labs/D2_4_what_would_change.ipynb)
 
 - [ ] List the assumptions behind the recommendation (5 min)
 - [ ] Compute the break-even effect (5 min)

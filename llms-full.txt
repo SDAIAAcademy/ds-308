@@ -157,7 +157,7 @@ Lab 1.1 · 25 min
 
 Recompute the size of the problem from the 2025 appointments and write a one-page decision frame for the chief executive's request, without AI, for a peer to accept.
 
-[D1_1_decision_frame.ipynb](https://sdaiaacademy.github.io/ds-308/labs/D1_1_decision_frame.ipynb)
+[D1_1_decision_frame.ipynb](https://colab.research.google.com/github/SDAIAAcademy/ds-308/blob/main/labs/D1_1_decision_frame.ipynb)
 
 - [ ] Read the request and name what is really asked (4 min)
 - [ ] Recompute the baseline numbers from the data (7 min)
@@ -264,7 +264,7 @@ Lab 1.2 · 25 min
 
 Map the chief executive, operations, finance and patient experience by what they know, need and will challenge, and compute from the pilot the number each challenge needs.
 
-[D1_2_stakeholders.ipynb](https://sdaiaacademy.github.io/ds-308/labs/D1_2_stakeholders.ipynb)
+[D1_2_stakeholders.ipynb](https://colab.research.google.com/github/SDAIAAcademy/ds-308/blob/main/labs/D1_2_stakeholders.ipynb)
 
 - [ ] Read the four briefs (3 min)
 - [ ] Map what each knows, needs and will challenge (8 min)
@@ -377,7 +377,7 @@ Lab 1.3 · 25 min
 
 Sort the analysts' fourteen findings into claims, context and discards with a reason each, and test two traps (the best weekday and the repliers) in the pilot data.
 
-[D1_3_sort_findings.ipynb](https://sdaiaacademy.github.io/ds-308/labs/D1_3_sort_findings.ipynb)
+[D1_3_sort_findings.ipynb](https://colab.research.google.com/github/SDAIAAcademy/ds-308/blob/main/labs/D1_3_sort_findings.ipynb)
 
 - [ ] Read the fourteen findings against the decision (4 min)
 - [ ] Sort each into claim, context or discard, with a reason (9 min)
@@ -488,7 +488,7 @@ Lab 1.4 · 25 min
 
 Write the situation, complication, question and answer, a headline of 30 words or fewer and three supporting points with their findings, then test them on a peer.
 
-[D1_4_answer_first.ipynb](https://sdaiaacademy.github.io/ds-308/labs/D1_4_answer_first.ipynb)
+[D1_4_answer_first.ipynb](https://colab.research.google.com/github/SDAIAAcademy/ds-308/blob/main/labs/D1_4_answer_first.ipynb)
 
 - [ ] Situation, complication, question, answer (5 min)
 - [ ] Write the headline (5 min)
@@ -641,7 +641,7 @@ Lab 2.1 · 25 min
 
 Rebuild the analysts' three exploratory charts in Vega-Altair so each title states its finding and everything that does not serve it goes, with a note on each change.
 
-[D2_1_explanatory_charts.ipynb](https://sdaiaacademy.github.io/ds-308/labs/D2_1_explanatory_charts.ipynb)
+[D2_1_explanatory_charts.ipynb](https://colab.research.google.com/github/SDAIAAcademy/ds-308/blob/main/labs/D2_1_explanatory_charts.ipynb)
 
 - [ ] Audit the three exploratory charts (4 min)
 - [ ] Compute the finding each chart shows (6 min)
@@ -736,7 +736,7 @@ Lab 2.2 · 25 min
 
 Annotate the pilot chart for one message, with direct labels and one annotation, then make the Arabic version with the same numbers.
 
-[D2_2_bilingual_annotation.ipynb](https://sdaiaacademy.github.io/ds-308/labs/D2_2_bilingual_annotation.ipynb)
+[D2_2_bilingual_annotation.ipynb](https://colab.research.google.com/github/SDAIAAcademy/ds-308/blob/main/labs/D2_2_bilingual_annotation.ipynb)
 
 - [ ] Build the pilot chart by four-week block (4 min)
 - [ ] Choose the one message (3 min)
@@ -840,7 +840,7 @@ Lab 2.3 · 25 min
 
 Recompute the pilot's interval, check it with a bootstrap, rewrite it as natural frequencies per 100 and per 1,000 appointments, and time a non-specialist restating it.
 
-[D2_3_natural_frequencies.ipynb](https://sdaiaacademy.github.io/ds-308/labs/D2_3_natural_frequencies.ipynb)
+[D2_3_natural_frequencies.ipynb](https://colab.research.google.com/github/SDAIAAcademy/ds-308/blob/main/labs/D2_3_natural_frequencies.ipynb)
 
 - [ ] Recompute the effect and its interval (5 min)
 - [ ] Bootstrap the interval and compare (4 min)
@@ -945,7 +945,7 @@ Lab 2.4 · 25 min
 
 List the assumptions under the recommendation, compute the break-even effect and three scenarios, and name who could be harmed and what the fallback costs.
 
-[D2_4_what_would_change.ipynb](https://sdaiaacademy.github.io/ds-308/labs/D2_4_what_would_change.ipynb)
+[D2_4_what_would_change.ipynb](https://colab.research.google.com/github/SDAIAAcademy/ds-308/blob/main/labs/D2_4_what_would_change.ipynb)
 
 - [ ] List the assumptions behind the recommendation (5 min)
 - [ ] Compute the break-even effect (5 min)
@@ -1104,7 +1104,7 @@ Lab 3.1 · 25 min
 
 Draft the memo's recommendation and evidence sections from the two-page template, with every number traced to the number ledger.
 
-[D3_1_decision_memo.ipynb](https://sdaiaacademy.github.io/ds-308/labs/D3_1_decision_memo.ipynb)
+[D3_1_decision_memo.ipynb](https://colab.research.google.com/github/SDAIAAcademy/ds-308/blob/main/labs/D3_1_decision_memo.ipynb)
 
 - [ ] Read the template and the reference storyline (3 min)
 - [ ] Write the recommendation paragraph (7 min)
@@ -1198,7 +1198,7 @@ Lab 3.2 · 25 min
 
 Check every number in Raqim's assistant-drafted summary against the ledger and log each error by kind: altered, invented, wrong unit, overstated.
 
-[D3_2_verify_numbers.ipynb](https://sdaiaacademy.github.io/ds-308/labs/D3_2_verify_numbers.ipynb)
+[D3_2_verify_numbers.ipynb](https://colab.research.google.com/github/SDAIAAcademy/ds-308/blob/main/labs/D3_2_verify_numbers.ipynb)
 
 - [ ] Read the summary as the decision maker would (3 min)
 - [ ] Extract every number with its unit (6 min)
@@ -1290,7 +1290,7 @@ Lab 3.3 · 25 min
 
 Cut the memo to a three-minute spoken script with the answer in the first 30 seconds, deliver it against a timer and record your peers' feedback.
 
-[D3_3_spoken_briefing.ipynb](https://sdaiaacademy.github.io/ds-308/labs/D3_3_spoken_briefing.ipynb)
+[D3_3_spoken_briefing.ipynb](https://colab.research.google.com/github/SDAIAAcademy/ds-308/blob/main/labs/D3_3_spoken_briefing.ipynb)
 
 - [ ] Measure your speaking rate (3 min)
 - [ ] Cut the memo to a three-minute script (8 min)
@@ -1383,7 +1383,7 @@ Lab 3.4 · 25 min
 
 Practise answer, evidence and limit on the practice questions, then answer five unseen challenges from the trainer, one of which the evidence cannot answer, and frame the capstone case.
 
-[D3_4_hard_questions.ipynb](https://sdaiaacademy.github.io/ds-308/labs/D3_4_hard_questions.ipynb)
+[D3_4_hard_questions.ipynb](https://colab.research.google.com/github/SDAIAAcademy/ds-308/blob/main/labs/D3_4_hard_questions.ipynb)
 
 - [ ] Sort the practice questions by type (3 min)
 - [ ] Answer, evidence and limit for three practice questions (8 min)

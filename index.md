@@ -35,22 +35,22 @@ Slides: https://sdaiaacademy.github.io/ds-308/slides/day1.md
   - Tell a request about the past from the decision behind it
   - Name the decision maker, the options and the criteria
   - State the evidence that would change the choice
-  - [Lab 1.1: Decision frame (AI-off) (25 min)](https://sdaiaacademy.github.io/ds-308/labs/D1_1_decision_frame.ipynb)
+  - [Lab 1.1: Decision frame (AI-off) (25 min)](https://colab.research.google.com/github/SDAIAAcademy/ds-308/blob/main/labs/D1_1_decision_frame.ipynb)
 - **Session 2: Know the audience**
   - Map stakeholders by what they know, need and will challenge
   - Prepare the number each challenge needs
   - Order a briefing around the decision maker
-  - [Lab 1.2: Four stakeholders (25 min)](https://sdaiaacademy.github.io/ds-308/labs/D1_2_stakeholders.ipynb)
+  - [Lab 1.2: Four stakeholders (25 min)](https://colab.research.google.com/github/SDAIAAcademy/ds-308/blob/main/labs/D1_2_stakeholders.ipynb)
 - **Session 3: From findings to claims**
   - Tell a finding, a claim and a recommendation apart
   - Discard fished subgroups, self-selected groups and small cells
   - Give a reason for every finding left out
-  - [Lab 1.3: Sort fourteen findings (25 min)](https://sdaiaacademy.github.io/ds-308/labs/D1_3_sort_findings.ipynb)
+  - [Lab 1.3: Sort fourteen findings (25 min)](https://colab.research.google.com/github/SDAIAAcademy/ds-308/blob/main/labs/D1_3_sort_findings.ipynb)
 - **Session 4: Answer first**
   - Write situation, complication, question and answer
   - Write a headline a reader could act on alone
   - Group findings under three supporting points
-  - [Lab 1.4: Headline and three points (25 min)](https://sdaiaacademy.github.io/ds-308/labs/D1_4_answer_first.ipynb)
+  - [Lab 1.4: Headline and three points (25 min)](https://colab.research.google.com/github/SDAIAAcademy/ds-308/blob/main/labs/D1_4_answer_first.ipynb)
 
 ### Day 2: Make it clear
 
@@ -60,22 +60,22 @@ Slides: https://sdaiaacademy.github.io/ds-308/slides/day2.md
   - Tell an exploratory chart from an explanatory one
   - Write a chart title that states the finding
   - Remove what does not serve the finding
-  - [Lab 2.1: Charts retitled as findings (25 min)](https://sdaiaacademy.github.io/ds-308/labs/D2_1_explanatory_charts.ipynb)
+  - [Lab 2.1: Charts retitled as findings (25 min)](https://colab.research.google.com/github/SDAIAAcademy/ds-308/blob/main/labs/D2_1_explanatory_charts.ipynb)
 - **Session 2: Annotation and emphasis**
   - Choose the one message a chart carries
   - Replace a legend with direct labels and one annotation
   - Lay out the same chart in Arabic with the same numbers
-  - [Lab 2.2: The pilot chart in two languages (25 min)](https://sdaiaacademy.github.io/ds-308/labs/D2_2_bilingual_annotation.ipynb)
+  - [Lab 2.2: The pilot chart in two languages (25 min)](https://colab.research.google.com/github/SDAIAAcademy/ds-308/blob/main/labs/D2_2_bilingual_annotation.ipynb)
 - **Session 3: Uncertainty people can use**
   - Restate an interval as a range in natural frequencies
   - Avoid verbal probability words that readers misread
   - Test a statement on a non-specialist
-  - [Lab 2.3: An interval in natural frequencies (25 min)](https://sdaiaacademy.github.io/ds-308/labs/D2_3_natural_frequencies.ipynb)
+  - [Lab 2.3: An interval in natural frequencies (25 min)](https://colab.research.google.com/github/SDAIAAcademy/ds-308/blob/main/labs/D2_3_natural_frequencies.ipynb)
 - **Session 4: What would change our mind**
   - List the assumptions a recommendation rests on
   - Compute the result that would reverse it
   - Name who could be harmed and what protects them
-  - [Lab 2.4: Assumptions and the reversal point (25 min)](https://sdaiaacademy.github.io/ds-308/labs/D2_4_what_would_change.ipynb)
+  - [Lab 2.4: Assumptions and the reversal point (25 min)](https://colab.research.google.com/github/SDAIAAcademy/ds-308/blob/main/labs/D2_4_what_would_change.ipynb)
 
 ### Day 3: Brief and defend
 
@@ -85,22 +85,22 @@ Slides: https://sdaiaacademy.github.io/ds-308/slides/day3.md
   - Write a recommendation paragraph that leads
   - Support it with three points, each with its number and source
   - Trace every number to the number ledger
-  - [Lab 3.1: Recommendation and evidence (25 min)](https://sdaiaacademy.github.io/ds-308/labs/D3_1_decision_memo.ipynb)
+  - [Lab 3.1: Recommendation and evidence (25 min)](https://colab.research.google.com/github/SDAIAAcademy/ds-308/blob/main/labs/D3_1_decision_memo.ipynb)
 - **Session 2: Checking AI-drafted material**
   - Extract every number and its unit from a draft
   - Match each number to its source and classify the errors
   - Keep a verification log a reviewer can audit
-  - [Lab 3.2: Verify an assistant's summary (25 min)](https://sdaiaacademy.github.io/ds-308/labs/D3_2_verify_numbers.ipynb)
+  - [Lab 3.2: Verify an assistant's summary (25 min)](https://colab.research.google.com/github/SDAIAAcademy/ds-308/blob/main/labs/D3_2_verify_numbers.ipynb)
 - **Session 3: Spoken briefings**
   - Cut a memo to a timed spoken script
   - Put the answer in the first 30 seconds
   - Use timed feedback to revise a delivery
-  - [Lab 3.3: A three-minute briefing (25 min)](https://sdaiaacademy.github.io/ds-308/labs/D3_3_spoken_briefing.ipynb)
+  - [Lab 3.3: A three-minute briefing (25 min)](https://colab.research.google.com/github/SDAIAAcademy/ds-308/blob/main/labs/D3_3_spoken_briefing.ipynb)
 - **Session 4: Handling hard questions**
   - Classify a challenge by what it tests
   - Answer with a direct answer, the evidence and its limit
   - Say what is not known without losing the room
-  - [Lab 3.4: Five unseen challenges (25 min)](https://sdaiaacademy.github.io/ds-308/labs/D3_4_hard_questions.ipynb)
+  - [Lab 3.4: Five unseen challenges (25 min)](https://colab.research.google.com/github/SDAIAAcademy/ds-308/blob/main/labs/D3_4_hard_questions.ipynb)
 
 ### Capstone: Capstone project presentations
 
@@ -175,4 +175,4 @@ A two-page decision memo and a ten-minute live briefing on a second synthetic ca
 
 SDAIA Academy · Data Science Track · Data Storytelling and Decision Briefings
 
-Course version 2027.1.0 · engine 1.0.0 · built 2026-12-09 · commit 9419da6
+Course version 2027.1.0 · engine 1.0.2 · built 2026-12-14 · commit fce8097

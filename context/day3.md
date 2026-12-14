@@ -147,7 +147,7 @@ Lab 3.1 · 25 min
 
 Draft the memo's recommendation and evidence sections from the two-page template, with every number traced to the number ledger.
 
-[D3_1_decision_memo.ipynb](https://sdaiaacademy.github.io/ds-308/labs/D3_1_decision_memo.ipynb)
+[D3_1_decision_memo.ipynb](https://colab.research.google.com/github/SDAIAAcademy/ds-308/blob/main/labs/D3_1_decision_memo.ipynb)
 
 - [ ] Read the template and the reference storyline (3 min)
 - [ ] Write the recommendation paragraph (7 min)
@@ -241,7 +241,7 @@ Lab 3.2 · 25 min
 
 Check every number in Raqim's assistant-drafted summary against the ledger and log each error by kind: altered, invented, wrong unit, overstated.
 
-[D3_2_verify_numbers.ipynb](https://sdaiaacademy.github.io/ds-308/labs/D3_2_verify_numbers.ipynb)
+[D3_2_verify_numbers.ipynb](https://colab.research.google.com/github/SDAIAAcademy/ds-308/blob/main/labs/D3_2_verify_numbers.ipynb)
 
 - [ ] Read the summary as the decision maker would (3 min)
 - [ ] Extract every number with its unit (6 min)
@@ -333,7 +333,7 @@ Lab 3.3 · 25 min
 
 Cut the memo to a three-minute spoken script with the answer in the first 30 seconds, deliver it against a timer and record your peers' feedback.
 
-[D3_3_spoken_briefing.ipynb](https://sdaiaacademy.github.io/ds-308/labs/D3_3_spoken_briefing.ipynb)
+[D3_3_spoken_briefing.ipynb](https://colab.research.google.com/github/SDAIAAcademy/ds-308/blob/main/labs/D3_3_spoken_briefing.ipynb)
 
 - [ ] Measure your speaking rate (3 min)
 - [ ] Cut the memo to a three-minute script (8 min)
@@ -426,7 +426,7 @@ Lab 3.4 · 25 min
 
 Practise answer, evidence and limit on the practice questions, then answer five unseen challenges from the trainer, one of which the evidence cannot answer, and frame the capstone case.
 
-[D3_4_hard_questions.ipynb](https://sdaiaacademy.github.io/ds-308/labs/D3_4_hard_questions.ipynb)
+[D3_4_hard_questions.ipynb](https://colab.research.google.com/github/SDAIAAcademy/ds-308/blob/main/labs/D3_4_hard_questions.ipynb)
 
 - [ ] Sort the practice questions by type (3 min)
 - [ ] Answer, evidence and limit for three practice questions (8 min)

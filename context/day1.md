@@ -141,7 +141,7 @@ Lab 1.1 · 25 min
 
 Recompute the size of the problem from the 2025 appointments and write a one-page decision frame for the chief executive's request, without AI, for a peer to accept.
 
-[D1_1_decision_frame.ipynb](https://sdaiaacademy.github.io/ds-308/labs/D1_1_decision_frame.ipynb)
+[D1_1_decision_frame.ipynb](https://colab.research.google.com/github/SDAIAAcademy/ds-308/blob/main/labs/D1_1_decision_frame.ipynb)
 
 - [ ] Read the request and name what is really asked (4 min)
 - [ ] Recompute the baseline numbers from the data (7 min)
@@ -248,7 +248,7 @@ Lab 1.2 · 25 min
 
 Map the chief executive, operations, finance and patient experience by what they know, need and will challenge, and compute from the pilot the number each challenge needs.
 
-[D1_2_stakeholders.ipynb](https://sdaiaacademy.github.io/ds-308/labs/D1_2_stakeholders.ipynb)
+[D1_2_stakeholders.ipynb](https://colab.research.google.com/github/SDAIAAcademy/ds-308/blob/main/labs/D1_2_stakeholders.ipynb)
 
 - [ ] Read the four briefs (3 min)
 - [ ] Map what each knows, needs and will challenge (8 min)
@@ -361,7 +361,7 @@ Lab 1.3 · 25 min
 
 Sort the analysts' fourteen findings into claims, context and discards with a reason each, and test two traps (the best weekday and the repliers) in the pilot data.
 
-[D1_3_sort_findings.ipynb](https://sdaiaacademy.github.io/ds-308/labs/D1_3_sort_findings.ipynb)
+[D1_3_sort_findings.ipynb](https://colab.research.google.com/github/SDAIAAcademy/ds-308/blob/main/labs/D1_3_sort_findings.ipynb)
 
 - [ ] Read the fourteen findings against the decision (4 min)
 - [ ] Sort each into claim, context or discard, with a reason (9 min)
@@ -472,7 +472,7 @@ Lab 1.4 · 25 min
 
 Write the situation, complication, question and answer, a headline of 30 words or fewer and three supporting points with their findings, then test them on a peer.
 
-[D1_4_answer_first.ipynb](https://sdaiaacademy.github.io/ds-308/labs/D1_4_answer_first.ipynb)
+[D1_4_answer_first.ipynb](https://colab.research.google.com/github/SDAIAAcademy/ds-308/blob/main/labs/D1_4_answer_first.ipynb)
 
 - [ ] Situation, complication, question, answer (5 min)
 - [ ] Write the headline (5 min)
