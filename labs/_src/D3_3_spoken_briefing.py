@@ -76,20 +76,21 @@ def script() -> str:
     R = U.reference("numbers")
     return (
         "Chief Executive, my recommendation is to buy the text-reminder platform and send a reminder before every outpatient "
-        f"appointment, in two phases. In our pilot, reminders cut missed appointments by about 5 in every 100, at about "
-        f"SAR {R['cost_per_visit']} per extra visit, well under finance's limit of SAR 60.\n"
+        "appointment, in two phases. In our pilot, reminders cut missed appointments by about 5 in every 100. Counting "
+        f"only the slots that served a patient, each extra visit cost about SAR {R['cost_per_slot']}, under finance's "
+        "limit of SAR 60.\n"
         "There are three reasons, and one condition.\n"
         f"First, the problem is large and steady. Last year our six clinics lost {R['missed_slots_2025']:,} "
         "appointments to patients who did not come: about one in five, every month of the year.\n"
         "Second, reminders work. We tested them properly: half the patients got a text two days before, half did not, "
         "and the patients were chosen at random. Without a reminder, about 19 in every 100 appointments were missed. "
         "With one, about 14. The true saving is somewhere between 3 and 7 in every 100.\n"
-        f"Third, they pay for themselves. At the pilot's result each extra visit costs about SAR {R['cost_per_visit']}. "
-        f"Even at the pessimistic end it is about SAR {R['cost_per_visit_hi']}, still under the limit. And patients "
-        "who were reminded cancelled ahead more often, so the clinics could give most of those slots to someone else.\n"
-        "Now the condition. The effect was smaller in the last four weeks of the pilot. That may be chance, and we "
-        f"do not know yet. So we will check it every month, and if it falls below {R['breakeven_pp']} points two "
-        "months running, I will come back to this committee.\n"
+        "Third, they pay for themselves on what you asked for: visits. Reminded patients cancelled ahead more often, "
+        f"and the clinics gave {R['refill_pct']}% of those slots to someone else. Counting that, reminders added about "
+        f"3 visits in every 100, at about SAR {R['cost_per_slot']} each.\n"
+        "Now the condition. There is about a 1 in 5 chance that the true gain is too small to pay, and we do not know "
+        f"yet which way it falls. So phase one is the test: if the gain falls below {R['breakeven_pp']} points two "
+        "months running, I will come back to this committee before phase two.\n"
         f"One group needs protecting. About {R['nomobile_share']}% of our appointments are for patients with no "
         "registered mobile, many of them older. They get a phone call instead. What we cannot tell you yet is whether "
         "the calls work as well as the texts; phase one will show us.\n"
@@ -143,8 +144,8 @@ U.check(150 <= delivered_seconds <= 200, f"delivered in {delivered_seconds // 60
 # %%
 feedback = {  # ✏️
     "What was the recommendation?": "Buy reminders for all clinics in two phases, with calls for people without phones.",
-    "Which number do you remember?": "About 5 fewer missed in every 100; around 31 riyals a visit.",
-    "Where did you lose the thread?": "The part about cancellations was quick.",
+    "Which number do you remember?": "About 5 fewer missed in every 100; around 44 riyals a visit.",
+    "Where did you lose the thread?": "The part about slots given to someone else was quick.",
 }
 U.check(all(v.strip() for v in feedback.values()), "three answers recorded")
 heard = feedback["What was the recommendation?"].lower()
@@ -164,9 +165,9 @@ def one_minute() -> str:
     # BEGIN SOLUTION
     R = U.reference("numbers")
     return ("We should buy the reminder platform for every clinic. In our pilot, texts cut missed appointments by about "
-            f"5 in every 100, at about SAR {R['cost_per_visit']} per extra visit, under finance's limit. The condition: the "
-            "effect was smaller at the end of the pilot, so we check it monthly and come back if it drops. Patients "
-            "without a mobile get a call.")
+            f"5 in every 100; counting only slots that served a patient, each extra visit cost about SAR {R['cost_per_slot']}, "
+            "under finance's limit. The condition: there is about a 1 in 5 chance the gain is too small, so phase one is "
+            "checked monthly before we go further. Patients without a mobile get a call.")
     # END SOLUTION
 
 

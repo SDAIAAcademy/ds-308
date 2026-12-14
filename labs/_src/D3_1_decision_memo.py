@@ -194,5 +194,5 @@ except NotImplementedError:
 # 3. Why name the finding (F01) after each point?
 #    <details><summary>Answer</summary>So a reviewer can audit the claim against the analysis in seconds.</details>
 #
-# **Carry forward.** `out/memo_draft.md`. Labs 3.3 and 3.4 start from the full reference memo,
-# `data/reference_memo.md`.
+# **Carry forward.** `out/memo_draft.md`. Lab 3.2 checks its cost line; Labs 3.3 and 3.4 start from the full
+# reference memo, `data/reference_memo.md`, which carries that revision.

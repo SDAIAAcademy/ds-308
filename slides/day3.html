@@ -1,23 +1,23 @@
 <section class="slide title" id="title" data-auto="title">
-  <aside class="notes"><p>Open with the reversal statement from yesterday: ask one person to say it from memory. Today everything comes together: the memo on paper, the numbers checked, and the briefing out loud. The capstone starts at the end of the day.</p></aside>
+  <aside class="notes"><p>Open with the reversal statement from yesterday: ask one person to say it from memory. Today everything comes together: the memo on paper, checked for value on the committee's own measure, and the briefing out loud. The capstone starts at the end of the day.</p></aside>
 </section>
 
 <section class="slide" id="agenda" data-auto="agenda"></section>
 
 <section class="slide" id="review-day2" data-lo="LO4">
   <div class="kicker">Review of Day 2</div>
-  <h2>How do you state the pilot's result for the chief executive?</h2>
+  <h2>The total rose while every band fell. What do you brief?</h2>
   <div class="quiz" data-type="single" data-lo="LO4">
-    <p class="lead">The pilot's effect is 4.6 points, with a 95% interval of 2.5 to 6.6. Which sentence goes in the memo's body?</p>
+    <p class="lead">In phase one's first quarter every booking band was missed less, yet the total rose from 19.3% to 20.4%. Far-ahead bookings went from 22% to 45%; at last quarter's mix the rate is 18.0%. What do you say first?</p>
     <div class="opts">
-      <div class="opt" data-why="Keeps the analyst's notation, which the reader cannot restate">4.6 pp (95% CI 2.5 to 6.6)</div>
-      <div class="opt" data-ok>About 5 fewer missed in every 100 appointments, somewhere between 3 and 7</div>
-      <div class="opt" data-why="Replaces the range with a verbal probability word that readers read differently">Reminders very likely reduce missed appointments</div>
-      <div class="opt" data-why="Leads with the relative change, which hides the starting point">A 25% reduction in missed appointments</div>
+      <div class="opt" data-why="Reads the total as like for like: the booking mix changed under it">Missed appointments rose 1.1 points, so phase one is not working</div>
+      <div class="opt" data-ok>Every band was missed less; at last quarter's mix the rate fell to 18.0%</div>
+      <div class="opt" data-why="Hides the total, which the committee will see in the monthly report anyway">Report only the like-for-like 18.0% and leave the total out</div>
+      <div class="opt" data-why="Averages the band changes without weights, which is neither figure">The rate fell about 1.4 points, the average of the four band changes</div>
     </div>
-    <div class="callout tip why"><b>Why.</b> A natural frequency with both ends of the range: what a non-specialist restates correctly after one reading.</div>
+    <div class="callout tip why"><b>Why.</b> Like for like answers "did reminders help?"; the total, with its reason, answers "what happened?".</div>
   </div>
-  <aside class="notes"><p>Answer: B. Two minutes. The memo's uncertainty section uses exactly this sentence.</p></aside>
+  <aside class="notes"><p>Answer: B. Two minutes. Then ask how the memo's monitoring line should handle a change in the booking mix: check the threshold like for like.</p></aside>
 </section>
 
 <!-- ======================= SESSION 1 ======================= -->
@@ -45,7 +45,7 @@
   <ul class="bullets mt small">
     <li>The action first; then the one number, the cost against the test, the protection, the condition</li>
   </ul>
-  <aside class="notes"><p>From data/reference_memo.md, which the generator writes from the same numbers as the ledger. Lab 3.1 checks the first sentence starts with the action, the paragraph fits 90 words, and it names the cost, the protection and the monitoring.</p></aside>
+  <aside class="notes"><p>From the Lab 3.1 reference answer (data/reference/memo_sections.json), written from the same numbers as the ledger; Session 2 tests its cost line. Lab 3.1 checks the first sentence starts with the action, the paragraph fits 90 words, and it names the cost, the protection and the monitoring.</p></aside>
 </section>
 
 <section class="slide" id="evidence-points" data-label="Evidence" data-lo="LO5">
@@ -70,7 +70,7 @@
     <tr><td><code>breakeven_pp</code></td><td class="num">2.4</td><td>points</td><td>costs.json; computed</td></tr>
     <tr><td><code>nomobile_share</code></td><td class="num">11.9</td><td>%</td><td>F05</td></tr>
   </table>
-  <p class="small mt">Four of the 42 rows of <code>labs/data/ledger.csv</code>.</p>
+  <p class="small mt">Four of the 52 rows of <code>labs/data/ledger.csv</code>.</p>
   <aside class="notes"><p>A ledger is a habit, not a tool: a spreadsheet works. What matters is that a number enters the memo only from the ledger, so a reviewer can trace it and a change in the analysis changes the memo in one place. Ask who in the room keeps one.</p></aside>
 </section>
 
@@ -105,7 +105,7 @@ U.check(not missing,
   <div class="kicker">The limit is the point</div>
   <h2>Two pages forces the choices a decision maker would otherwise make for you</h2>
   <div class="cols cols-3">
-    <div class="stat"><div class="big">504</div><div class="lbl">words in the reference memo</div></div>
+    <div class="stat"><div class="big">578</div><div class="lbl">words in the reference memo</div></div>
     <div class="stat"><div class="big">6</div><div class="lbl">sections</div></div>
     <div class="stat"><div class="big">0</div><div class="lbl">numbers outside the ledger</div></div>
   </div>
@@ -136,96 +136,143 @@ U.check(not missing,
 <!-- ======================= SESSION 2 ======================= -->
 <section class="slide section" id="s2" data-auto="section" data-session="2"></section>
 
-<section class="slide" id="raqim-reads-well" data-label="Raqim" data-lo="LO5">
-  <div class="kicker">An assistant-drafted summary</div>
-  <h2>Raqim's summary reads well, and seven of its claims are wrong</h2>
-  <div class="card c-navy flat"><p class="small mb0">"The 12-week text-reminder pilot covered 5,200 appointments. Missed appointments fell from 18.6% to 14.0%, a reduction of 46% (95% interval 4.0 to 5.2 points). Every clinic benefited."</p></div>
-  <p class="small mt">The first paragraph of <code>labs/data/raqim_summary.md</code>.</p>
-  <aside class="notes"><p>Read it aloud and ask the room what they would decide from it. Then ask how many errors are in these three sentences. Most rooms find one or two. There are four: the count, the unit, the interval and the overstatement. Raqim is the cluster's fictional drafting assistant; the errors were planted by the generator, and they are the kinds real assistants make.</p></aside>
-</section>
-
-<section class="slide" id="four-kinds" data-label="Four kinds" data-lo="LO5">
-  <div class="kicker">How drafted numbers go wrong</div>
-  <h2>Four kinds of error, each with its own way of hiding</h2>
-  <div class="cols cols-4">
-    <div class="card c-coral"><h4>Altered</h4><p class="small mb0">A real number, changed: 5,012 became 5,200</p></div>
-    <div class="card c-amber"><h4>Wrong unit</h4><p class="small mb0">4.6 points became "a reduction of 46%"</p></div>
-    <div class="card c-purple"><h4>Invented</h4><p class="small mb0">"SAR 3.2 million a year": never computed</p></div>
-    <div class="card c-cyan"><h4>Overstated</h4><p class="small mb0">"Every clinic benefited": no number, still false</p></div>
+<section class="slide" id="breakeven-recall" data-label="Recall" data-lo="LO4">
+  <div class="kicker">Recall from Day 2</div>
+  <h2>The memo's cost line clears yesterday's break-even by 0.1 points</h2>
+  <div class="cols cols-3">
+    <div class="stat"><div class="big">2.4</div><div class="lbl">points: below it, an extra visit costs over SAR 60</div></div>
+    <div class="stat"><div class="big">2.5 to 6.6</div><div class="lbl">points fewer missed appointments, the pilot's range</div></div>
+    <div class="stat"><div class="big">SAR 31</div><div class="lbl">per extra visit in the Session 1 memo</div></div>
   </div>
-  <aside class="notes"><p>The kinds go in the verification log because they show patterns: an assistant that narrows intervals once will do it again. The capstone's verification log uses the same four kinds.</p></aside>
+  <p class="small mt">Two checks: is a clear result a good buy, and was the right thing measured?</p>
+  <aside class="notes"><p>One slide of recall only: the break-even was built in Lab 2.4. Ask the room which number in the memo they would check first if they were the finance director. Most say the SAR 31.</p></aside>
 </section>
 
-<section class="slide" id="extract-match-log" data-label="Method" data-lo="LO5">
-  <div class="kicker">The method</div>
-  <h2>Extract every number, match it to its source, log every error</h2>
-  <div class="flow">
-    <div class="step c-teal"><b>1 · Extract</b>every number with its unit</div>
-    <div class="arrow">→</div>
-    <div class="step c-cyan"><b>2 · Match</b>each against the ledger</div>
-    <div class="arrow">→</div>
-    <div class="step c-purple"><b>3 · Read</b>the claims with no number</div>
-    <div class="arrow">→</div>
-    <div class="step c-coral"><b>4 · Log</b>claim, kind, truth</div>
+<section class="slide" id="significance-vs-value" data-label="Two questions" data-lo="LO4">
+  <div class="kicker">Two different questions</div>
+  <h2>Significance asks "is it zero?"; value asks "is it worth what it costs?"</h2>
+  <div class="cols cols-2">
+    <div class="card c-navy"><h4>Significance</h4><p class="small mb0">Whether the interval excludes zero. "p &lt; 0.05" is a convention about chance, not about price or size.</p></div>
+    <div class="card c-teal"><h4>Value</h4><p class="small mb0">The gain times what one unit is worth, minus the cost, across the whole interval.</p></div>
   </div>
-  <aside class="notes"><p>Steps 1 and 2 can be helped by code (Lab 3.2 uses nakhla.numbers_in and in_ledger); step 3 cannot. The log is the evidence a reviewer audits, and the capstone submits one.</p></aside>
+  <div class="callout tip mt"><b>Rule.</b> Decide on expected value, with the interval beside it, not on p &lt; 0.05.</div>
+  <aside class="notes"><p>The American Statistical Association's 2016 statement on p-values says a p-value does not measure the size of an effect or the importance of a result, and that decisions should not be based only on whether it passes a threshold. Source: Wasserstein and Lazar (2016), The American Statistician, doi.org/10.1080/00031305.2016.1154108.</p></aside>
 </section>
 
-<section class="slide" id="match-results" data-label="Matches" data-lo="LO5">
-  <div class="kicker">Lab 3.2, steps 2 and 3</div>
-  <h2>Eight of fifteen numbers are not in the ledger, and one of those is not an error</h2>
-  <table class="t small">
-    <tr><th>In the draft</th><th>In the ledger</th></tr>
-    <tr><td>5,200 appointments</td><td>5,012</td></tr>
-    <tr><td>46%</td><td>4.6 points; relative 25%</td></tr>
-    <tr><td>4.0 to 5.2 points</td><td>2.5 to 6.6</td></tr>
-    <tr><td>SAR 22</td><td>SAR 31</td></tr>
-    <tr><td>21% without a mobile</td><td>11.9%</td></tr>
-    <tr class="hl"><td>95%</td><td>the interval's level: not an error</td></tr>
-  </table>
-  <aside class="notes"><p>The eighth is SAR 3.2 million, which is invented; 4.0 and 5.2 count as two. A matching tool flags 95% because it is not in the ledger; a person knows it is the level of the interval. That is why a person signs the log.</p></aside>
-</section>
-
-<section class="slide" id="narrowed-interval" data-label="Interval" data-lo="LO5">
-  <div class="kicker">The most dangerous error</div>
-  <h2>A narrowed interval makes the result look surer than it is</h2>
-  <div class="bars">
-    <div class="row"><span>Ledger</span><div class="bar c-teal" style="--w:62%"></div><span class="val">2.5 to 6.6</span></div>
-    <div class="row"><span>Raqim</span><div class="bar c-coral" style="--w:18%"></div><span class="val">4.0 to 5.2</span></div>
+<section class="slide" id="clear-not-worth-it" data-label="Clear, not worth it" data-lo="LO4">
+  <div class="kicker">Lab 3.2, step 1</div>
+  <h2>Clear but not worth it: reminders for far-ahead bookings only</h2>
+  <div class="cols cols-3">
+    <div class="stat"><div class="big">5.8</div><div class="lbl">points fewer missed (0.9 to 10.8): clearly above zero</div></div>
+    <div class="stat"><div class="big">22.0%</div><div class="lbl">of appointments are booked over 30 days ahead</div></div>
+    <div class="stat"><div class="big">SAR 106</div><div class="lbl">per extra visit, against a ceiling of SAR 60</div></div>
   </div>
-  <p class="small mt">Width of the 95% interval, in points: 4.1 in the analysis, 1.2 in the draft.</p>
-  <aside class="notes"><p>Ask why this matters for the decision: with the ledger's interval the low end sits just above the break-even (2.4), which is the reason for monthly monitoring. With Raqim's interval the low end is 4.0 and monitoring looks unnecessary. A false sense of certainty changes the recommendation.</p></aside>
+  <p class="small mt">A fixed fee over a fifth of the reminders: almost twice the ceiling per visit.</p>
+  <aside class="notes"><p>From pilot.csv, the 1,141 pilot appointments booked over 30 days ahead, priced with costs.json: SAR 647,316 a year for about 104,500 reminders. This was an alternative in the Day 1 frame; now the memo can say why it was not chosen.</p></aside>
 </section>
 
-<section class="slide" id="genai-guideline" data-label="Guideline" data-lo="LO5">
-  <div class="kicker">The national reference</div>
-  <h2>Government guidance asks users to verify generative AI output before official use</h2>
-  <ul class="bullets">
-    <li>SDAIA's Generative AI Guideline for Government warns that outputs may be inaccurate, outdated or misleading</li>
-    <li>It asks users to check accuracy, especially in official reports, and to keep a person reviewing results in decisions that affect people</li>
-    <li>The course's policy follows it: AI-full for polishing the capstone memo, with every number checked and logged</li>
-  </ul>
-  <aside class="notes"><p>Paraphrased from the English edition of the guideline (the sections on outputs and on reliability). Do not quote it on the slide. Sources: sdaia.gov.sa, Generative AI Guideline for Government (listed in the course sources).</p></aside>
-</section>
-
-<section class="slide" id="check-verify" data-lo="LO5">
-  <div class="kicker">Checkpoint</div>
-  <h2>What kind of error is "a reduction of 46%"?</h2>
-  <div class="quiz" data-type="single" data-lo="LO5">
-    <p class="lead">The analysis found 4.6 percentage points fewer missed appointments (from 18.6% to 14.0%). The assistant wrote "a reduction of 46%". How do you log it?</p>
-    <div class="opts">
-      <div class="opt" data-ok>Wrong unit: 4.6 points became 46%; the relative reduction is 25%</div>
-      <div class="opt" data-why="Thinks 46% is a fair relative reduction; the relative figure is 4.6 / 18.6, about 25%">Correct: it is the relative reduction</div>
-      <div class="opt" data-why="Calls it invented, but it comes from a real number with a slipped unit and decimal">Invented: no such number exists in the analysis</div>
-      <div class="opt" data-why="Treats a tenfold error as a matter of wording">Overstated: the wording is a little strong</div>
+<section class="slide" id="unclear-worth-it" data-label="Unclear, worth it" data-lo="LO4">
+  <div class="kicker">Lab 3.2, step 2</div>
+  <h2>Unclear but worth it: the next message in Dermatology</h2>
+  <div class="cols cols-2">
+    <ul class="bullets small">
+      <li>Dermatology alone: 0.3 points, between −8.1 and 8.8. Not significant</li>
+      <li>With the platform bought, one more message costs SAR 0.07</li>
+      <li>It pays above 0.07 / 60 = <b>0.12 points</b></li>
+    </ul>
+    <div class="stack">
+      <div class="stat"><div class="big">SAR 70</div><div class="lbl">of messages per 1,000 appointments</div></div>
+      <div class="stat"><div class="big">SAR 2,760</div><div class="lbl">of visits per 1,000, if it behaves like the cluster</div></div>
     </div>
-    <div class="callout tip why"><b>Why.</b> The real figure, 4.6 points, was turned into a percentage with the decimal moved. The relative reduction would be 25%.</div>
   </div>
-  <aside class="notes"><p>Answer: A. Ask the room to compute the relative reduction aloud; it takes ten seconds and is the proof.</p></aside>
+  <aside class="notes"><p>"Not significant" here means the sample is too small to tell, not that the effect is zero. Dropping Dermatology saves little and risks much; the memo keeps it in and watches it. The marginal cost is the right one because the fee is paid either way.</p></aside>
+</section>
+
+<section class="slide" id="expected-value" data-label="Expected value" data-lo="LO4">
+  <div class="kicker">Weigh the whole range</div>
+  <h2>Expected value and the chance of a loss use the whole interval</h2>
+  <div class="cols cols-2">
+    <pre class="code s" data-file="Lab 3.2 · step 4"><code class="language-python">net = 60 * gain / 100 * reminders - annual_cost
+g = rng.normal(gain, se, 10_000)   # plausible gains
+loss = ((60 * g / 100 * reminders - annual_cost) &lt; 0).mean()</code></pre>
+    <ul class="bullets small">
+      <li>Expected net value: the net value at the estimate</li>
+      <li>Chance of a loss: the share of plausible gains below the break-even</li>
+      <li>On missed appointments: about SAR 630,000 a year; 2 chances in 100 of a loss</li>
+    </ul>
+  </div>
+  <aside class="notes"><p>The normal draws stand for the interval: centre at the estimate, spread at the standard error. A bootstrap would do the same job. The point is the pair of numbers the committee can use: what it is worth on average, and how likely it is to lose money.</p></aside>
+</section>
+
+<section class="slide" id="stated-objective" data-label="Objective" data-lo="LO5">
+  <div class="kicker">Measure what was asked</div>
+  <h2>The committee asked for visits; the pilot reported missed appointments</h2>
+  <div class="cols cols-2">
+    <div class="card c-coral flat"><h4>The proxy</h4><p class="small mb0">The missed-appointment rate: easy to count, and the pilot's headline.</p></div>
+    <div class="card c-teal flat"><h4>The stated objective</h4><p class="small mb0">Slots that served a patient: the booked patient came, or the slot went to someone else. Finance pays per visit.</p></div>
+  </div>
+  <div class="callout warn mt"><b>What goes wrong.</b> A reminder turns a miss into a cancellation; if nobody takes the slot, no extra patient is seen.</div>
+  <aside class="notes"><p>Go back to the request and the criteria from Day 1: the finance director's test is cost per extra attended visit, and the operations director asked about capacity. Ask the room for a proxy in their own work that could move while the objective does not.</p></aside>
+</section>
+
+<section class="slide" id="proxy-moved-more" data-label="By arm" data-lo="LO5">
+  <div class="kicker">Lab 3.2, step 3</div>
+  <h2>Missed appointments fell 4.6 points; slots that served a patient rose 3.2</h2>
+  <table class="t small">
+    <tr><th>In the pilot</th><th class="num">Without a reminder</th><th class="num">With a reminder</th></tr>
+    <tr><td>Missed</td><td class="num">18.6%</td><td class="num">14.0%</td></tr>
+    <tr><td>Cancelled ahead</td><td class="num">2.1%</td><td class="num">6.1%</td></tr>
+    <tr><td>The booked patient came</td><td class="num">79.3%</td><td class="num">79.9%</td></tr>
+    <tr class="hl"><td>Slot served a patient</td><td class="num">80.6%</td><td class="num">83.8%</td></tr>
+  </table>
+  <p class="small mt">Most of the drop became cancellations, and 62% of cancelled slots were refilled. Gain: 3.2 points (1.1 to 5.3).</p>
+  <aside class="notes"><p>From pilot.csv: status and slot_refilled. Missed plus cancelled plus attended is 100% in each arm. The proxy moved more than the objective; neither number is wrong, but only one answers the committee's question.</p></aside>
+</section>
+
+<section class="slide" id="priced-on-objective" data-label="Priced" data-lo="LO4 LO5">
+  <div class="kicker">The same option, priced on what was asked</div>
+  <h2>On slots served: SAR 44 per extra visit, and about a 1 in 5 chance of falling short</h2>
+  <table class="t small">
+    <tr><th>Measure</th><th class="num">Gain, points</th><th class="num">SAR per extra visit</th><th class="num">Expected net value a year</th><th class="num">Chance below break-even</th></tr>
+    <tr><td>Missed appointments</td><td class="num">4.6 (2.5 to 6.6)</td><td class="num">31</td><td class="num">about SAR 630,000</td><td class="num">about 2 in 100</td></tr>
+    <tr class="hl"><td>Slots that served a patient</td><td class="num">3.2 (1.1 to 5.3)</td><td class="num">44</td><td class="num">about SAR 239,000</td><td class="num">about 1 in 5</td></tr>
+  </table>
+  <div class="callout tip mt"><b>The decision.</b> Still worth buying, but not safe across the interval: phase one is the test.</div>
+  <aside class="notes"><p>Both rows are significant. Only the second is the committee's measure, and on it the risk of a loss is ten times larger. That is not a reason to stop: a positive expected value with a staged rollout limits the loss. It is a reason to say so plainly in the memo.</p></aside>
+</section>
+
+<section class="slide" id="memo-after-check" data-label="The revision" data-lo="LO5">
+  <div class="kicker">Lab 3.2, step 5</div>
+  <h2>What changes in the memo before it goes out</h2>
+  <table class="t small">
+    <tr><th>Section</th><th>Session 1 draft</th><th>After the check</th></tr>
+    <tr><td>Evidence 3</td><td>SAR 31 per extra visit</td><td>SAR 44, on slots that served a patient</td></tr>
+    <tr><td>Uncertainty</td><td>Under the ceiling across the range</td><td>1 in 5 chance the gain is below 2.4 points</td></tr>
+    <tr><td>Alternatives</td><td>Far-ahead only: not priced</td><td>SAR 106 per extra visit</td></tr>
+    <tr><td>Monitor</td><td>The miss-rate gap</td><td>Slots served, and the refill rate</td></tr>
+  </table>
+  <p class="small mt">The lever: at 90% of cancelled slots refilled, the gain would be about 4.2 points.</p>
+  <aside class="notes"><p>The revised memo is data/reference_memo.md, which Sessions 3 and 4 start from. The 90% figure is the lab's stretch: the gain among booked patients who came (0.6 points) plus 90% of the rise in cancellations (4.0 points).</p></aside>
+</section>
+
+<section class="slide" id="check-value" data-lo="LO4">
+  <div class="kicker">Checkpoint</div>
+  <h2>Significant, or worth it?</h2>
+  <div class="quiz" data-type="single" data-lo="LO4">
+    <p class="lead">Far-ahead only: 5.8 points (0.9 to 10.8), SAR 106 per extra visit. Dermatology alone: 0.3 points (−8.1 to 8.8); a message there pays above 0.12 points. The ceiling is SAR 60. What do you recommend?</p>
+    <div class="opts">
+      <div class="opt" data-why="Decides on significance alone: a clear effect can still cost more than it returns">Choose far-ahead only, since its effect is significant and Dermatology's is not</div>
+      <div class="opt" data-why="Reads not significant as no effect, and gives up a cheap gain while waiting">Drop Dermatology from the rollout until a larger trial there shows a clear effect</div>
+      <div class="opt" data-ok>Reject far-ahead only as too costly, and keep Dermatology because a message costs little</div>
+      <div class="opt" data-why="Treats any wide interval as disqualifying instead of weighing gain against cost">Use neither result, because both intervals are too wide for a decision</div>
+    </div>
+    <div class="callout tip why"><b>Why.</b> Value decides: far-ahead costs almost twice the ceiling; a SAR 0.07 message needs only 0.12 points.</div>
+  </div>
+  <aside class="notes"><p>Answer: C. Expect someone to defend B as "evidence-based". Ask what it costs to be wrong each way: SAR 70 per 1,000 appointments if Dermatology truly has no effect, against the visits lost if it does.</p></aside>
 </section>
 
 <section class="slide lab" id="lab-3-2" data-auto="lab" data-lab="3.2">
-  <aside class="notes"><p>The stretch calls a free hosted model when OPENROUTER_API_KEY is set; without a key, or if the free model is busy, it returns Raqim's draft and says so. If the room has a key, compare what each person's model wrote: different errors, same method. The verification log is saved to out/verification_log.csv.</p></aside>
+  <aside class="notes"><p>Common problems: pricing the far-ahead option with the whole cluster's reminders instead of its share; reading Dermatology's interval as "no effect"; counting every cancelled slot as served (only refilled ones are). The draws in step 4 use seed 4; quick mode uses fewer draws and lands within a point of the same chance. The revised memo lines are traced against the ledger.</p></aside>
 </section>
 
 <!-- ======================= SESSION 3 ======================= -->
@@ -235,8 +282,8 @@ U.check(not missing,
   <div class="kicker">Speaking is a different text</div>
   <h2>A briefing is not the memo read aloud: a listener cannot go back</h2>
   <div class="cols cols-2">
-    <div class="card c-coral flat"><h4>The memo</h4><p class="small mb0">504 words, six headings, about thirty numbers. The reader skims, rereads, checks a figure.</p></div>
-    <div class="card c-teal flat"><h4>The three-minute briefing</h4><p class="small mb0">325 words, five signposts, a handful of round numbers, each said in words a listener can hold.</p></div>
+    <div class="card c-coral flat"><h4>The memo</h4><p class="small mb0">578 words, six headings, about fifty numbers. The reader skims, rereads, checks a figure.</p></div>
+    <div class="card c-teal flat"><h4>The three-minute briefing</h4><p class="small mb0">321 words, five signposts, a handful of round numbers, each said in words a listener can hold.</p></div>
   </div>
   <aside class="notes"><p>Both texts are in the course: data/reference_memo.md and the Lab 3.3 solution script. Ask what the briefing drops: the cancellation rates, the ledger names, the finding ids. It keeps the answer, the three reasons, the condition and the protection.</p></aside>
 </section>
@@ -270,14 +317,14 @@ U.check(not missing,
 <section class="slide" id="first-thirty-seconds" data-label="30 seconds" data-lo="LO6">
   <div class="kicker">The opening of the reference script</div>
   <h2>In 30 seconds the committee knows what you recommend and why it is affordable</h2>
-  <div class="card c-teal"><p class="small mb0">"Chief Executive, my recommendation is to buy the text-reminder platform and send a reminder before every outpatient appointment, in two phases. In our pilot, reminders cut missed appointments by about 5 in every 100, at about SAR 31 per extra visit, well under finance's limit of SAR 60."</p></div>
+  <div class="card c-teal"><p class="small mb0">"Chief Executive, my recommendation is to buy the text-reminder platform and send a reminder before every outpatient appointment, in two phases. In our pilot, reminders cut missed appointments by about 5 in every 100. Counting only the slots that served a patient, each extra visit cost about SAR 44, under finance's limit of SAR 60."</p></div>
   <aside class="notes"><p>At 116 words a minute this is the first 58 words. Lab 3.3 checks that the recommendation and a number fall inside them. Ask: if the meeting were cut short here, could the committee decide? Yes.</p></aside>
 </section>
 
 <section class="slide" id="say-what-is-not-known" data-label="Not known" data-lo="LO6">
   <div class="kicker">Saying what is not known</div>
   <h2>Name the gap before the panel finds it, and say how you will close it</h2>
-  <div class="card c-coral flat"><p class="small mb0">"The effect was smaller in the last four weeks of the pilot. That may be chance, and we do not know yet. So we will check it every month, and if it falls below 2.4 points two months running, I will come back to this committee."</p></div>
+  <div class="card c-coral flat"><p class="small mb0">"The effect was smaller in the last four weeks of the pilot. That may be chance, and we do not know yet. So we will check slots served every month, and if the gain falls below 2.4 points two months running, I will come back to this committee."</p></div>
   <div class="callout tip mt"><b>Pattern.</b> What we see, what we do not know, what we will do, and when you will hear.</div>
   <aside class="notes"><p>The catalog lists "saying what is not known" as a delivery topic. Briefers fear it loses the room; in practice it buys credibility for everything else. The capstone panel asks at least one question the evidence cannot answer.</p></aside>
 </section>
@@ -348,11 +395,11 @@ U.check(not missing,
   <h2>A direct answer, the evidence, and its limit</h2>
   <div class="trace">
     <div class="ev user"><b>The finance director</b><span>"What if the effect is half what the pilot showed?"</span></div>
-    <div class="ev final"><b>answer</b><span>At half the effect it would be just over the limit.</span></div>
-    <div class="ev result"><b>evidence</b><span>The cost passes SAR 60 below 2.4 points; half of 4.6 is 2.3.</span></div>
-    <div class="ev guard"><b>limit</b><span>That is why we check monthly and come back if it falls that low.</span></div>
+    <div class="ev final"><b>answer</b><span>At half the gain it would be well over the limit.</span></div>
+    <div class="ev result"><b>evidence</b><span>The cost passes SAR 60 below 2.4 points; half of 3.2 is 1.6, about SAR 88 per visit.</span></div>
+    <div class="ev guard"><b>limit</b><span>That is why phase one is checked every month before phase two.</span></div>
   </div>
-  <aside class="notes"><p>From the Lab 3.4 solution, practice question C2. The answer comes first and is direct, even when it is not what the briefer would like to say. The limit closes the line of questioning: there is nothing left to dig for.</p></aside>
+  <aside class="notes"><p>From the Lab 3.4 solution, practice question C2, priced on slots that served a patient as in Session 2. The answer comes first and is direct, even when it is not what the briefer would like to say. The limit closes the line of questioning: there is nothing left to dig for.</p></aside>
 </section>
 
 <section class="slide" id="evidence-question" data-label="Luck" data-lo="LO6">
@@ -395,7 +442,7 @@ U.check(not missing,
       <li>One person wants it everywhere, one asks if it pays for its licence, one hears that village rides got longer</li>
       <li>Twelve findings of mixed value, a routes file, costs and a rule on the longest ride</li>
     </ul>
-    <div class="card c-teal"><h4>You submit</h4><p class="small mb0">A public GitHub repository with the two-page memo, the source charts, the verification log and the memo's drafting history. Then a ten-minute briefing and five minutes of questions.</p></div>
+    <div class="card c-teal"><h4>You submit</h4><p class="small mb0">A public GitHub repository with the two-page memo, the source charts, the number ledger and the memo's drafting history. Then a ten-minute briefing and five minutes of questions.</p></div>
   </div>
   <aside class="notes"><p>Everything is in labs/capstone/: the request, findings.json, routes.csv and costs.json. Al-Sarawat Education Directorate is fictional and the data is synthetic. The capstone is individual. Point participants at the rubric on the capstone deck before they start; the five-minute framing in Lab 3.4 is their first step.</p></aside>
 </section>
@@ -425,7 +472,7 @@ U.check(not missing,
   <h2>Three things to keep</h2>
   <div class="cols cols-3">
     <div class="card c-teal"><h4>One page decides</h4><p class="small mb0">The recommendation leads; every number comes from the ledger and traces back.</p></div>
-    <div class="card c-coral"><h4>Verify, then sign</h4><p class="small mb0">Extract, match, read, log: altered, invented, wrong unit, overstated.</p></div>
+    <div class="card c-coral"><h4>Worth it, on what was asked</h4><p class="small mb0">Decide on expected value with the interval; price the option on the committee's own measure.</p></div>
     <div class="card c-purple"><h4>Answer, evidence, limit</h4><p class="small mb0">Say the answer first; say what you do not know and how you would find out.</p></div>
   </div>
   <aside class="notes"><p>Ask each participant to write their capstone decision as a question before they leave.</p></aside>
@@ -434,6 +481,6 @@ U.check(not missing,
 <section class="slide dark" id="next" data-label="Next">
   <div class="kicker">Next</div>
   <h2>Capstone: the routing study</h2>
-  <p class="lead">Frame the decision, sort the twelve findings, build the charts, write the memo with its verification log, and rehearse ten minutes. The data is in the capstone folder of the labs.</p>
-  <aside class="notes"><p>Confirm the submission deadline and the order of presentations. Remind participants: AI assistance is allowed for polishing the memo, with every number checked and logged; the briefing and the answers are unaided.</p></aside>
+  <p class="lead">Frame the decision, sort the twelve findings, build the charts, write the memo with its number ledger, and rehearse ten minutes. The data is in the capstone folder of the labs.</p>
+  <aside class="notes"><p>Confirm the submission deadline and the order of presentations. Remind participants: AI assistance is allowed for polishing the memo, with every number traced to the ledger; the briefing and the answers are unaided.</p></aside>
 </section>
