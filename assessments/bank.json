@@ -8,7 +8,7 @@
       "prompt": "A hospital director emails: 'How did the new triage desk do last quarter? The board meets next month.' Which line would you write as the decision in your frame?",
       "options": [
         "How did the triage desk perform last quarter?",
-        "Average waiting time at the triage desk last quarter",
+        "Average waiting time at the triage desk last quarter, compared with the quarter before",
         "Should the hospital keep, expand or close the triage desk next year?",
         "Is the triage desk a success?"
       ],
@@ -66,7 +66,7 @@
       "prompt": "Which of these is a criterion a decision frame can use?",
       "options": [
         "The service should be good value",
-        "Patients should like the reminders",
+        "Patients should like the reminders and say so in the follow-up survey",
         "The service should be modern",
         "Cost per extra attended visit under SAR 60"
       ],
@@ -95,7 +95,7 @@
       "prompt": "Why write 'the evidence that would change the choice' into the frame before drafting the memo?",
       "options": [
         "It tells you which numbers the memo must show and which challenge will come",
-        "It lets you drop findings that do not support your recommendation",
+        "It lets you drop the findings that do not support the recommendation you already prefer",
         "It replaces the need for a stated uncertainty",
         "It is required only when the result is negative"
       ],
@@ -125,7 +125,7 @@
       "options": [
         "How often patients without a mobile miss, and their share of appointments",
         "The overall miss rate of 19.7% across the six clinics in 2025",
-        "The cost per extra attended visit, against the SAR 60 ceiling",
+        "The cost per extra attended visit, set against the finance director's ceiling of SAR 60",
         "The number of clinics and appointments the pilot covered"
       ],
       "correct": [
@@ -213,7 +213,7 @@
         "Nothing, if the numbers are correct",
         "The repliers chose to reply and were likely to come anyway",
         "3% is too small to report",
-        "The comparison should use relative reduction"
+        "The comparison should use the relative reduction, which is the fairer measure here"
       ],
       "correct": [
         1
@@ -328,7 +328,7 @@
       "options": [
         "Keep one rounded number with its unit in the headline",
         "Add two more numbers to each of the three points",
-        "Remove all the numbers so that the action stands out",
+        "Remove all the numbers from the headline so that the action stands out on its own",
         "Run the test again with a more careful peer"
       ],
       "correct": [
@@ -357,7 +357,7 @@
       "options": [
         "Clinic waiting time by month, in minutes, before and after",
         "Waiting time fell from 41 to 26 minutes after the new booking system",
-        "Monthly waiting-time trends before and after the new system",
+        "Monthly waiting-time trends at the clinic before and after the new booking system",
         "Buy the new booking system for every clinic in the cluster"
       ],
       "correct": [
@@ -403,39 +403,11 @@
         "LO3"
       ],
       "day": "day2",
-      "session": 1,
+      "session": 2,
       "level": "understand",
       "pool": "practice",
-      "weight": 1
-    },
-    {
-      "id": "chart-zero-baseline",
-      "type": "single",
-      "prompt": "Decluttering a bar chart, a colleague removes the gridlines, the legend and the zero on the y axis so the differences look clearer. Which change should you undo?",
-      "options": [
-        "Removing the gridlines",
-        "Removing the legend",
-        "None: all three serve the finding",
-        "Removing the zero baseline"
-      ],
-      "correct": [
-        3
-      ],
-      "explanation": "Bar length encodes the value, so a bar chart without a zero baseline exaggerates differences.",
-      "misconceptions": [
-        "Thinks gridlines protect the reader; they rarely matter in an explanatory chart",
-        "Thinks the legend is needed when the bars are labelled on the axis",
-        "Treats exaggerated differences as clarity",
-        ""
-      ],
-      "lo": [
-        "LO3"
-      ],
-      "day": "day2",
-      "session": 1,
-      "level": "evaluate",
-      "pool": "practice",
-      "weight": 1
+      "weight": 1,
+      "slide": "one-colour"
     },
     {
       "id": "bilingual-same-numbers",
@@ -445,7 +417,7 @@
         "The numbers, drawn from the same table, in Western digits",
         "The word order of the title",
         "The position of every label in pixels",
-        "Nothing: each version should be designed separately"
+        "Nothing: each language version should be designed separately for its own readers"
       ],
       "correct": [
         0
@@ -471,7 +443,7 @@
       "type": "single",
       "prompt": "Why put only one annotation on a chart that carries one message?",
       "options": [
-        "Vega-Altair allows only one text layer per chart",
+        "Vega-Altair and most charting tools allow only one text layer in each chart",
         "Annotations are hard to translate",
         "A second annotation competes with the first for the reader's attention",
         "Readers ignore annotations anyway"
@@ -502,7 +474,7 @@
       "options": [
         "A 20% relative reduction in missed follow-ups",
         "About 6 fewer missed in every 100 follow-ups, somewhere between 3 and 9",
-        "A statistically significant effect of 6 percentage points",
+        "A statistically significant effect of 6 percentage points, with a 95% interval of 3 to 9",
         "Reminders probably help with follow-ups"
       ],
       "correct": [
@@ -587,7 +559,7 @@
       "type": "single",
       "prompt": "Finance approves spending under SAR 60 per extra attended visit. The costs reach SAR 60 at an effect of 2.4 points, and the pilot's interval runs from 2.5 to 6.6. What follows?",
       "options": [
-        "It fails the test, since 2.4 points lies inside the interval",
+        "It fails the test, since 2.4 points lies inside the interval that the pilot produced",
         "The interval no longer matters once the estimate passes",
         "Nothing follows until the effect has been measured again",
         "It passes across the whole interval, with little margin at the low end"
@@ -704,7 +676,7 @@
       "prompt": "A draft memo has a recommendation, evidence and uncertainty, and is under two pages. What is still missing for the decision maker?",
       "options": [
         "A methods section that explains the randomisation in full",
-        "The full list of the analysts' fourteen findings, in order",
+        "The full list of the analysts' fourteen findings, in the order in which they were found",
         "An executive summary placed before the recommendation",
         "The alternatives, what will be monitored and who could be harmed"
       ],
@@ -728,98 +700,11 @@
       "weight": 1
     },
     {
-      "id": "verify-invented",
-      "type": "single",
-      "prompt": "An assistant's summary says reminders 'would save the cluster SAR 3.2 million a year'. The analysis never computed a saving. How do you log it?",
-      "options": [
-        "Altered: correct it to the nearest ledger figure",
-        "Invented: there is no true value; the claim is removed",
-        "Wrong unit: it should be in points",
-        "Acceptable if the order of magnitude is plausible"
-      ],
-      "correct": [
-        1
-      ],
-      "explanation": "A number with no source in the analysis is invented; there is nothing to correct it to.",
-      "misconceptions": [
-        "Treats a number with no source as a changed real number",
-        "",
-        "Assumes every wrong number is a unit slip",
-        "Accepts plausibility in place of a source"
-      ],
-      "lo": [
-        "LO5"
-      ],
-      "day": "day3",
-      "session": 2,
-      "level": "apply",
-      "pool": "practice",
-      "weight": 1
-    },
-    {
-      "id": "verify-narrowed",
-      "type": "single",
-      "prompt": "The analysis gave an interval of 2.5 to 6.6 points; the assistant wrote 4.0 to 5.2. Why is this the most dangerous error in the draft?",
-      "options": [
-        "Intervals are rarely read, so it matters little in practice",
-        "It changes the central estimate of the effect itself",
-        "It breaks the rule of one decimal place in a memo",
-        "It makes the result look surer than the analysis found it"
-      ],
-      "correct": [
-        3
-      ],
-      "explanation": "The width of the range is what tells the decision maker how sure to be; narrowing it changes the recommendation.",
-      "misconceptions": [
-        "Underrates how the range drives the decision",
-        "Misses that the centre is unchanged; the width is the error",
-        "Treats a formatting rule as the problem",
-        ""
-      ],
-      "lo": [
-        "LO5"
-      ],
-      "day": "day3",
-      "session": 2,
-      "level": "evaluate",
-      "pool": "practice",
-      "weight": 1
-    },
-    {
-      "id": "verify-95",
-      "type": "single",
-      "prompt": "Checking a draft against the ledger, the tool flags '95%' as not found. What is it?",
-      "options": [
-        "An invented number to remove",
-        "An altered miss rate",
-        "The level of the interval: not an error; a person confirms and notes it",
-        "A sign that the ledger is incomplete and must be extended"
-      ],
-      "correct": [
-        2
-      ],
-      "explanation": "Matching tools flag; people judge. That is why a person signs the verification log.",
-      "misconceptions": [
-        "Treats every unmatched number as an error",
-        "Guesses a match instead of reading the sentence",
-        "",
-        "Thinks the level of an interval belongs in the ledger"
-      ],
-      "lo": [
-        "LO5"
-      ],
-      "day": "day3",
-      "session": 2,
-      "level": "understand",
-      "pool": "practice",
-      "weight": 1
-    },
-    {
       "id": "brief-first-30",
       "type": "single",
       "prompt": "In a ten-minute briefing, what must the committee have heard by the end of the first 30 seconds?",
       "options": [
-        "How the pilot was designed and randomised",
+        "How the pilot was designed, who was in it and how they were randomised",
         "The recommendation and the number that justifies it",
         "The agenda for the ten minutes that follow",
         "The main limitations of the analysis"
@@ -879,7 +764,7 @@
       "options": [
         "To lower expectations in case the rollout later fails",
         "The panel would find it anyway; naming it first keeps your credibility",
-        "Because every briefing must list all of its limitations",
+        "Because every briefing must list all of its limitations, in the order of their size",
         "It is not needed when the memo already states it"
       ],
       "correct": [
@@ -908,13 +793,13 @@
       "options": [
         "Our analysis was rigorous, randomised and checked twice, so the result is robust.",
         "That is unlikely, given the randomised design and the size of the pilot.",
-        "Just over your limit: the cost passes SAR 60 below 2.4 points, so we check monthly.",
+        "Well over the limit: half of 3.2 is below the 2.4 break-even, so phase one tests it.",
         "We would need to run another pilot before anyone could answer that."
       ],
       "correct": [
         2
       ],
-      "explanation": "A direct answer, the evidence with its number, and the limit or what you will do about it.",
+      "explanation": "A direct answer, the evidence and its limit. Counting slots that served a patient, half of 3.2 points is 1.6, below the 2.4-point break-even: about SAR 88 per extra visit. Phase one is checked monthly for that reason.",
       "misconceptions": [
         "Defends the analysis instead of answering",
         "Dismisses the scenario without its consequence",
@@ -967,7 +852,7 @@
         "An explanation of sampling error in small subgroups",
         "A direct answer: keep it in, 301 appointments are too few to tell",
         "Agreement with the member, to calm the room first",
-        "A reminder that the decision is for the whole cluster"
+        "A reminder that the decision is for the whole cluster, not for any single clinic"
       ],
       "correct": [
         1
@@ -984,6 +869,488 @@
       ],
       "day": "day3",
       "session": 4,
+      "level": "apply",
+      "pool": "practice",
+      "weight": 1
+    },
+    {
+      "id": "frame-objective-measure",
+      "type": "single",
+      "prompt": "A transport authority's director asks whether to extend a bus-lane trial to six more corridors, explaining that the purpose is to get commuters to work faster. The trial report leads with punctuality, because the share of buses arriving on time rose from 71% to 84%. The director's budget note adds that the extension is worth funding only if the average commuter's door-to-door journey falls by at least 4 minutes. Which criterion belongs in the decision frame?",
+      "options": [
+        "Average door-to-door journey time per commuter, tested against the 4-minute threshold in the budget note",
+        "Bus punctuality, because it is the measure the trial reported and it rose by 13 points over the period",
+        "The share of commuters who say in a follow-up survey that their journey to work now feels faster",
+        "The number of corridors where bus lanes could be added without the authority buying more land"
+      ],
+      "correct": [
+        0
+      ],
+      "explanation": "The director stated the objective and its threshold: minutes saved per commuter, at least 4. Punctuality is a proxy: a rise of 84 - 71 = 13 points says nothing about how many minutes a door-to-door journey lost. The frame uses the measure the decision maker will judge by.",
+      "misconceptions": [
+        "",
+        "Takes the measure the report led with for the objective the director stated",
+        "Replaces a measured objective with a perception that may not follow it",
+        "Names a feasibility limit, not a test for choosing between the options"
+      ],
+      "lo": [
+        "LO1"
+      ],
+      "day": "day1",
+      "session": 1,
+      "slide": "criteria-are-measurable",
+      "level": "apply",
+      "pool": "practice",
+      "weight": 1
+    },
+    {
+      "id": "audience-finance-challenge",
+      "type": "single",
+      "prompt": "You are preparing for a committee that will decide on text reminders for every clinic. The finance director approves new services only below SAR 60 per extra attended visit. The pilot's estimate is SAR 31 per extra visit at an effect of 4.6 points, and the costs reach SAR 60 at 2.4 points. The patient experience lead and the operations director will also attend. Which challenge should you prepare for, because it is the one the finance director is most likely to press?",
+      "options": [
+        "Did the randomisation balance the clinics' age mix between the two arms of the pilot?",
+        "Will patients find the wording of the text messages respectful and easy to understand?",
+        "How many clerks will the clinics need to give cancelled slots to other patients?",
+        "What happens to the cost per visit if the effect after rollout is only half?"
+      ],
+      "correct": [
+        3
+      ],
+      "explanation": "The finance director's test is the SAR 60 ceiling, which the cost reaches at 2.4 points. Half of 4.6 is 2.3, just under 2.4, so 'what if it is half?' is the question that tests the criterion. Prepare that number before the meeting.",
+      "misconceptions": [
+        "Prepares a method question for a statistician, not the finance director's test",
+        "Prepares the patient experience lead's concern for the wrong reader",
+        "Prepares the operations director's concern for the wrong reader",
+        ""
+      ],
+      "lo": [
+        "LO1"
+      ],
+      "day": "day1",
+      "session": 2,
+      "slide": "challenge-needs-a-number",
+      "level": "analyse",
+      "pool": "practice",
+      "weight": 1
+    },
+    {
+      "id": "sort-definition-change",
+      "type": "single",
+      "prompt": "The cluster's monthly report gives these figures for the share of appointments missed:\nJune 2025, published: 20.0%;\nJuly 2025, published: 24.3%;\nFrom July 2025: the new booking system also counts cancellations made less than a day ahead as missed;\nJuly 2025, counted on the old definition while both systems ran: 22.0%.\nAn analyst's draft finding reads 'Missed appointments rose 4.3 points in July', and you are sorting the findings into claims, context and discards for the chief executive's memo. Where does this finding belong?",
+      "options": [
+        "A claim, because it shows that the problem is growing and makes reminders more urgent",
+        "Context at most, restated on one definition: on the old count July rose about 2.0 points",
+        "A claim, provided that the same jump also holds in the August and September figures",
+        "A discard, because a series whose definition has changed cannot be used for anything at all"
+      ],
+      "correct": [
+        1
+      ],
+      "explanation": "On one definition, July rose 22.0 - 20.0 = 2.0 points; the other 24.3 - 22.0 = 2.3 points is the new count. Restated, it is context about a normal month-to-month swing, not evidence that the problem grew.",
+      "misconceptions": [
+        "Reads a change of definition as a change in patients' behaviour",
+        "",
+        "Thinks a jump that persists must be real; a new definition persists too",
+        "Throws away data that the months counted both ways make comparable"
+      ],
+      "lo": [
+        "LO2"
+      ],
+      "day": "day1",
+      "session": 3,
+      "slide": "relevance-test",
+      "level": "analyse",
+      "pool": "practice",
+      "weight": 1
+    },
+    {
+      "id": "answer-first-objective",
+      "type": "single",
+      "prompt": "The committee asked one question before the meeting: will text reminders let the six clinics see more patients for under SAR 60 each? The randomised pilot found 4.6 points fewer missed appointments, 3.2 points more slots that served a patient, and a cost of about SAR 44 per extra visit on that second measure. Which headline answers the committee's own question first?",
+      "options": [
+        "Send reminders for every appointment: in a randomised pilot they cut missed appointments by 4.6 points",
+        "We ran a randomised 12-week pilot of 5,012 appointments across all six clinics, and report three findings",
+        "Send reminders for every appointment: each extra patient seen cost about SAR 44, under the SAR 60 limit",
+        "Reminders worked, but the results are complex and need careful reading before the committee decides anything"
+      ],
+      "correct": [
+        2
+      ],
+      "explanation": "The committee asked about patients seen and cost per patient. A headline that leads with the action and SAR 44 against the SAR 60 limit answers that; 4.6 points is the fall in missed appointments, a proxy that moved more than visits did (3.2 points).",
+      "misconceptions": [
+        "Leads with the proxy, not the measure the committee asked about",
+        "Opens with the method instead of the answer",
+        "",
+        "Hedges with no action and no number a reader can repeat"
+      ],
+      "lo": [
+        "LO2"
+      ],
+      "day": "day1",
+      "session": 4,
+      "slide": "the-headline",
+      "level": "apply",
+      "pool": "practice",
+      "weight": 1
+    },
+    {
+      "id": "chart-reference-line",
+      "type": "single",
+      "prompt": "A bar chart for the committee shows the share of appointments missed in 2025 at five clinics: 14%, 17%, 19%, 23% and 26%. The memo it supports argues that the two clinics whose rates are above the cluster's overall rate of 19.7% should receive reminders first, because that is where most slots are lost. Which reference line should the chart carry to support that argument?",
+      "options": [
+        "A thin dashed line at 19.7%, labelled on the chart as the cluster's 2025 rate",
+        "A dashed line at 20%, because a round number is easier for committee members to read and remember",
+        "A solid line at 14%, the best clinic's rate, to show what every clinic in the cluster could reach",
+        "No line at all: label each bar with its value so that readers can make the comparison themselves"
+      ],
+      "correct": [
+        0
+      ],
+      "explanation": "A reference line puts on the chart the value the decision uses. Only 23% and 26% exceed 19.7%; a line at 20% would also split them off, but it is a number nobody chose, and a reader would take it for a target.",
+      "misconceptions": [
+        "",
+        "Uses a round number nobody chose, which reads as a target",
+        "Draws a target that the decision does not use",
+        "Leaves the reader to do the comparison the memo depends on"
+      ],
+      "lo": [
+        "LO3"
+      ],
+      "day": "day2",
+      "session": 1,
+      "slide": "reference-lines",
+      "level": "understand",
+      "pool": "practice",
+      "weight": 1
+    },
+    {
+      "id": "chart-series-break",
+      "type": "single",
+      "prompt": "A hospital's quarterly patient-satisfaction series read 71%, 72%, 70% and 73% on a five-point survey. In the fifth quarter the survey switched to a ten-point scale with a new cut-off for 'satisfied', and the published figure fell to 64%, although the same quarter measured on the old scale gave 72%. A colleague's chart for the board joins all five quarters in one line under the title 'Satisfaction drops sharply'. What should the chart do instead?",
+      "options": [
+        "Keep the single line and add a footnote under the chart that explains the switch to the new scale",
+        "Break the line at the switch, label each scale, and say the like-for-like fall is about 1 point",
+        "Keep the single line, because a fall of 9 points is large enough to report whatever its cause",
+        "Leave out the newest quarter until four quarters on the new scale give the board a fresh trend"
+      ],
+      "correct": [
+        1
+      ],
+      "explanation": "The published fall is 73 - 64 = 9 points, but on the old scale the quarter gave 72%, so 72 - 64 = 8 points is the new scale and 73 - 72 = 1 point is the change in satisfaction. A labelled break shows both and says why they differ.",
+      "misconceptions": [
+        "Thinks a footnote repairs a chart that most readers read without it",
+        "",
+        "Treats the size of a change as proof that it is real",
+        "Hides the newest data instead of the misreading"
+      ],
+      "lo": [
+        "LO3"
+      ],
+      "day": "day2",
+      "session": 1,
+      "slide": "series-break-after",
+      "level": "evaluate",
+      "pool": "practice",
+      "weight": 1
+    },
+    {
+      "id": "annotation-direct-labels",
+      "type": "single",
+      "prompt": "A line chart compares the weekly share of appointments missed with and without a reminder over a 12-week pilot. The gap between the two lines is 6.2, 5.7 and 1.9 points in the three four-week blocks, and the one message for the committee is that the gap narrowed in the last block. The draft has a two-colour legend, a value printed on all 24 points and three arrows. What should the final chart keep?",
+      "options": [
+        "The two-colour legend and the three arrows, with one arrow pointing at each block's gap",
+        "All 24 printed values, so that readers can check the gap in every week for themselves",
+        "A title that names both lines, with the legend moved inside the plot area to save space",
+        "A label at each line's end, and one annotation on the last block's 1.9-point gap"
+      ],
+      "correct": [
+        3
+      ],
+      "explanation": "One message needs one annotation: the 1.9-point gap in weeks 9 to 12, against 6.2 and 5.7 before. Labels at the line ends replace the legend, and 2 lines x 12 weeks = 24 values would bury the one number that matters.",
+      "misconceptions": [
+        "Spreads emphasis over three annotations that compete with each other",
+        "Thinks more labels make a chart clearer",
+        "Moves the legend instead of replacing it",
+        ""
+      ],
+      "lo": [
+        "LO3"
+      ],
+      "day": "day2",
+      "session": 2,
+      "slide": "direct-labels",
+      "level": "understand",
+      "pool": "practice",
+      "weight": 1
+    },
+    {
+      "id": "uncertainty-spoken-range",
+      "type": "single",
+      "prompt": "A falls-prevention pilot in twelve care homes cut falls from 12.0 to 9.0 per 100 residents a month, and the 95% interval for the reduction runs from 0.8 to 5.2 falls per 100 residents. You have about 20 seconds of a spoken briefing to give the regional director the result and how sure you are of it. Which sentence should you say?",
+      "options": [
+        "A 25% reduction in falls, which the analysis found statistically significant at the 5% level",
+        "The reduction was 3.0 falls per 100, with a 95% confidence interval from 0.8 to 5.2",
+        "About 3 fewer falls in every 100 residents a month, and somewhere between 1 and 5",
+        "Falls very likely went down by about a quarter in the homes that took part in the pilot"
+      ],
+      "correct": [
+        2
+      ],
+      "explanation": "12.0 - 9.0 = 3 fewer per 100, with the range rounded to 1 and 5: a natural frequency and both ends, which a listener can repeat. 3 of 12 is the 25% relative figure, which hides the starting point.",
+      "misconceptions": [
+        "Leads with a relative change and a test result a listener cannot use",
+        "Keeps the notation a listener cannot hold after one hearing",
+        "",
+        "Swaps the range for a verbal probability that readers read differently"
+      ],
+      "lo": [
+        "LO4"
+      ],
+      "day": "day2",
+      "session": 3,
+      "slide": "natural-frequencies",
+      "level": "apply",
+      "pool": "practice",
+      "weight": 1
+    },
+    {
+      "id": "mix-shift-fixed-mix",
+      "type": "single",
+      "prompt": "Missed appointments at one clinic, by how far ahead the appointment was booked:\nLast quarter: 6,000 appointments booked under 30 days ahead, of which 15.0% were missed;\nLast quarter: 2,000 appointments booked further ahead, of which 25.0% were missed;\nThis quarter: 4,000 booked under 30 days ahead, 14.0% missed;\nThis quarter: 4,000 booked further ahead, 24.0% missed.\nThe overall rate rose from 17.5% to 19.0%, and the clinic manager has to brief a director who reads only the first sentence. What should that sentence say?",
+      "options": [
+        "Missed appointments rose by 1.5 points this quarter, which shows that the reminders are not working",
+        "Each kind of booking was missed 1 point less; at last quarter's mix, the rate is 16.5%",
+        "Each group fell while the total rose, which means that the figures must contain an error",
+        "The overall rate this quarter is 19.0%, so report that figure and leave the two groups out"
+      ],
+      "correct": [
+        1
+      ],
+      "explanation": "Both groups fell by 1 point. The total rose because far-ahead bookings went from 2,000 of 8,000 to 4,000 of 8,000. At last quarter's mix: 0.75 x 14.0 + 0.25 x 24.0 = 10.5 + 6.0 = 16.5%. Give that first, then the total and why.",
+      "misconceptions": [
+        "Reads the total as like for like when the mix changed under it",
+        "",
+        "Thinks a total cannot rise while every part falls",
+        "Hides the parts that explain the total"
+      ],
+      "lo": [
+        "LO4"
+      ],
+      "day": "day2",
+      "session": 4,
+      "slide": "mix-shift-brief",
+      "level": "analyse",
+      "pool": "practice",
+      "weight": 1
+    },
+    {
+      "id": "mix-shift-two-statements",
+      "type": "multi",
+      "prompt": "After a discharge-call programme began, the share of patients readmitted within 30 days rose from 11.0% to 11.8% across the hospital. In the same months the surgical ward, where readmissions run near 20%, grew from 20% to 30% of all discharges, while readmissions fell within every ward, surgical included. Which TWO statements belong in the briefing to the hospital's director? (Choose TWO.)",
+      "options": [
+        "Within every ward, including surgery, readmissions fell after the discharge calls began",
+        "The programme raised readmissions by 0.8 points overall, so it should be paused at once",
+        "The overall rate rose because a larger share of discharges came from the surgical ward",
+        "The ward figures must be wrong, since every part of a total cannot fall while it rises"
+      ],
+      "correct": [
+        0,
+        2
+      ],
+      "explanation": "The total rose 11.8 - 11.0 = 0.8 points because the surgical ward, near 20%, grew from 20% to 30% of discharges. Both facts belong in the briefing: the like-for-like fall in every ward, and why the total moved anyway.",
+      "misconceptions": [
+        "",
+        "Reads the total as the programme's effect when the mix changed",
+        "",
+        "Thinks a total cannot move against all of its parts"
+      ],
+      "lo": [
+        "LO4"
+      ],
+      "day": "day2",
+      "session": 4,
+      "slide": "mix-shift-total",
+      "level": "analyse",
+      "pool": "practice",
+      "weight": 1
+    },
+    {
+      "id": "memo-relative-base",
+      "type": "single",
+      "prompt": "Ledger entries for the pilot:\neffect_pp: 4.6 points;\ncontrol_rate: 18.6%;\nreminder_rate: 14.0%;\nrelative_reduction: 25%.\nYour draft memo says that reminders cut missed appointments by 4.6 points, from 18.6% to 14.0%, which it calls a fall of 33%. When you trace every number before the memo goes to the committee, the check flags 33% as a number that is not in the ledger. What do you do?",
+      "options": [
+        "Replace 33% with the ledger's 25%, since 4.6 divided by 18.6 is about a quarter",
+        "Keep 33%, because it states the same result as the ledger's figure in another way",
+        "Add 33% to the ledger with the source 'memo draft' so that the number now traces",
+        "Change 4.6 points to 4.6% so that all three numbers in the sentence share one unit"
+      ],
+      "correct": [
+        0
+      ],
+      "explanation": "The relative fall is 4.6 / 18.6 = 0.25, about 25%. 33% comes from 4.6 / 14.0, the wrong base. A number enters the memo only from the ledger, so the draft is corrected, not the ledger.",
+      "misconceptions": [
+        "",
+        "Thinks a different number for the same result is harmless",
+        "Makes the ledger follow the draft instead of the analysis",
+        "Confuses percentage points with per cent"
+      ],
+      "lo": [
+        "LO5"
+      ],
+      "day": "day3",
+      "session": 1,
+      "slide": "trace-every-number",
+      "level": "apply",
+      "pool": "practice",
+      "weight": 1
+    },
+    {
+      "id": "value-significant-not-worth",
+      "type": "single",
+      "prompt": "A pharmacy service ran a randomised pilot of refill reminders, which raised the share of on-time refills by 2.0 points, with a 95% interval of 0.6 to 3.4 points, among the 10,000 patients it serves each year. The reminder platform costs SAR 150,000 a year, and the finance team values one extra on-time refill at SAR 400 in avoided costs. What should the memo recommend?",
+      "options": [
+        "Buy the platform: the interval excludes zero, so the effect is real and worth having",
+        "Run a larger pilot first, since an effect of 2.0 points is too small to judge either way",
+        "Buy the platform if the upper end of the interval, 3.4 points, holds after the rollout",
+        "Do not buy at this price: about 200 extra refills are worth SAR 80,000, not SAR 150,000"
+      ],
+      "correct": [
+        3
+      ],
+      "explanation": "2.0% of 10,000 is 200 extra refills; 200 x SAR 400 = SAR 80,000, against SAR 150,000. Even at 3.4 points, 340 x 400 = SAR 136,000 is below the cost. The effect is clear, but it is not worth its price.",
+      "misconceptions": [
+        "Reads 'significant' as 'worth it'",
+        "Thinks the problem is precision; even the top of the interval fails the price",
+        "Picks the optimistic end, which still does not pay",
+        ""
+      ],
+      "lo": [
+        "LO4"
+      ],
+      "day": "day3",
+      "session": 2,
+      "slide": "significance-vs-value",
+      "level": "evaluate",
+      "pool": "practice",
+      "weight": 1
+    },
+    {
+      "id": "value-objective-price",
+      "type": "single",
+      "prompt": "Figures from the pilot and the price list:\nMissed appointments: down 4.6 points;\nSlots that served a patient: up 3.2 points;\nReminders sent a year: 475,740;\nAnnual cost of the platform and messages: SAR 673,302.\nThe finance director pays only for extra visits, and a slot that is cancelled ahead and given to nobody is not a visit, so the memo must price the option on the measure that counts visits. What cost per extra visit should it report?",
+      "options": [
+        "About SAR 31, from the 4.6-point fall in missed appointments, the pilot's headline",
+        "About SAR 1.42, the annual cost divided by the number of reminders sent in a year",
+        "About SAR 44, from the 3.2-point rise in slots that served a patient",
+        "About SAR 38, the average of the cost per extra visit on the two measures"
+      ],
+      "correct": [
+        2
+      ],
+      "explanation": "3.2% of 475,740 is about 15,224 extra visits; 673,302 / 15,224 = SAR 44. Pricing the 4.6-point fall gives SAR 31, but part of that fall became cancellations that nobody refilled, which finance does not pay for.",
+      "misconceptions": [
+        "Prices the proxy instead of the visits finance pays for",
+        "Computes the cost of a message, not of an extra visit",
+        "",
+        "Averages two measures instead of choosing the one that was asked for"
+      ],
+      "lo": [
+        "LO5"
+      ],
+      "day": "day3",
+      "session": 2,
+      "slide": "priced-on-objective",
+      "level": "apply",
+      "pool": "practice",
+      "weight": 1
+    },
+    {
+      "id": "value-staged-bet",
+      "type": "single",
+      "prompt": "A housing authority is considering an automated call service for tenants at risk of falling behind on rent. Its pilot cut the share of tenancies more than a month in arrears by 3.0 points, with a 95% interval of 0.4 to 5.6, among the 20,000 tenancies it manages each year. The service costs SAR 900,000 a year and can be ended after six months, and each tenancy kept out of arrears saves SAR 2,000. It pays only above 2.25 points, with about a 3 in 10 chance that the true effect is lower. The finance lead asks whether that risk should stop the purchase. What do you advise?",
+      "options": [
+        "Buy in stages: it is worth about SAR 300,000 a year on average, and the exit caps a loss",
+        "Do not buy: a 3 in 10 chance of losing money is too high a risk for public funds",
+        "Buy for every tenancy at once and drop the review, since the whole interval lies above zero",
+        "Wait for a second pilot that narrows the interval to within 1 point either side of the estimate"
+      ],
+      "correct": [
+        0
+      ],
+      "explanation": "3.0% of 20,000 = 600 tenancies x SAR 2,000 = SAR 1,200,000, minus SAR 900,000 = about SAR 300,000 a year on average. The chance of a loss is real, so a staged start with a review before the six-month exit keeps the gain and caps the loss.",
+      "misconceptions": [
+        "",
+        "Rejects a positive expected value on the chance of a loss alone, ignoring the exit",
+        "Decides on significance and ignores the stated chance of a loss",
+        "Pays the cost of waiting for precision the decision does not need"
+      ],
+      "lo": [
+        "LO4"
+      ],
+      "day": "day3",
+      "session": 2,
+      "slide": "expected-value",
+      "level": "analyse",
+      "pool": "practice",
+      "weight": 1
+    },
+    {
+      "id": "brief-words-for-slot",
+      "type": "single",
+      "prompt": "You timed yourself reading a 58-word paragraph aloud at meeting pace, and it took 25 seconds. Your briefing slot is three minutes, and you want to keep the last 20 seconds for a short pause and an invitation to questions. About how many words should your script hold?",
+      "options": [
+        "About 420 words, since three minutes at about 139 words a minute comes to 417 words",
+        "About 370 words: two minutes and 40 seconds at about 139 words a minute",
+        "About 175 words, which is three times the 58-word paragraph that you read aloud",
+        "About 360 words, the usual rule of 120 words a minute applied to three minutes"
+      ],
+      "correct": [
+        1
+      ],
+      "explanation": "Your rate is 58 / 25 x 60 = about 139 words a minute. Three minutes less 20 seconds is 160 seconds: 139 x 160 / 60 = about 371 words.",
+      "misconceptions": [
+        "Forgets the time kept for the pause",
+        "",
+        "Multiplies the paragraph instead of using the rate",
+        "Uses a rule of thumb instead of your own measured rate"
+      ],
+      "lo": [
+        "LO6"
+      ],
+      "day": "day3",
+      "session": 3,
+      "slide": "speaking-rate",
+      "level": "apply",
+      "pool": "practice",
+      "weight": 1
+    },
+    {
+      "id": "defend-gamble",
+      "type": "multi",
+      "prompt": "In the committee meeting, the finance director says sharply: 'Your own memo admits about a 1 in 5 chance that this does not pay for itself. Isn't this simply a gamble with public money?' The memo reports an expected net value of about SAR 239,000 a year, and a first phase in half the clinics that returns to the committee if the gain falls below 2.4 points. Which TWO belong in your answer? (Choose TWO.)",
+      "options": [
+        "The pilot was randomised and its interval excludes zero, so there is no real gamble here",
+        "Yes, it is a bet, and one worth about SAR 239,000 a year to the cluster on average",
+        "Every investment carries some risk, and this committee has approved riskier projects before",
+        "Phase one limits the loss: half the clinics, and a return to you below 2.4 points"
+      ],
+      "correct": [
+        1,
+        3
+      ],
+      "explanation": "A direct answer with its evidence (a bet worth about SAR 239,000 a year on average), then the limit (phase one caps the loss at half the clinics, with a 2.4-point threshold). The others deny, discount or deflect the risk the memo itself states.",
+      "misconceptions": [
+        "Answers with significance and denies the risk the memo states",
+        "",
+        "Deflects to other projects instead of answering",
+        ""
+      ],
+      "lo": [
+        "LO6"
+      ],
+      "day": "day3",
+      "session": 4,
+      "slide": "answer-evidence-limit",
       "level": "apply",
       "pool": "practice",
       "weight": 1
