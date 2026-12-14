@@ -9,7 +9,7 @@ source: "https://sdaiaacademy.github.io/ds-308/index.html"
 
 # Data Storytelling and Decision Briefings
 
-سرد القصص بالبيانات وإحاطات القرار
+السرد القصصي للبيانات وإحاطات القرار
 
 Data Science Track · 3 teaching days + capstone day · 21 hours · Level 300
 
@@ -175,4 +175,4 @@ A two-page decision memo and a ten-minute live briefing on a second synthetic ca
 
 SDAIA Academy · Data Science Track · Data Storytelling and Decision Briefings
 
-Course version 2027.1.0 · engine 1.0.2 · built 2026-12-14 · commit fce8097
+Course version 2027.1.0 · engine 1.0.2 · built 2026-12-14 · commit 41ca9ce
