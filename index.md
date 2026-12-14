@@ -175,4 +175,4 @@ A two-page decision memo and a ten-minute live briefing on a second synthetic ca
 
 SDAIA Academy · Data Science Track · Data Storytelling and Decision Briefings
 
-Course version 2027.1.0 · engine 1.0.2 · built 2026-12-14 · commit 41ca9ce
+Course version 2027.1.0 · engine 1.0.3 · built 2026-12-14 · commit 41ca9ce
