@@ -69,18 +69,18 @@ Every lab is a notebook in `labs/`. Open it in Google Colab from the course page
 
 | | Session | Lab | File |
 |---|---|---|---|
-| 1.1 | Day 1 · Session 1 | Decision frame (AI-off) | [`D1_1_decision_frame.ipynb`](labs/D1_1_decision_frame.ipynb) |
-| 1.2 | Day 1 · Session 2 | Four stakeholders | [`D1_2_stakeholders.ipynb`](labs/D1_2_stakeholders.ipynb) |
-| 1.3 | Day 1 · Session 3 | Sort fourteen findings | [`D1_3_sort_findings.ipynb`](labs/D1_3_sort_findings.ipynb) |
-| 1.4 | Day 1 · Session 4 | Headline and three points | [`D1_4_answer_first.ipynb`](labs/D1_4_answer_first.ipynb) |
-| 2.1 | Day 2 · Session 1 | Charts retitled as findings | [`D2_1_explanatory_charts.ipynb`](labs/D2_1_explanatory_charts.ipynb) |
-| 2.2 | Day 2 · Session 2 | The pilot chart in two languages | [`D2_2_bilingual_annotation.ipynb`](labs/D2_2_bilingual_annotation.ipynb) |
-| 2.3 | Day 2 · Session 3 | An interval in natural frequencies | [`D2_3_natural_frequencies.ipynb`](labs/D2_3_natural_frequencies.ipynb) |
-| 2.4 | Day 2 · Session 4 | Assumptions and the reversal point | [`D2_4_what_would_change.ipynb`](labs/D2_4_what_would_change.ipynb) |
-| 3.1 | Day 3 · Session 1 | Recommendation and evidence | [`D3_1_decision_memo.ipynb`](labs/D3_1_decision_memo.ipynb) |
-| 3.2 | Day 3 · Session 2 | Verify an assistant's summary | [`D3_2_verify_numbers.ipynb`](labs/D3_2_verify_numbers.ipynb) |
-| 3.3 | Day 3 · Session 3 | A three-minute briefing | [`D3_3_spoken_briefing.ipynb`](labs/D3_3_spoken_briefing.ipynb) |
-| 3.4 | Day 3 · Session 4 | Five unseen challenges | [`D3_4_hard_questions.ipynb`](labs/D3_4_hard_questions.ipynb) |
+| 1.1 | Day 1 · Session 1 | Decision frame (AI-off) | [`D1_1_decision_frame.ipynb`](labs/D1_1_decision_frame.ipynb) · [Open in Colab](https://colab.research.google.com/github/SDAIAAcademy/ds-308/blob/main/labs/D1_1_decision_frame.ipynb) |
+| 1.2 | Day 1 · Session 2 | Four stakeholders | [`D1_2_stakeholders.ipynb`](labs/D1_2_stakeholders.ipynb) · [Open in Colab](https://colab.research.google.com/github/SDAIAAcademy/ds-308/blob/main/labs/D1_2_stakeholders.ipynb) |
+| 1.3 | Day 1 · Session 3 | Sort fourteen findings | [`D1_3_sort_findings.ipynb`](labs/D1_3_sort_findings.ipynb) · [Open in Colab](https://colab.research.google.com/github/SDAIAAcademy/ds-308/blob/main/labs/D1_3_sort_findings.ipynb) |
+| 1.4 | Day 1 · Session 4 | Headline and three points | [`D1_4_answer_first.ipynb`](labs/D1_4_answer_first.ipynb) · [Open in Colab](https://colab.research.google.com/github/SDAIAAcademy/ds-308/blob/main/labs/D1_4_answer_first.ipynb) |
+| 2.1 | Day 2 · Session 1 | Charts retitled as findings | [`D2_1_explanatory_charts.ipynb`](labs/D2_1_explanatory_charts.ipynb) · [Open in Colab](https://colab.research.google.com/github/SDAIAAcademy/ds-308/blob/main/labs/D2_1_explanatory_charts.ipynb) |
+| 2.2 | Day 2 · Session 2 | The pilot chart in two languages | [`D2_2_bilingual_annotation.ipynb`](labs/D2_2_bilingual_annotation.ipynb) · [Open in Colab](https://colab.research.google.com/github/SDAIAAcademy/ds-308/blob/main/labs/D2_2_bilingual_annotation.ipynb) |
+| 2.3 | Day 2 · Session 3 | An interval in natural frequencies | [`D2_3_natural_frequencies.ipynb`](labs/D2_3_natural_frequencies.ipynb) · [Open in Colab](https://colab.research.google.com/github/SDAIAAcademy/ds-308/blob/main/labs/D2_3_natural_frequencies.ipynb) |
+| 2.4 | Day 2 · Session 4 | Assumptions and the reversal point | [`D2_4_what_would_change.ipynb`](labs/D2_4_what_would_change.ipynb) · [Open in Colab](https://colab.research.google.com/github/SDAIAAcademy/ds-308/blob/main/labs/D2_4_what_would_change.ipynb) |
+| 3.1 | Day 3 · Session 1 | Recommendation and evidence | [`D3_1_decision_memo.ipynb`](labs/D3_1_decision_memo.ipynb) · [Open in Colab](https://colab.research.google.com/github/SDAIAAcademy/ds-308/blob/main/labs/D3_1_decision_memo.ipynb) |
+| 3.2 | Day 3 · Session 2 | Verify an assistant's summary | [`D3_2_verify_numbers.ipynb`](labs/D3_2_verify_numbers.ipynb) · [Open in Colab](https://colab.research.google.com/github/SDAIAAcademy/ds-308/blob/main/labs/D3_2_verify_numbers.ipynb) |
+| 3.3 | Day 3 · Session 3 | A three-minute briefing | [`D3_3_spoken_briefing.ipynb`](labs/D3_3_spoken_briefing.ipynb) · [Open in Colab](https://colab.research.google.com/github/SDAIAAcademy/ds-308/blob/main/labs/D3_3_spoken_briefing.ipynb) |
+| 3.4 | Day 3 · Session 4 | Five unseen challenges | [`D3_4_hard_questions.ipynb`](labs/D3_4_hard_questions.ipynb) · [Open in Colab](https://colab.research.google.com/github/SDAIAAcademy/ds-308/blob/main/labs/D3_4_hard_questions.ipynb) |
 <!-- /academy:labs -->
 
 ## Capstone
