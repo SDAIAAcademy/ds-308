@@ -28,36 +28,34 @@
   <h2>An exploratory chart answers your question; an explanatory chart answers the reader's</h2>
   <div class="cols cols-2">
     <div class="card c-navy"><h4>Exploratory</h4><p class="small mb0">For you, while you look. Many charts, default settings, titles that name variables. Fast and disposable.</p></div>
-    <div class="card c-teal"><h4>Explanatory</h4><p class="small mb0">For a reader with ten minutes. One chart per message, the finding in the title, nothing that does not serve it.</p></div>
+    <div class="card c-teal"><h4>Explanatory</h4><p class="small mb0">For a reader with ten minutes and a decision. The finding in the title, the comparison on the chart, nothing they could misread.</p></div>
   </div>
   <div class="callout warn mt"><b>What goes wrong.</b> Pasting the exploratory chart into the memo because it is correct. Correct is not the same as clear.</div>
   <aside class="notes"><p>Ask participants to look at the chart they brought from their own work. Which job was it made for? Most will say explanatory; the title usually says otherwise.</p></aside>
 </section>
 
-<section class="slide" id="recap-marks-encodings" data-label="Recap" data-lo="LO3">
-  <div class="kicker">Recap from DS-203</div>
-  <h2>Building a chart is DS-203; this course decides what the chart says</h2>
+<section class="slide" id="recap-marks-encodings" data-label="Recall" data-lo="LO3">
+  <div class="kicker">Recall from DS-203</div>
+  <h2>You chose and built the chart in DS-203; here it has to carry a decision</h2>
   <ul class="bullets">
-    <li>A chart maps data to <b>marks</b> (bars, lines, points) through <b>encodings</b> (position, length, colour)</li>
-    <li>Position and length are read most accurately; colour is for grouping and emphasis</li>
-    <li>The labs use Vega-Altair, a Python interface to the Vega-Lite grammar; ggplot2 or a business intelligence tool work the same way</li>
+    <li>Chart type, order, baseline and colour are DS-203 choices: Lab 2.1 gives you those parts ready made</li>
+    <li>This session adds what a decision maker needs on top: a <b>title that states the finding</b>, a <b>reference line</b> the decision uses, and a <b>labelled break</b> where the measure changed</li>
+    <li>The labs use Vega-Altair; ggplot2 or a business intelligence tool work the same way</li>
   </ul>
-  <aside class="notes"><p>One slide only: chart construction is the subject of DS-203, a prerequisite. If several participants have never used Vega-Altair, pair them with someone who has for Lab 2.1; the exercises give the encodings and ask for the choices. Sources: altair-viz.github.io, vega.github.io/vega-lite.</p></aside>
+  <aside class="notes"><p>One slide only: choosing and building charts is the subject of DS-203, a prerequisite. If several participants have never used Vega-Altair, pair them with someone who has for Lab 2.1; the bars and lines are given and the exercises ask for the title, the reference line and the break. Sources: altair-viz.github.io, vega.github.io/vega-lite.</p></aside>
 </section>
 
 <section class="slide" id="lead-chart-before" data-label="Before" data-lo="LO3">
   <div class="kicker">The analysts' chart</div>
-  <h2>The analysts' lead-time chart is correct, and the reader still has to find the point</h2>
+  <h2>The analysts' lead-time chart is correct, and still leaves the reader two questions</h2>
   <div class="cols cols-32 mid">
-    <div class="figure"><img src="../assets/fig-lead-before.svg" width="900" alt="Bar chart titled no_show_rate by lead_band: four bars in alphabetical order, each a different colour, with a legend repeating the band names"/></div>
+    <div class="figure"><img src="../assets/fig-lead-before.svg" width="900" alt="Bar chart titled no_show_rate by lead_band: four bars, each a different colour, with a legend repeating the band names"/></div>
     <ul class="bullets small">
-      <li>The title names two variables</li>
-      <li>Bands in alphabetical order, not by days</li>
-      <li>Four colours that mean nothing, and a legend for them</li>
-      <li>Axis titles in code: <code>no_show_rate</code></li>
+      <li><b>What is the finding?</b> The title names two variables</li>
+      <li><b>Is 27% high?</b> Nothing on the chart says what a normal rate is</li>
     </ul>
   </div>
-  <aside class="notes"><p>Drawn by nakhla.exploratory("lead"), the "before" of Lab 2.1. Ask the room: what is the finding? It takes them a few seconds and some disagree on the order. That delay is the cost a reader pays.</p></aside>
+  <aside class="notes"><p>Drawn by nakhla.exploratory("lead"), the "before" of Lab 2.1. Ask the room: is the tallest bar bad? Someone will say "compared with what?". That is the question a reference line answers. The order and colours are DS-203 fixes; do not spend time on them here.</p></aside>
 </section>
 
 <section class="slide" id="title-states-finding" data-label="Titles" data-lo="LO3">
@@ -65,71 +63,89 @@
   <h2>Write the finding in the title, with its number</h2>
   <table class="t small">
     <tr><th>Before: names variables</th><th>After: states the finding</th></tr>
-    <tr><td><code>no_show_rate by lead_band</code></td><td>Appointments booked over 30 days ahead were missed 27.4% of the time</td></tr>
-    <tr><td><code>rate by month, clinic</code></td><td>About one appointment in five was missed in every month of 2025</td></tr>
-    <tr><td><code>has_mobile x age_band</code></td><td>Half the appointments of patients aged 75 or over had no mobile to remind</td></tr>
+    <tr><td><code>no_show_rate by lead_band</code></td><td>Appointments booked over 30 days ahead were missed 27.4% of the time, well above the 19.7% average</td></tr>
+    <tr><td><code>missed_rate by month</code></td><td>The July jump is a new definition of missed, not more patients missing</td></tr>
   </table>
-  <p class="small mt">The subtitle says what is measured: the comparison, the population, the year.</p>
-  <aside class="notes"><p>These are the titles of the Lab 2.1 solution. A reader who reads only the titles gets three findings. Ask: could a title state a finding the chart does not show? Yes, and then the chart contradicts it in front of the committee. Compute first, then title.</p></aside>
+  <p class="small mt">The subtitle says what is measured: the comparison, the population, the year. Compute first, then title: a title that states what the chart does not show is contradicted in front of the committee.</p>
+  <aside class="notes"><p>These are the titles of the Lab 2.1 solution. A reader who reads only the titles gets both findings. The second title has no percentage in it, but it states a finding the reader would otherwise get wrong; its subtitle carries the size of the change.</p></aside>
+</section>
+
+<section class="slide" id="reference-lines" data-label="Reference lines" data-lo="LO3">
+  <div class="kicker">Compared with what?</div>
+  <h2>A reference line puts on the chart the value the decision compares against</h2>
+  <table class="t small">
+    <tr><th>Kind</th><th>In this case</th><th>What it lets the reader say</th></tr>
+    <tr><td>Average or baseline</td><td>The cluster's 2025 rate, 19.7%</td><td>Which groups are above normal</td></tr>
+    <tr><td>Target or threshold</td><td>Finance's SAR 60 ceiling; the 2.4-point break-even</td><td>Whether the option passes</td></tr>
+    <tr><td>Event</td><td>The month the booking system changed</td><td>Why the series moves there</td></tr>
+  </table>
+  <ul class="bullets small mt">
+    <li>Thin and dashed, in grey: it is context, not data</li>
+    <li>Labelled on the chart with what it is and its value, never in a legend</li>
+    <li>Only lines the decision uses: a round number nobody chose tells a story you did not compute</li>
+  </ul>
+  <aside class="notes"><p>Ask for one reference line from their own work that a decision maker would use: a service-level target, last year's figure, a budget. Day 2 Session 4 draws the SAR 60 ceiling on the cost curve; Day 3 uses the break-even as the monitoring threshold.</p></aside>
 </section>
 
 <section class="slide" id="lead-chart-after" data-label="After" data-lo="LO3">
-  <div class="kicker">Lab 2.1, the lead-time chart rebuilt</div>
-  <h2>Same data: ordered bands, one highlight, the finding on top</h2>
-  <div class="figure"><img src="../assets/fig-lead-after.svg" width="1300" alt="Bar chart titled: appointments booked over 30 days ahead were missed 27.4% of the time, against 11.4% when booked under 7 days ahead. Bands in order of days, grey bars with the over 30 days bar in coral"/></div>
-  <aside class="notes"><p>Walk through the five changes: title, order, one colour, no legend, axis titles in words. Each one removes a step the reader had to take. The lab asks for exactly these and checks them with nakhla.chart_audit().</p></aside>
+  <div class="kicker">Lab 2.1, the lead-time chart</div>
+  <h2>Same bars: a finding title and the average the reader compares against</h2>
+  <div class="figure"><img src="../assets/fig-lead-after.svg" width="1300" alt="Bar chart titled: appointments booked over 30 days ahead were missed 27.4% of the time, well above the 19.7% average. Grey bars in order of days with a dashed line at 19.7% labelled 2025 average"/></div>
+  <aside class="notes"><p>Two bands sit above the line and two below: the reader sees that at once, without reading a value. The lab checks the line and its label with nakhla.chart_audit and the chart's layers.</p></aside>
 </section>
 
-<section class="slide" id="remove-what-does-not-serve" data-label="Remove" data-lo="LO3">
-  <div class="kicker">Subtract before you add</div>
-  <h2>Everything on the chart either serves the finding or competes with it</h2>
-  <div class="cols cols-2">
-    <ul class="bullets">
-      <li><b>Legend</b>: replace with direct labels or an axis</li>
-      <li><b>Colours</b>: one for the message, grey for the rest</li>
-      <li><b>Gridlines and borders</b>: off, unless the reader reads values</li>
-      <li><b>Code names</b>: replace with words</li>
+<section class="slide" id="series-break-before" data-label="The report" data-lo="LO3">
+  <div class="kicker">The cluster's monthly report</div>
+  <h2>The monthly report says missed appointments jumped in July</h2>
+  <div class="cols cols-32 mid">
+    <div class="figure"><img src="../assets/fig-report-before.svg" width="900" alt="Line chart titled missed_rate by month: one joined line from January to December 2025 that jumps from 20.0% in June to 24.3% in July, on an axis that starts near 18%"/></div>
+    <ul class="bullets small">
+      <li>20.0% in June, 24.3% in July: a rise of 4.3 points</li>
+      <li>One line, so it reads as one measure</li>
+      <li>Nothing on the chart says what happened in July</li>
     </ul>
-    <div class="callout note"><b>Keep</b> what protects the reader from misreading: a zero baseline for bars, the unit, the population.</div>
   </div>
-  <aside class="notes"><p>The danger of decluttering is removing context that keeps the chart honest. A bar chart without a zero baseline exaggerates differences; a chart without its population invites over-reading.</p></aside>
+  <aside class="notes"><p>Drawn by nakhla.exploratory("report") from data/monthly_report.csv. Ask: what would the committee conclude? That patients got worse at keeping appointments in the second half of the year, just as reminders are being proposed.</p></aside>
 </section>
 
-<section class="slide" id="monthly-before-after" data-label="Monthly" data-lo="LO3">
-  <div class="kicker">Lab 2.1, the monthly chart</div>
-  <h2>Six tangled clinic lines become one line that says the year was steady</h2>
-  <div class="cols cols-2 mid">
-    <div class="figure"><img src="../assets/fig-monthly-before.svg" width="760" alt="Before: six coloured lines, one per clinic, crossing each other month by month, with a legend"/></div>
-    <div class="figure"><img src="../assets/fig-monthly-after.svg" width="760" alt="After: one line for the cluster, between 18.3% and 22.0% in every month of 2025, titled about one appointment in five was missed in every month"/></div>
-  </div>
-  <aside class="notes"><p>The y axis of the rebuilt chart starts at zero: a range from 18.3% to 22.0% looks steady, which is the finding. Starting the axis at 18% would make a steady year look volatile. Ask: when would the clinic lines be the right chart? When the decision is about one clinic.</p></aside>
+<section class="slide" id="series-break-why" data-label="The definition" data-lo="LO3">
+  <div class="kicker">What changed in July</div>
+  <h2>From July the booking system counts a late cancellation as missed</h2>
+  <table class="t small">
+    <tr><th>Month</th><th>No-shows only</th><th>No-shows and late cancellations</th><th>Gap (points)</th></tr>
+    <tr><td>July</td><td>22.0%</td><td>24.3%</td><td>2.3</td></tr>
+    <tr><td>August</td><td>20.2%</td><td>22.9%</td><td>2.7</td></tr>
+    <tr><td>September</td><td>18.7%</td><td>21.3%</td><td>2.6</td></tr>
+  </table>
+  <p class="small mt">Three months were counted both ways while the systems overlapped. About 2.5 of the 4.3 points is the new definition; on the old one, July rose 2.0 points from June.</p>
+  <aside class="notes"><p>From data/monthly_report.csv, rows marked published "no". A change of instrument or definition is common: a new survey question, a new coding standard, a new booking system. The bridge months are what let you say how big the change is; ask the data owner for them.</p></aside>
 </section>
 
-<section class="slide" id="mobile-after" data-label="Surprise" data-lo="LO3">
-  <div class="kicker">Lab 2.1, the third chart</div>
-  <h2>The chart that surprises the committee is the one about who is left out</h2>
-  <div class="figure"><img src="../assets/fig-mobile-after.svg" width="1300" alt="Bar chart of the share of appointments without a registered mobile by age band: 5.0% for 0 to 17, 2.8% for 18 to 39, 5.5% for 40 to 59, 20.3% for 60 to 74 and 51.3% for 75 or over, highlighted"/></div>
-  <aside class="notes"><p>The analysts drew counts of appointments with and without a mobile, which hid the share. As shares, the finding jumps out: 51.3% of appointments for patients aged 75 or over had no mobile in 2025. That is the patient experience lead's challenge, and it belongs in the memo.</p></aside>
+<section class="slide" id="series-break-after" data-label="The break" data-lo="LO3">
+  <div class="kicker">Lab 2.1, the report rebuilt</div>
+  <h2>Break the line where the measure changed, and label the break</h2>
+  <div class="figure"><img src="../assets/fig-report-after.svg" width="1300" alt="Line chart titled: the July jump is a new definition of missed, not more patients missing. Two separate segments, January to June labelled no-shows only and July to December labelled no-shows and late cancellations, with a dashed rule at July labelled new booking system"/></div>
+  <aside class="notes"><p>Three changes: two segments, each labelled with its definition; a rule at July saying what changed; a title that names the change, with its size in the subtitle. The axis starts at zero so the step looks its real size. Breaking the line does not hide the jump: both segments are still there.</p></aside>
 </section>
 
-<section class="slide" id="check-explanatory" data-lo="LO3">
+<section class="slide" id="check-series-break" data-lo="LO3">
   <div class="kicker">Checkpoint</div>
-  <h2>Which title makes the chart explanatory?</h2>
+  <h2>How should the report show a change of definition?</h2>
   <div class="quiz" data-type="single" data-lo="LO3">
-    <p class="lead">A bar chart shows the miss rate for four lead-time bands, from 11.4% to 27.4%. Which title turns it into an explanatory chart?</p>
+    <p class="lead">The published rate rose from 20.0% in June to 24.3% in July, when late cancellations began to count as missed. Months counted both ways differ by 2.5 points. What should the chart show?</p>
     <div class="opts">
-      <div class="opt" data-ok>Appointments booked over 30 days ahead were missed 27.4% of the time</div>
-      <div class="opt" data-why="Thinks a descriptive label is a title: it names what is plotted, not what it shows">Miss rate by booking lead time, 2025</div>
-      <div class="opt" data-why="Believes a title should stay neutral; a finding stated plainly is still neutral if it is true">Lead time and attendance: an overview</div>
-      <div class="opt" data-why="Puts a recommendation the chart does not show into its title">Remind only appointments booked far ahead</div>
+      <div class="opt" data-why="Thinks a footnote repairs a chart: most readers never read it">One joined line, with the change of definition explained in a footnote below it</div>
+      <div class="opt" data-ok>A break in July, each definition labelled, and about 2.5 points named as the new count</div>
+      <div class="opt" data-why="Shows estimates as measured; an adjusted series must say it is estimated">One line, with 2.5 points subtracted from every month from July</div>
+      <div class="opt" data-why="Removes half the year instead of the misreading">Only January to June on the chart, so that the two definitions never meet</div>
     </div>
-    <div class="callout tip why"><b>Why.</b> It states what the chart shows, with the number, so a reader who reads only the title has the finding. The recommendation belongs to the memo, not to one chart.</div>
+    <div class="callout tip why"><b>Why.</b> The halves measure different things. A labelled break shows both, why they differ and by how much.</div>
   </div>
-  <aside class="notes"><p>Answer: A. Expect a debate on D: it is a recommendation, and the chart supports only part of it (the cost and the effect by band are elsewhere).</p></aside>
+  <aside class="notes"><p>Answer: B. Expect a debate on C: an adjusted series can be right, but only labelled as estimated, with the bridge months as the evidence. That is the lab's stretch.</p></aside>
 </section>
 
 <section class="slide lab" id="lab-2-1" data-auto="lab" data-lab="2.1">
-  <aside class="notes"><p>Common problems: titles written before the numbers are computed; sorting by the band label (alphabetical) instead of the list; a highlight on every bar. Vega-Altair's alt.condition gives one colour to one bar; the exercise text names the encodings. Charts are saved to out/charts/ as HTML and Vega-Lite JSON: open them in a browser.</p></aside>
+  <aside class="notes"><p>Common problems: a reference line at a round number nobody chose; the line labelled in a legend instead of on the chart; one line joining both definitions (Vega-Altair joins the rows of one series unless detail or color splits them; the exercise gives the hint). Charts are saved to out/charts/ as HTML and Vega-Lite JSON: open them in a browser.</p></aside>
 </section>
 
 <!-- ======================= SESSION 2 ======================= -->
@@ -288,7 +304,7 @@
     <div class="card c-teal flat"><h4>Absolute</h4><p class="small mb0">From about 19 to about 14 in every 100. The reader sees the start and the end.</p></div>
   </div>
   <div class="callout tip mt"><b>Rule.</b> Absolute first, in natural frequencies. Add the relative figure only if someone asks for it.</div>
-  <aside class="notes"><p>The relative reduction (4.6 / 18.6 = 25%) is in the ledger, so it can be used, but never alone. On Day 3 the assistant's summary turns 4.6 points into "a reduction of 46%": a unit error that only someone who knows the difference catches.</p></aside>
+  <aside class="notes"><p>The relative reduction (4.6 / 18.6 = 25%) is in the ledger, so it can be used, but never alone. A common slip in drafts turns 4.6 points into "a reduction of 46%": a unit error that only someone who knows the difference catches.</p></aside>
 </section>
 
 <section class="slide" id="the-paragraph" data-label="Paragraph" data-lo="LO4">
@@ -299,7 +315,7 @@
     <li>No "confidence interval", no "percentage points", no "significant"</li>
     <li>The range as two numbers, and what the range means for the decision</li>
   </ul>
-  <aside class="notes"><p>The lab's checks: at most 80 words, none of the jargon list, a natural frequency, both ends of the range. The last sentence is the important one: it connects the uncertainty to the decision. Day 2 Session 4 checks that claim.</p></aside>
+  <aside class="notes"><p>The lab's checks: at most 80 words, none of the jargon list, a natural frequency, both ends of the range. The last sentence is the important one: it connects the uncertainty to the decision. Day 2 Session 4 checks that claim, and Day 3 Session 2 checks it again on the committee's own measure.</p></aside>
 </section>
 
 <section class="slide" id="timed-restatement" data-label="Timed test" data-lo="LO4">
@@ -364,7 +380,7 @@ breakeven = 100 * annual / (60 * reminded)</code></pre>
       <div class="stat"><div class="big">2.5</div><div class="lbl">points: the low end of the pilot's interval</div></div>
     </div>
   </div>
-  <aside class="notes"><p>Annual cost SAR 673,302 for about 476,000 reminded appointments (synthetic figures in costs.json). The low end of the interval clears the break-even by 0.1 points: the recommendation passes finance's test across the interval, with almost no margin. That is why monitoring is in the recommendation, not an afterthought.</p></aside>
+  <aside class="notes"><p>Annual cost SAR 673,302 for about 476,000 reminded appointments (synthetic figures in costs.json). The low end of the interval clears the break-even by 0.1 points: the recommendation passes finance's test across the interval, with almost no margin. That is why monitoring is in the recommendation, not an afterthought. Day 3 Session 2 prices the same option on slots that served a patient, where the margin disappears.</p></aside>
 </section>
 
 <section class="slide" id="three-scenarios" data-label="Scenarios" data-lo="LO4">
@@ -420,6 +436,38 @@ breakeven = 100 * annual / (60 * reminded)</code></pre>
   <aside class="notes"><p>A decision maker trusts an analyst who says what would prove them wrong. It also answers the finance director's "will it last?" before she asks. The lab checks that the statement names the break-even and an action.</p></aside>
 </section>
 
+<section class="slide" id="mix-shift-total" data-label="Mix shift" data-lo="LO4">
+  <div class="kicker">Reading the monitoring after rollout</div>
+  <h2>The total can rise while every kind of booking is missed less</h2>
+  <table class="t small">
+    <tr><th>Booked ahead</th><th class="num">Share, Q4 2025</th><th class="num">Missed, Q4 2025</th><th class="num">Share, Q1 2026</th><th class="num">Missed, Q1 2026</th></tr>
+    <tr><td>Under 7 days</td><td class="num">24.7%</td><td class="num">11.9%</td><td class="num">14.0%</td><td class="num">11.0%</td></tr>
+    <tr><td>7 to 14 days</td><td class="num">25.5%</td><td class="num">18.0%</td><td class="num">17.0%</td><td class="num">16.7%</td></tr>
+    <tr><td>15 to 30 days</td><td class="num">27.9%</td><td class="num">21.0%</td><td class="num">24.0%</td><td class="num">19.5%</td></tr>
+    <tr class="hl"><td>Over 30 days</td><td class="num">21.9%</td><td class="num">27.2%</td><td class="num">45.0%</td><td class="num">25.3%</td></tr>
+    <tr><td><b>All appointments</b></td><td class="num">100%</td><td class="num"><b>19.3%</b></td><td class="num">100%</td><td class="num"><b>20.4%</b></td></tr>
+  </table>
+  <p class="small mt">Every band fell by 0.9 to 1.9 points. The total rose 1.1 points, because bookings over 30 days ahead, the ones missed most, went from about a fifth of appointments to almost half.</p>
+  <aside class="notes"><p>A rehearsal with synthetic figures (data/phase_one_bands.csv): the last quarter of 2025 from the appointments table, and a first quarter of phase one in which a new booking rule opened appointments up to 60 days ahead. This is a mix shift, the pattern behind Simpson's paradox. Ask: what would a committee member say on seeing only the bottom row?</p></aside>
+</section>
+
+<section class="slide" id="mix-shift-brief" data-label="Like for like" data-lo="LO4">
+  <div class="kicker">How to brief it</div>
+  <h2>Give the like-for-like figure first, then the total and why they differ</h2>
+  <div class="cols cols-2">
+    <div class="stack">
+      <div class="stat"><div class="big">18.0%</div><div class="lbl">Q1 2026 rates at the Q4 2025 mix, against 19.3%</div></div>
+      <div class="stat"><div class="big">20.4%</div><div class="lbl">the total as recorded: more far-ahead bookings</div></div>
+    </div>
+    <div class="card c-teal"><p class="small mb0">"Every kind of booking was missed less than last quarter. The overall rate rose because far more appointments are now booked over 30 days ahead, the kind missed most. At last quarter's mix, the rate fell from 19.3% to 18.0%."</p></div>
+  </div>
+  <ul class="bullets small mt">
+    <li>Compute the like-for-like figure: this quarter's rates weighted by the earlier quarter's shares</li>
+    <li>Show the parts beside the total, and name what moved the mix</li>
+  </ul>
+  <aside class="notes"><p>Fixed-mix rate: 0.247 x 11.0 + 0.255 x 16.7 + 0.279 x 19.5 + 0.219 x 25.3 = 18.0%, from data/reference/mix_shift.json. Neither number is wrong; the briefing must say which question each answers. The mix shift is also a monitoring point for the memo: the threshold should be checked like for like.</p></aside>
+</section>
+
 <section class="slide" id="check-reversal" data-lo="LO4">
   <div class="kicker">Checkpoint</div>
   <h2>Which result should reverse the recommendation?</h2>
@@ -444,9 +492,9 @@ breakeven = 100 * annual / (60 * reminded)</code></pre>
   <div class="kicker">Day 2 · wrap-up</div>
   <h2>Three things to keep</h2>
   <div class="cols cols-3">
-    <div class="card c-teal"><h4>The title is the finding</h4><p class="small mb0">One message per chart, one colour for it, direct labels, one annotation; the same numbers in both languages.</p></div>
+    <div class="card c-teal"><h4>The title is the finding</h4><p class="small mb0">A reference line the decision uses, a labelled break where the measure changed, one annotation; the same numbers in both languages.</p></div>
     <div class="card c-coral"><h4>Frequencies, not jargon</h4><p class="small mb0">About 5 fewer in every 100, between 3 and 7. Test it on someone who is not an analyst.</p></div>
-    <div class="card c-purple"><h4>Name the reversal</h4><p class="small mb0">The assumptions, the break-even, the scenarios, and who could be harmed.</p></div>
+    <div class="card c-purple"><h4>Name the reversal</h4><p class="small mb0">The assumptions, the break-even, the scenarios and who could be harmed; like for like when the mix moves.</p></div>
   </div>
   <aside class="notes"><p>Ask one person to state the reversal statement from memory. If they can, the session worked.</p></aside>
 </section>
@@ -454,6 +502,6 @@ breakeven = 100 * annual / (60 * reminded)</code></pre>
 <section class="slide dark" id="next" data-label="Next">
   <div class="kicker">Next</div>
   <h2>Day 3: Brief and defend</h2>
-  <p class="lead">Tomorrow you write the memo, check an assistant's summary number by number, and brief and defend the recommendation out loud.</p>
+  <p class="lead">Tomorrow you write the memo, test whether it is worth its cost on the committee's own measure, and brief and defend it out loud.</p>
   <aside class="notes"><p>Ask participants to time themselves reading a page aloud tonight: Lab 3.3 starts from their speaking rate. Remind them that the capstone memo and briefing are individual.</p></aside>
 </section>

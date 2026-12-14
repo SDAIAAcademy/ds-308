@@ -34,8 +34,8 @@ def svg(chart, name, width=720, height=250):
     print("wrote assets/" + name + ".svg")
 
 
-g = run("D2_1_explanatory_charts")
-for k in ("lead", "monthly", "mobile"):
+g = run("D2_1_reference_lines_breaks")
+for k in ("lead", "report"):
     svg(g["before"][k], f"fig-{k}-before")
     svg(g["after"][k], f"fig-{k}-after")
 g = run("D2_2_bilingual_annotation")
