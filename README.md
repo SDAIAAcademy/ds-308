@@ -1,7 +1,7 @@
 <!-- academy:title -->
 # Data Storytelling and Decision Briefings
 
-سرد القصص بالبيانات وإحاطات القرار
+السرد القصصي للبيانات وإحاطات القرار
 
 Data Science Track · SDAIA Academy · DS-308 · Level 300
 
