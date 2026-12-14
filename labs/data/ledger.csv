@@ -41,3 +41,13 @@ reminder_per100,14,in 100,F01; computed
 fewer_per100,5,in 100,F01; computed
 fewer_per100_lo,3,in 100,F01; computed
 fewer_per100_hi,7,in 100,F01; computed
+slots_control,80.6,%,"F01, F13; pilot.csv; computed"
+slots_reminder,83.8,%,"F01, F13; pilot.csv; computed"
+slot_effect_pp,3.2,points,"F01, F13; computed"
+slot_effect_lo,1.1,points,"F01, F13; computed"
+slot_effect_hi,5.3,points,"F01, F13; computed"
+cost_per_slot,44,SAR,slot_effect_pp x costs.json; computed
+net_value_year,239000,SAR,slot_effect_pp x costs.json; computed
+shortfall_pct,22,%,"slot_effect_pp, breakeven_pp; computed"
+far_effect_pp,5.8,points,"pilot.csv, booked over 30 days; computed"
+far_cost_per_visit,106,SAR,far_effect_pp x costs.json; computed

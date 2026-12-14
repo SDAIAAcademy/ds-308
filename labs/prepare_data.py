@@ -174,6 +174,25 @@ def effect(rows):
             "n_control": len(c), "n_reminder": len(t)}
 
 
+def served(r) -> bool:
+    """A booked slot served a patient: the patient came, or the slot was cancelled ahead and given to someone else."""
+    return r["status"] == "attended" or (r["status"] == "cancelled" and r["slot_refilled"] == "yes")
+
+
+def arm_diff(rows, ok):
+    """Reminder minus control share of rows where ok(row) holds, in points, with a normal 95% interval."""
+    c = [r for r in rows if r["arm"] == "control"]
+    t = [r for r in rows if r["arm"] == "reminder"]
+    pc, pt = sum(map(ok, c)) / len(c), sum(map(ok, t)) / len(t)
+    se = math.sqrt(pc * (1 - pc) / len(c) + pt * (1 - pt) / len(t))
+    return {"control": 100 * pc, "reminder": 100 * pt, "diff": 100 * (pt - pc), "lo": 100 * (pt - pc - 1.96 * se),
+            "hi": 100 * (pt - pc + 1.96 * se), "se": 100 * se, "n": len(rows)}
+
+
+def normal_cdf(z: float) -> float:
+    return 0.5 * (1 + math.erf(z / math.sqrt(2)))
+
+
 COSTS = {
     "annual_appointments": 540_000,
     "platform_fee_sar_per_year": 640_000,
@@ -235,6 +254,20 @@ def main():
     total_cost = COSTS["platform_fee_sar_per_year"] + COSTS["sms_cost_sar"] * reminders_year
     breakeven = 100 * total_cost / (COSTS["threshold_sar_per_extra_visit"] * reminders_year)
     missed_year_six = round(n_base * base_rate / 100)
+    # Day 3 Session 2: value against cost, and the committee's objective (slots that served a patient)
+    pub_mobile = 1 - r1(100 * (1 - mobile_share)) / 100  # the published share, as the labs read it from the ledger
+    pub_reminders = COSTS["annual_appointments"] * pub_mobile
+    pub_cost = COSTS["platform_fee_sar_per_year"] + COSTS["sms_cost_sar"] * pub_reminders
+    pub_breakeven = 100 * pub_cost / (COSTS["threshold_sar_per_extra_visit"] * pub_reminders)
+    slots = arm_diff(pil, served)
+    own = arm_diff(pil, lambda r: r["status"] == "attended")
+    far = arm_diff([r for r in pil if lead_band(int(r["lead_days"])) == "over 30 days"], lambda r: r["status"] != "no_show")
+    far_share = sum(lead_band(int(r["lead_days"])) == "over 30 days" for r in base) / n_base
+    far_reminders = pub_reminders * far_share
+    far_cost = COSTS["platform_fee_sar_per_year"] + COSTS["sms_cost_sar"] * far_reminders
+    net_value = COSTS["threshold_sar_per_extra_visit"] * slots["diff"] / 100 * pub_reminders - pub_cost
+    canc_diff = (sum(r["status"] == "cancelled" for r in rem) / len(rem)
+                 - sum(r["status"] == "cancelled" for r in ctrl) / len(ctrl))
 
     N = {
         "baseline_n": n_base, "baseline_rate": r1(base_rate), "missed_slots_2025": missed_year_six,
@@ -260,7 +293,25 @@ def main():
         "cost_per_visit_late": round(cost_per_visit(late["diff"], mobile_share)),
         "call_fallback_cost": round(COSTS["annual_appointments"] * (1 - mobile_share) * COSTS["call_cost_sar"]),
         "lobby_wait_min": 34, "survey_pct": 81, "survey_n": 420, "survey_response": 9, "model_auc": 0.71,
+        # Day 3 Session 2
+        "slots_control": r1(slots["control"]), "slots_reminder": r1(slots["reminder"]), "slot_pp": r1(slots["diff"]),
+        "slot_lo": r1(slots["lo"]), "slot_hi": r1(slots["hi"]),
+        "own_control": r1(own["control"]), "own_reminder": r1(own["reminder"]), "own_pp": r1(own["diff"]),
+        "cancel_diff_pp": r1(100 * canc_diff),
+        "cost_per_slot": round(pub_cost / (slots["diff"] / 100 * pub_reminders)),
+        "cost_per_slot_lo_end": round(pub_cost / (slots["lo"] / 100 * pub_reminders)),
+        "net_value_year": int(round(net_value, -3)),
+        "shortfall_pct": round(100 * normal_cdf((pub_breakeven - slots["diff"]) / slots["se"])),
+        "miss_shortfall_pct": round(100 * normal_cdf((pub_breakeven - e["diff"]) / (100 * math.sqrt(
+            (e["control_rate"] / 100) * (1 - e["control_rate"] / 100) / e["n_control"]
+            + (e["reminder_rate"] / 100) * (1 - e["reminder_rate"] / 100) / e["n_reminder"])))),
+        "far_pp": r1(far["diff"]), "far_lo": r1(far["lo"]), "far_hi": r1(far["hi"]), "far_n": far["n"],
+        "far_share": r1(100 * far_share), "far_cost_per_visit": round(far_cost / (far["diff"] / 100 * far_reminders)),
+        "derm_breakeven_pp": round(100 * COSTS["sms_cost_sar"] / COSTS["threshold_sar_per_extra_visit"], 2),
+        "slot_pp_refill90": r1(own["diff"] + 0.9 * 100 * canc_diff),
     }
+
+    assert 18 <= N["shortfall_pct"] <= 24, "the slides and the memo say about 1 in 5"
 
     findings = [
         ("F01", "In the 12-week pilot, a text reminder two days before the appointment cut missed appointments from "
@@ -353,6 +404,16 @@ def main():
         ("fewer_per100", round(e["diff"]), "in 100", "F01; computed"),
         ("fewer_per100_lo", round(e["lo"]), "in 100", "F01; computed"),
         ("fewer_per100_hi", round(e["hi"]), "in 100", "F01; computed"),
+        ("slots_control", N["slots_control"], "%", "F01, F13; pilot.csv; computed"),
+        ("slots_reminder", N["slots_reminder"], "%", "F01, F13; pilot.csv; computed"),
+        ("slot_effect_pp", N["slot_pp"], "points", "F01, F13; computed"),
+        ("slot_effect_lo", N["slot_lo"], "points", "F01, F13; computed"),
+        ("slot_effect_hi", N["slot_hi"], "points", "F01, F13; computed"),
+        ("cost_per_slot", N["cost_per_slot"], "SAR", "slot_effect_pp x costs.json; computed"),
+        ("net_value_year", N["net_value_year"], "SAR", "slot_effect_pp x costs.json; computed"),
+        ("shortfall_pct", N["shortfall_pct"], "%", "slot_effect_pp, breakeven_pp; computed"),
+        ("far_effect_pp", N["far_pp"], "points", "pilot.csv, booked over 30 days; computed"),
+        ("far_cost_per_visit", N["far_cost_per_visit"], "SAR", "far_effect_pp x costs.json; computed"),
     ]
     write_csv(DATA / "ledger.csv", [{"name": a, "value": b, "unit": c, "source": d} for a, b, c, d in ledger])
 
@@ -382,33 +443,6 @@ def main():
                   "Arabic and English, and that phone numbers are personal data used for a new purpose."},
     ]
     write_json(DATA / "stakeholders.json", stakeholders)
-
-    # ---------------- the assistant-drafted summary with planted errors (Lab 3.2) ----------------
-    rel = 100 * N["effect_pp"] / N["control_rate"]
-    raqim = (
-        "# Pilot summary (drafted by Raqim)\n\n"
-        f"The 12-week text-reminder pilot covered {5200:,} appointments. Missed appointments fell from "
-        f"{N['control_rate']}% to {N['reminder_rate']}%, a reduction of {N['effect_pp'] * 10:.0f}% "
-        f"(95% interval {N['effect_pp'] - 0.6:.1f} to {N['effect_pp'] + 0.6:.1f} points). Every clinic benefited.\n\n"
-        f"In 2025 the six clinics missed {N['missed_slots_2025']:,} of {N['baseline_n']:,} appointments. "
-        f"Appointments booked over 30 days ahead were missed {N['lead_over30']}% of the time.\n\n"
-        f"Rolled out across the cluster, reminders would cost about SAR {N['cost_per_visit'] - 9} per extra attended visit "
-        "and save the cluster SAR 3.2 million a year.\n\n"
-        f"Patients without a registered mobile, {round(N['nomobile_share'] * 1.75)}% of appointments, could not be reminded.\n"
-    )
-    (DATA / "raqim_summary.md").write_text(raqim, encoding="utf-8", newline="\n")
-    planted = [
-        {"claim": f"{5200:,} appointments", "kind": "altered", "truth": f"{N['pilot_n']:,} appointments (F01)"},
-        {"claim": f"a reduction of {N['effect_pp'] * 10:.0f}%", "kind": "wrong unit",
-         "truth": f"{N['effect_pp']} percentage points, a relative reduction of {rel:.0f}% (F01)"},
-        {"claim": f"interval {N['effect_pp'] - 0.6:.1f} to {N['effect_pp'] + 0.6:.1f}", "kind": "altered",
-         "truth": f"{N['effect_lo']} to {N['effect_hi']} points (F01): the draft narrowed the interval"},
-        {"claim": "Every clinic benefited", "kind": "overstated", "truth": f"Dermatology {N['derm_pp']} points, interval crossing zero (F03)"},
-        {"claim": f"SAR {N['cost_per_visit'] - 9} per extra attended visit", "kind": "altered", "truth": f"SAR {N['cost_per_visit']} (F02)"},
-        {"claim": "SAR 3.2 million a year", "kind": "invented", "truth": "no saving was computed in the analysis"},
-        {"claim": f"{round(N['nomobile_share'] * 1.75)}% of appointments", "kind": "altered", "truth": f"{N['nomobile_share']}% (F05)"},
-    ]
-    write_json(REF / "raqim_errors.json", planted)
 
     # ---------------- memo template (Lab 3.1) and practice challenges (Lab 3.4) ----------------
     (DATA / "memo_template.md").write_text(
@@ -513,29 +547,48 @@ def day3_files(N, e):
         f"({N['cancel_reminder']}% against {N['cancel_control']}%), and {N['refill_pct']}% of those slots went to another "
         "patient. (F02, F13)",
     ]
+    # Session 1 drafts the memo above (memo_sections.json). Session 2 checks it against value and the committee's
+    # objective; reference_memo.md is the revised memo that Sessions 3 and 4 start from.
+    rec2 = ("Buy the text-reminder platform and send a reminder before every outpatient appointment, in two phases, "
+            "with a phone call for patients who have no registered mobile. In the pilot, reminders cut missed "
+            f"appointments by {N['effect_pp']} points. Counting only slots that served a patient, they added "
+            f"{N['slot_pp']} points, at about SAR {N['cost_per_slot']} per extra visit, under finance's ceiling of "
+            f"SAR {COSTS['threshold_sar_per_extra_visit']}. We will check slots served every month in phase one and "
+            f"return to the committee if the gain falls below {N['breakeven_pp']} points.")
+    evidence2 = evidence[:2] + [
+        "They pay for themselves on the measure finance named. Counting only slots that served a patient, reminders "
+        f"added {N['slot_pp']} points ({N['slots_control']}% to {N['slots_reminder']}%): about SAR {N['cost_per_slot']} "
+        f"per extra visit. Missed appointments fell more, {N['effect_pp']} points, because reminded patients cancelled "
+        f"ahead more often ({N['cancel_reminder']}% against {N['cancel_control']}%) and only {N['refill_pct']}% of "
+        "cancelled slots went to another patient. (F01, F02, F13)",
+    ]
+    s100 = {k: round(N[v]) for k, v in (("gain", "slot_pp"), ("lo", "slot_lo"), ("hi", "slot_hi"))}
     memo = (
         "# Decision memo: should the cluster send text reminders for every outpatient appointment?\n\n"
         "To: Chief Executive · From: Analytics · "
         "Decision needed by: the next executive committee\n\n"
-        f"## 1. Recommendation\n\n{rec}\n\n"
-        "## 2. Evidence\n\n" + "\n".join(f"{i}. {t}" for i, t in enumerate(evidence, 1)) + "\n\n"
+        f"## 1. Recommendation\n\n{rec2}\n\n"
+        "## 2. Evidence\n\n" + "\n".join(f"{i}. {t}" for i, t in enumerate(evidence2, 1)) + "\n\n"
         "## 3. Uncertainty\n\n"
         f"Without a reminder, about {f100['without']} in every 100 appointments were missed; with one, about "
-        f"{f100['with']}: about {f100['fewer']} fewer in every 100, and somewhere between {f100['lo']} and {f100['hi']}. "
-        f"Even at {f100['lo']} in 100 the cost stays under the ceiling, but only just: the break-even is "
-        f"{N['breakeven_pp']} points. The effect was smaller in the last four weeks of the pilot ({N['late_pp']} "
-        "points); that may be noise, and it is why we will monitor.\n\n"
+        f"{f100['with']}. Counting only slots that served a patient, about {s100['gain']} more in every 100 were used, "
+        f"and somewhere between {s100['lo']} and {s100['hi']}. On average the gain is worth about SAR "
+        f"{N['net_value_year']:,} a year more than it costs, but there is about a 1 in 5 chance that it is below the "
+        f"break-even of {N['breakeven_pp']} points. The effect was smaller in the last four weeks of the pilot "
+        f"({N['late_pp']} points on missed appointments); that may be noise. Phase one is the test.\n\n"
         "## 4. Alternatives considered\n\n"
         f"- **Remind only appointments booked over 30 days ahead.** They are missed most ({N['lead_over30']}% against "
-        f"{N['lead_under7']}% under 7 days), but the platform fee is fixed, so fewer reminders raise the cost per extra "
-        "visit.\n"
-        "- **Extend the pilot.** Three more months of missed appointments, for a result we already have with a range "
-        "that passes finance's test.\n"
+        f"{N['lead_under7']}% under 7 days), but the platform fee is fixed: about SAR {N['far_cost_per_visit']} per "
+        "extra visit, over the ceiling.\n"
+        "- **Extend the pilot.** Three more months of missed appointments; phase one answers the same question while "
+        "half the clinics already benefit.\n"
         f"- **Do nothing.** About {N['missed_slots_2025']:,} missed appointments a year continue in six clinics.\n\n"
         "## 5. What we will monitor\n\n"
-        "- The monthly gap in missed appointments between clinics already sending reminders and clinics not yet "
-        f"sending them, during phase one. Threshold: below {N['breakeven_pp']} points two months in a row. Checked by "
-        "Analytics, reported to the Director of Outpatient Operations.\n"
+        "- Slots that served a patient, every month, in clinics already sending reminders against clinics not yet "
+        f"sending them, during phase one. Threshold: a gain below {N['breakeven_pp']} points two months in a row. "
+        "Checked by Analytics, reported to the Director of Outpatient Operations.\n"
+        f"- The share of slots cancelled ahead that go to another patient ({N['refill_pct']}% in the pilot): the gain "
+        "depends on it.\n"
         f"- The miss rate of patients without a mobile ({N['nomobile_rate']}% in 2025): it must not rise.\n\n"
         "## 6. Limits and who could be harmed\n\n"
         f"- {N['nomobile_share']}% of appointments had no registered mobile, {N['old_nomobile_share']}% for patients "
@@ -552,9 +605,9 @@ def day3_files(N, e):
         "C1": {"answer": "It is very unlikely to be luck.",
                "evidence": f"Patients were randomised; the effect runs from {N['effect_lo']} to {N['effect_hi']} points.",
                "limit": "Randomisation rules out chance as the whole story, not a smaller effect after rollout."},
-        "C2": {"answer": "At half the effect it would be just over the limit.",
-               "evidence": f"The cost passes SAR 60 below {N['breakeven_pp']} points.",
-               "limit": "That is why we check monthly."},
+        "C2": {"answer": "At half the gain it would be well over the limit.",
+               "evidence": f"The cost passes SAR 60 below {N['breakeven_pp']} points; half of {N['slot_pp']} points is well under that.",
+               "limit": "That is why phase one is checked every month before phase two."},
         "C3": {"answer": "They get a phone call instead.",
                "evidence": f"{N['nomobile_share']}% of appointments had no mobile; they missed {N['nomobile_rate']}%.",
                "limit": "The pilot could not test the calls."},
@@ -564,7 +617,7 @@ def day3_files(N, e):
                "evidence": f"{N['early_pp']} points in the first four weeks, {N['late_pp']} in the last four.",
                "limit": "The monthly check will tell us."},
         "C7": {"answer": "It would cost more per extra visit.",
-               "evidence": f"Long-lead appointments are missed most ({N['lead_over30']}%), but the fee is fixed.",
+               "evidence": f"Long-lead appointments are missed most ({N['lead_over30']}%), but the fee is fixed: about SAR {N['far_cost_per_visit']} per extra visit.",
                "limit": "Targeted reminders were not tested."},
         "C8": {"answer": "Only once the data protection officer has cleared it.",
                "evidence": "The Personal Data Protection Law ties use to the purpose of collection, with exceptions.",
@@ -576,30 +629,39 @@ def day3_files(N, e):
     write_json(REF / "briefing_script.json", " ".join([
         "Chief Executive, my recommendation is to buy the text-reminder platform and send a reminder before every outpatient",
         f"appointment, in two phases. In our pilot, reminders cut missed appointments by about {f100['fewer']} in every",
-        f"100, at about SAR {N['cost_per_visit']} per extra visit, well under finance's limit of SAR 60.",
+        f"100. Counting only the slots that served a patient, each extra visit cost about SAR {N['cost_per_slot']}, under",
+        "finance's limit of SAR 60.",
         "There are three reasons, and one condition.",
         f"First, the problem is large and steady: last year our six clinics lost {N['missed_slots_2025']:,} appointments,",
         "about one in five, every month of the year.",
         "Second, reminders work. We tested them properly: half the patients got a text two days before, half did not,",
         f"chosen at random. Without a reminder, about {f100['without']} in every 100 appointments were missed; with one,",
         f"about {f100['with']}. The true saving is somewhere between {f100['lo']} and {f100['hi']} in every 100.",
-        f"Third, they pay for themselves: about SAR {N['cost_per_visit']} per extra visit, and about",
-        f"SAR {N['cost_per_visit_hi']} even at the pessimistic end, still under the limit. Patients who were reminded",
-        "also cancelled ahead more often, so most of those slots went to someone else.",
-        "Now the condition. The effect was smaller in the last four weeks of the pilot. That may be chance, and we do",
-        f"not know yet. So we will check it every month, and if it falls below {N['breakeven_pp']} points two months",
-        "running, I will come back to this committee.",
+        "Third, they pay for themselves on what you asked for: visits. Reminded patients cancelled ahead more often, and",
+        f"the clinics gave {N['refill_pct']}% of those slots to someone else. Counting that, reminders added about",
+        f"{s100['gain']} visits in every 100, at about SAR {N['cost_per_slot']} each.",
+        "Now the condition. There is about a 1 in 5 chance that the true gain is too small to pay, and we do not know yet",
+        f"which way it falls. So phase one is the test: if the gain falls below {N['breakeven_pp']} points two months",
+        "running, I will come back to this committee before phase two.",
         f"One group needs protecting. About {N['nomobile_share']}% of our appointments are for patients with no",
         "registered mobile, many of them older. They get a phone call instead. What we cannot tell you yet is whether",
         "the calls work as well as the texts; phase one will show us.",
         "Finally, using patients' phone numbers this way will be cleared with our data protection officer first.",
         "So: reminders for every appointment, in two phases, with a call for those without a mobile, checked every",
         "month. I would welcome your questions."]))
-    write_json(REF / "verification_log.json", [
-        {"claim": "5,200 appointments", "kind": "altered"}, {"claim": "a reduction of 46%", "kind": "wrong unit"},
-        {"claim": "interval 4.0 to 5.2 points", "kind": "altered"}, {"claim": "Every clinic benefited", "kind": "overstated"},
-        {"claim": "SAR 22 per extra attended visit", "kind": "altered"}, {"claim": "SAR 3.2 million a year", "kind": "invented"},
-        {"claim": "21% of appointments", "kind": "altered"}])
+    write_json(REF / "value_objective.json", {
+        "far_ahead": {"effect_pp": N["far_pp"], "lo": N["far_lo"], "hi": N["far_hi"], "n": N["far_n"],
+                      "share_pct": N["far_share"], "sar_per_visit": N["far_cost_per_visit"]},
+        "dermatology": {"effect_pp": N["derm_pp"], "lo": N["derm_lo"], "hi": N["derm_hi"],
+                        "breakeven_pp": N["derm_breakeven_pp"]},
+        "slots": {"control": N["slots_control"], "reminder": N["slots_reminder"], "gain_pp": N["slot_pp"],
+                  "lo": N["slot_lo"], "hi": N["slot_hi"], "own_pp": N["own_pp"], "cancel_diff_pp": N["cancel_diff_pp"]},
+        "value": {"sar_per_visit": N["cost_per_slot"], "net_value_year": N["net_value_year"],
+                  "shortfall_pct": N["shortfall_pct"], "miss_shortfall_pct": N["miss_shortfall_pct"]},
+        "revision": {"evidence": evidence2[2], "monitor": (
+            "Slots that served a patient, every month in phase one; review below "
+            f"{N['breakeven_pp']} points two months in a row; report the share of cancelled slots given to another "
+            f"patient ({N['refill_pct']}% in the pilot) beside it.")}})
 
 
 def day2_references(base, pil, N, mobile_share):
@@ -610,16 +672,18 @@ def day2_references(base, pil, N, mobile_share):
     month_rates = [100 * miss_rate(v) for v in by_month.values()]
     no_mobile = {a: r1(100 * sum(r["has_mobile"] == "no" for r in base if r["age_band"] == a) /
                        sum(r["age_band"] == a for r in base)) for a in AGE_BANDS}
+    report = series_break(base)
     write_json(REF / "chart_findings.json", {
         "by_band": {b: r1(100 * miss_rate([r for r in base if lead_band(int(r["lead_days"])) == b])) for b in LEAD_BANDS},
-        "month_min": r1(min(month_rates)), "month_max": r1(max(month_rates)), "no_mobile_by_age": no_mobile})
+        "average": N["baseline_rate"], "month_min": r1(min(month_rates)), "month_max": r1(max(month_rates)),
+        "no_mobile_by_age": no_mobile, **report})
+    mix_shift(base)
     write_json(REF / "chart_changes.json", {
-        "lead": ["title states the finding with both rates", "bands in order of days", "one coral bar, the rest grey",
-                 "legend removed: the axis already names the bands", "axis titles in words"],
-        "monthly": ["one cluster line instead of six clinics", "title says the year was steady",
-                    "y axis from zero so small wiggles look small", "months by name"],
-        "mobile": ["shares instead of counts", "the 75 or over bar highlighted", "legend removed",
-                   "title states the finding"]})
+        "lead": ["title states the finding with both rates", "a dashed reference line at the cluster's 2025 average",
+                 "the line labelled where it ends", "axis titles in words"],
+        "report": ["the line broken in July, where the definition of missed changed",
+                   "each segment labelled with its definition", "a labelled rule at the month of the change",
+                   "title says the jump is a change of definition, not of patients"]})
     rows = []
     for name, (a, b) in {"Weeks 1-4": (1, 4), "Weeks 5-8": (5, 8), "Weeks 9-12": (9, 12)}.items():
         part = [r for r in pil if a <= r["week"] <= b]
@@ -660,6 +724,56 @@ def day2_references(base, pil, N, mobile_share):
                f"If, after rollout, reminders cut missed appointments by less than {N['breakeven_pp']} points for two "
                "months in a row, the cost per extra visit is over SAR 60 and we would return to the committee to "
                "narrow reminders to appointments booked over 30 days ahead.")
+
+
+def series_break(base) -> dict:
+    """The cluster's monthly report for 2025 (Lab 2.1). From July a new booking system counts a cancellation made
+    less than 24 hours ahead as missed; July to September were counted both ways while the two systems overlapped."""
+    rng = random.Random(SEED + 2)
+    rows = []
+    for m in MONTHS:
+        old = r1(100 * miss_rate([r for r in base if r["month"] == m]))
+        if m <= "2025-09":
+            rows.append({"month": m, "definition": "no-shows only", "rate": old, "published": "yes" if m < "2025-07" else "no"})
+        if m >= "2025-07":
+            rows.append({"month": m, "definition": "no-shows and late cancellations", "rate": r1(old + rng.uniform(2.2, 2.8)),
+                         "published": "yes"})
+    write_csv(DATA / "monthly_report.csv", rows)
+    pub = {r["month"]: r["rate"] for r in rows if r["published"] == "yes"}
+    both = [(a["rate"], b["rate"]) for a in rows for b in rows if a["month"] == b["month"] and a is not b
+            and a["definition"] == "no-shows only"]
+    return {"report_jump": r1(pub["2025-07"] - pub["2025-06"]),
+            "bridge_gap": r1(sum(n - o for o, n in both) / len(both)),
+            "old_first_half": r1(sum(pub[m] for m in MONTHS[:6]) / 6),
+            "new_second_half": r1(sum(pub[m] for m in MONTHS[6:]) / 6)}
+
+
+def mix_shift(base):
+    """A rehearsal for reading monitoring after rollout (Day 2 Session 4; synthetic): the first quarter of phase one
+    against the last quarter of 2025, by booking lead time. Phase one reminds in half the clinics, and a new booking
+    rule opened appointments up to 60 days ahead, so far more appointments were booked over 30 days ahead."""
+    q4 = [r for r in base if r["month"] in ("2025-10", "2025-11", "2025-12")]
+    next_share = {"under 7 days": 0.14, "7 to 14 days": 0.17, "15 to 30 days": 0.24, "over 30 days": 0.45}
+    n_next, rows = 7_600, []
+    for b in LEAD_BANDS:
+        part = [r for r in q4 if lead_band(int(r["lead_days"])) == b]
+        rows.append({"quarter": "2025 Q4", "lead_band": b, "appointments": len(part),
+                     "missed": sum(r["status"] == "no_show" for r in part)})
+    for b, before in zip(LEAD_BANDS, list(rows)):
+        n = round(next_share[b] * n_next)
+        rows.append({"quarter": "2026 Q1", "lead_band": b, "appointments": n,
+                     "missed": round(n * 0.93 * before["missed"] / before["appointments"])})
+    write_csv(DATA / "phase_one_bands.csv", rows)
+    q = {k: [r for r in rows if r["quarter"] == k] for k in ("2025 Q4", "2026 Q1")}
+    rate = {k: {r["lead_band"]: 100 * r["missed"] / r["appointments"] for r in v} for k, v in q.items()}
+    total = {k: 100 * sum(r["missed"] for r in v) / sum(r["appointments"] for r in v) for k, v in q.items()}
+    mix = {k: {r["lead_band"]: 100 * r["appointments"] / sum(x["appointments"] for x in v) for r in v} for k, v in q.items()}
+    fixed = sum(mix["2025 Q4"][b] / 100 * rate["2026 Q1"][b] for b in LEAD_BANDS)
+    assert all(rate["2026 Q1"][b] < rate["2025 Q4"][b] for b in LEAD_BANDS) and total["2026 Q1"] > total["2025 Q4"]
+    write_json(REF / "mix_shift.json", {
+        "rate": {k: {b: r1(v) for b, v in d.items()} for k, d in rate.items()},
+        "share": {k: {b: r1(v) for b, v in d.items()} for k, d in mix.items()},
+        "total": {k: r1(v) for k, v in total.items()}, "fixed_mix_q1": r1(fixed)})
 
 
 # --------------------------------------------------------------------------------------------

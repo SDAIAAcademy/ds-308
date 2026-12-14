@@ -1,0 +1,16 @@
+month,definition,rate,published
+2025-01,no-shows only,18.6,yes
+2025-02,no-shows only,19.9,yes
+2025-03,no-shows only,21.0,yes
+2025-04,no-shows only,18.3,yes
+2025-05,no-shows only,19.2,yes
+2025-06,no-shows only,20.0,yes
+2025-07,no-shows only,22.0,no
+2025-07,no-shows and late cancellations,24.3,yes
+2025-08,no-shows only,20.2,no
+2025-08,no-shows and late cancellations,22.9,yes
+2025-09,no-shows only,18.7,no
+2025-09,no-shows and late cancellations,21.3,yes
+2025-10,no-shows and late cancellations,22.0,yes
+2025-11,no-shows and late cancellations,21.5,yes
+2025-12,no-shows and late cancellations,21.7,yes

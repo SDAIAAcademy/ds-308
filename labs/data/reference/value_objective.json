@@ -1,0 +1,35 @@
+{
+  "far_ahead": {
+    "effect_pp": 5.8,
+    "lo": 0.9,
+    "hi": 10.8,
+    "n": 1141,
+    "share_pct": 22.0,
+    "sar_per_visit": 106
+  },
+  "dermatology": {
+    "effect_pp": 0.3,
+    "lo": -8.1,
+    "hi": 8.8,
+    "breakeven_pp": 0.12
+  },
+  "slots": {
+    "control": 80.6,
+    "reminder": 83.8,
+    "gain_pp": 3.2,
+    "lo": 1.1,
+    "hi": 5.3,
+    "own_pp": 0.6,
+    "cancel_diff_pp": 4.0
+  },
+  "value": {
+    "sar_per_visit": 44,
+    "net_value_year": 239000,
+    "shortfall_pct": 22,
+    "miss_shortfall_pct": 2
+  },
+  "revision": {
+    "evidence": "They pay for themselves on the measure finance named. Counting only slots that served a patient, reminders added 3.2 points (80.6% to 83.8%): about SAR 44 per extra visit. Missed appointments fell more, 4.6 points, because reminded patients cancelled ahead more often (6.1% against 2.1%) and only 62% of cancelled slots went to another patient. (F01, F02, F13)",
+    "monitor": "Slots that served a patient, every month in phase one; review below 2.4 points two months in a row; report the share of cancelled slots given to another patient (62% in the pilot) beside it."
+  }
+}

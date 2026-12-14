@@ -4,27 +4,28 @@ To: Chief Executive · From: Analytics · Decision needed by: the next executive
 
 ## 1. Recommendation
 
-Buy the text-reminder platform and send a reminder before every outpatient appointment, in two phases, with a phone call for patients who have no registered mobile. In the pilot, reminders cut missed appointments by 4.6 points, at about SAR 31 per extra attended visit, under finance's ceiling of SAR 60. We will check the effect every month and return to the committee if it falls below 2.4 points.
+Buy the text-reminder platform and send a reminder before every outpatient appointment, in two phases, with a phone call for patients who have no registered mobile. In the pilot, reminders cut missed appointments by 4.6 points. Counting only slots that served a patient, they added 3.2 points, at about SAR 44 per extra visit, under finance's ceiling of SAR 60. We will check slots served every month in phase one and return to the committee if the gain falls below 2.4 points.
 
 ## 2. Evidence
 
 1. Missed appointments are a large, steady loss. In 2025 the six clinics recorded 30,000 appointments and 5,901 were missed (19.7%). (F11, F04)
 2. Reminders work. In a randomised 12-week pilot of 5,012 appointments, 18.6% were missed without a reminder and 14.0% with one. (F01)
-3. They pay for themselves. At the pilot's effect each extra attended visit costs about SAR 31; at the low end of the range, SAR 56. Reminded patients also cancelled ahead more often (6.1% against 2.1%), and 62% of those slots went to another patient. (F02, F13)
+3. They pay for themselves on the measure finance named. Counting only slots that served a patient, reminders added 3.2 points (80.6% to 83.8%): about SAR 44 per extra visit. Missed appointments fell more, 4.6 points, because reminded patients cancelled ahead more often (6.1% against 2.1%) and only 62% of cancelled slots went to another patient. (F01, F02, F13)
 
 ## 3. Uncertainty
 
-Without a reminder, about 19 in every 100 appointments were missed; with one, about 14: about 5 fewer in every 100, and somewhere between 3 and 7. Even at 3 in 100 the cost stays under the ceiling, but only just: the break-even is 2.4 points. The effect was smaller in the last four weeks of the pilot (1.9 points); that may be noise, and it is why we will monitor.
+Without a reminder, about 19 in every 100 appointments were missed; with one, about 14. Counting only slots that served a patient, about 3 more in every 100 were used, and somewhere between 1 and 5. On average the gain is worth about SAR 239,000 a year more than it costs, but there is about a 1 in 5 chance that it is below the break-even of 2.4 points. The effect was smaller in the last four weeks of the pilot (1.9 points on missed appointments); that may be noise. Phase one is the test.
 
 ## 4. Alternatives considered
 
-- **Remind only appointments booked over 30 days ahead.** They are missed most (27.4% against 11.4% under 7 days), but the platform fee is fixed, so fewer reminders raise the cost per extra visit.
-- **Extend the pilot.** Three more months of missed appointments, for a result we already have with a range that passes finance's test.
+- **Remind only appointments booked over 30 days ahead.** They are missed most (27.4% against 11.4% under 7 days), but the platform fee is fixed: about SAR 106 per extra visit, over the ceiling.
+- **Extend the pilot.** Three more months of missed appointments; phase one answers the same question while half the clinics already benefit.
 - **Do nothing.** About 5,901 missed appointments a year continue in six clinics.
 
 ## 5. What we will monitor
 
-- The monthly gap in missed appointments between clinics already sending reminders and clinics not yet sending them, during phase one. Threshold: below 2.4 points two months in a row. Checked by Analytics, reported to the Director of Outpatient Operations.
+- Slots that served a patient, every month, in clinics already sending reminders against clinics not yet sending them, during phase one. Threshold: a gain below 2.4 points two months in a row. Checked by Analytics, reported to the Director of Outpatient Operations.
+- The share of slots cancelled ahead that go to another patient (62% in the pilot): the gain depends on it.
 - The miss rate of patients without a mobile (24.0% in 2025): it must not rise.
 
 ## 6. Limits and who could be harmed

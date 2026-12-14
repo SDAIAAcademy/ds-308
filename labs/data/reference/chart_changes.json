@@ -1,21 +1,14 @@
 {
   "lead": [
     "title states the finding with both rates",
-    "bands in order of days",
-    "one coral bar, the rest grey",
-    "legend removed: the axis already names the bands",
+    "a dashed reference line at the cluster's 2025 average",
+    "the line labelled where it ends",
     "axis titles in words"
   ],
-  "monthly": [
-    "one cluster line instead of six clinics",
-    "title says the year was steady",
-    "y axis from zero so small wiggles look small",
-    "months by name"
-  ],
-  "mobile": [
-    "shares instead of counts",
-    "the 75 or over bar highlighted",
-    "legend removed",
-    "title states the finding"
+  "report": [
+    "the line broken in July, where the definition of missed changed",
+    "each segment labelled with its definition",
+    "a labelled rule at the month of the change",
+    "title says the jump is a change of definition, not of patients"
   ]
 }
