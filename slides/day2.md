@@ -155,7 +155,7 @@ Lab 2.1 · 25 min
 
 Give the analysts' lead-time chart a finding title and the cluster average as a reference line, and rebuild the monthly report so the July change of definition is a labelled break, not a jump.
 
-[D2_1_reference_lines_breaks.ipynb](https://colab.research.google.com/github/SDAIAAcademy/ds-308/blob/main/labs/D2_1_reference_lines_breaks.ipynb)
+[Open in Colab](https://colab.research.google.com/github/SDAIAAcademy/ds-308/blob/main/labs/D2_1_reference_lines_breaks.ipynb)
 
 - [ ] Audit the two exploratory charts (4 min)
 - [ ] Compute the findings and the reference values (5 min)
@@ -250,7 +250,7 @@ Lab 2.2 · 25 min
 
 Annotate the pilot chart for one message, with direct labels and one annotation, then make the Arabic version with the same numbers.
 
-[D2_2_bilingual_annotation.ipynb](https://colab.research.google.com/github/SDAIAAcademy/ds-308/blob/main/labs/D2_2_bilingual_annotation.ipynb)
+[Open in Colab](https://colab.research.google.com/github/SDAIAAcademy/ds-308/blob/main/labs/D2_2_bilingual_annotation.ipynb)
 
 - [ ] Build the pilot chart by four-week block (4 min)
 - [ ] Choose the one message (3 min)
@@ -354,7 +354,7 @@ Lab 2.3 · 25 min
 
 Recompute the pilot's interval, check it with a bootstrap, rewrite it as natural frequencies per 100 and per 1,000 appointments, and time a non-specialist restating it.
 
-[D2_3_natural_frequencies.ipynb](https://colab.research.google.com/github/SDAIAAcademy/ds-308/blob/main/labs/D2_3_natural_frequencies.ipynb)
+[Open in Colab](https://colab.research.google.com/github/SDAIAAcademy/ds-308/blob/main/labs/D2_3_natural_frequencies.ipynb)
 
 - [ ] Recompute the effect and its interval (5 min)
 - [ ] Bootstrap the interval and compare (4 min)
@@ -486,7 +486,7 @@ Lab 2.4 · 25 min
 
 List the assumptions under the recommendation, compute the break-even effect and three scenarios, and name who could be harmed and what the fallback costs.
 
-[D2_4_what_would_change.ipynb](https://colab.research.google.com/github/SDAIAAcademy/ds-308/blob/main/labs/D2_4_what_would_change.ipynb)
+[Open in Colab](https://colab.research.google.com/github/SDAIAAcademy/ds-308/blob/main/labs/D2_4_what_would_change.ipynb)
 
 - [ ] List the assumptions behind the recommendation (5 min)
 - [ ] Compute the break-even effect (5 min)

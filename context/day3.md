@@ -147,7 +147,7 @@ Lab 3.1 · 25 min
 
 Draft the memo's recommendation and evidence sections from the two-page template, with every number traced to the number ledger.
 
-[D3_1_decision_memo.ipynb](https://colab.research.google.com/github/SDAIAAcademy/ds-308/blob/main/labs/D3_1_decision_memo.ipynb)
+[Open in Colab](https://colab.research.google.com/github/SDAIAAcademy/ds-308/blob/main/labs/D3_1_decision_memo.ipynb)
 
 - [ ] Read the template and the reference storyline (3 min)
 - [ ] Write the recommendation paragraph (7 min)
@@ -284,7 +284,7 @@ Lab 3.2 · 25 min
 
 Price a clear option that is not worth it and an unclear one that is, recompute the pilot on slots that served a patient, weigh it by expected value, and revise the memo's evidence and monitoring lines.
 
-[D3_2_value_and_objective.ipynb](https://colab.research.google.com/github/SDAIAAcademy/ds-308/blob/main/labs/D3_2_value_and_objective.ipynb)
+[Open in Colab](https://colab.research.google.com/github/SDAIAAcademy/ds-308/blob/main/labs/D3_2_value_and_objective.ipynb)
 
 - [ ] Clear but not worth it: reminders for far-ahead bookings only (5 min)
 - [ ] Unclear but worth it: the extra message in Dermatology (4 min)
@@ -376,7 +376,7 @@ Lab 3.3 · 25 min
 
 Cut the memo to a three-minute spoken script with the answer in the first 30 seconds, deliver it against a timer and record your peers' feedback.
 
-[D3_3_spoken_briefing.ipynb](https://colab.research.google.com/github/SDAIAAcademy/ds-308/blob/main/labs/D3_3_spoken_briefing.ipynb)
+[Open in Colab](https://colab.research.google.com/github/SDAIAAcademy/ds-308/blob/main/labs/D3_3_spoken_briefing.ipynb)
 
 - [ ] Measure your speaking rate (3 min)
 - [ ] Cut the memo to a three-minute script (8 min)
@@ -469,7 +469,7 @@ Lab 3.4 · 25 min
 
 Practise answer, evidence and limit on the practice questions, then answer five unseen challenges from the trainer, one of which the evidence cannot answer, and frame the capstone case.
 
-[D3_4_hard_questions.ipynb](https://colab.research.google.com/github/SDAIAAcademy/ds-308/blob/main/labs/D3_4_hard_questions.ipynb)
+[Open in Colab](https://colab.research.google.com/github/SDAIAAcademy/ds-308/blob/main/labs/D3_4_hard_questions.ipynb)
 
 - [ ] Sort the practice questions by type (3 min)
 - [ ] Answer, evidence and limit for three practice questions (8 min)
