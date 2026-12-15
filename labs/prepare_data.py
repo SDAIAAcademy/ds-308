@@ -2,7 +2,7 @@
 # requires-python = ">=3.11"
 # dependencies = []
 # ///
-"""Write the synthetic Al-Nakhla Health Cluster case into labs/data/.
+"""Write the synthetic case of a regional public health cluster (the case organisation) into labs/data/.
 
     cd labs
     uv run prepare_data.py
@@ -28,7 +28,7 @@ REF = DATA / "reference"
 
 CLINICS = ["Cardiology", "Diabetes and Endocrine", "Ophthalmology", "Orthopaedics", "Paediatrics", "Dermatology"]
 CLINIC_WEIGHT = [0.20, 0.22, 0.17, 0.17, 0.18, 0.06]
-DISTRICTS = ["Al-Rawdah", "Al-Safa", "Al-Nuzha", "Al-Wurud", "Al-Khalij", "Al-Faisaliyah", "Al-Muruj"]
+DISTRICTS = ["D-05", "D-06", "D-04", "D-07", "D-02", "D-01", "D-03"]
 AGE_BANDS = ["0-17", "18-39", "40-59", "60-74", "75+"]
 AGE_WEIGHT = [0.17, 0.27, 0.28, 0.18, 0.10]
 AGE_SHIFT = {"0-17": 0.00, "18-39": 0.03, "40-59": -0.01, "60-74": -0.02, "75+": 0.02}
@@ -134,7 +134,7 @@ def pilot(rng: random.Random) -> list[dict]:
         lead = draw_lead(rng)
         clinic = pick(rng, CLINICS, CLINIC_WEIGHT)
         arm = "reminder" if rng.random() < 0.5 else "control"
-        district = "Wadi Al-Ghaf" if i % 716 == 300 else rng.choice(DISTRICTS)
+        district = "D-08" if i % 716 == 300 else rng.choice(DISTRICTS)
         weekday = rng.choice(WEEKDAYS)
         p = p_no_show(age, lead, True)
         cut = REL_CUT[week] if clinic != "Dermatology" else 0.0
@@ -245,7 +245,7 @@ def main():
     canc_ctl = 100 * sum(r["cancelled_ahead"] == "yes" for r in ctrl) / len(ctrl)
     canc = [r for r in pil if r["cancelled_ahead"] == "yes"]
     refill = 100 * sum(r["slot_refilled"] == "yes" for r in canc) / len(canc)
-    village = [r for r in pil if r["district"] == "Wadi Al-Ghaf"]
+    village = [r for r in pil if r["district"] == "D-08"]
     village_miss = sum(r["status"] == "no_show" for r in village)
     cpv = cost_per_visit(e["diff"], mobile_share)
     cpv_lo = cost_per_visit(e["hi"], mobile_share)
@@ -339,7 +339,7 @@ def main():
          "discard", "Self-selection: people who reply were coming anyway. Not an effect of replying."),
         ("F08", f"The average wait in the clinic lobby was {N['lobby_wait_min']} minutes (2025 patient-flow audit).",
          "discard", "True and important, but it belongs to another decision."),
-        ("F09", f"In Wadi Al-Ghaf, {N['village_miss']} of {N['village_n']} pilot appointments were missed.",
+        ("F09", f"In district D-08, a small village, {N['village_miss']} of {N['village_n']} pilot appointments were missed.",
          "discard", "A small cell: too few to mean anything, and small enough to identify patients. Suppress it."),
         ("F10", f"The effect was {N['early_pp']} points in weeks 1 to 4 and {N['late_pp']} points in weeks 9 to 12 "
                 f"(interval {N['late_lo']} to {N['late_hi']}).",
@@ -419,7 +419,7 @@ def main():
 
     # ---------------- the stakeholder request and the four stakeholders ----------------
     (DATA / "request.md").write_text(
-        "From: Chief Executive, Al-Nakhla Health Cluster\n"
+        "From: Chief Executive, regional health cluster\n"
         "To: Analytics\n"
         "Subject: the reminder pilot\n\n"
         "The analyst,\n\n"
@@ -777,7 +777,7 @@ def mix_shift(base):
 
 
 # --------------------------------------------------------------------------------------------
-# 3. The capstone's second case: Al-Sarawat Education Directorate, a school-transport routing study
+# 3. The capstone's second case: a regional education directorate, a school-transport routing study
 # --------------------------------------------------------------------------------------------
 def capstone():
     rng = random.Random(SEED + 1)
@@ -865,7 +865,7 @@ def capstone():
     write_json(cap / "findings.json", [{"id": i, "text": t} for i, t in cf])
     write_json(cap / "numbers.json", C)
     (cap / "request.md").write_text(
-        "From: Director General, Al-Sarawat Education Directorate\n"
+        "From: Director General, regional education directorate\n"
         "To: the transport analytics team\n"
         "Subject: the routing study\n\n"
         "The routing tool ran on 36 of our 110 bus routes last term. The head of transport operations wants it on every route next term, "

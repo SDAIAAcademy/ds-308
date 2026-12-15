@@ -1,6 +1,6 @@
 # Capstone: the routing study
 
-Al-Sarawat Education Directorate, a fictional directorate of education, tried a routing tool on 36 of its 110
+A fictional regional education directorate (the capstone's case organisation) tried a routing tool on 36 of its 110
 school-bus routes for one term. The Director General needs a recommendation she can take to
 the steering committee: two pages, and ten minutes with the committee. All data here is synthetic.
 

@@ -4,6 +4,7 @@
 
 Source: alignment of the data-science track, so that this course starts where DS-203 ends and covers the communication topics it owns.
 
+- Case names (rule: no invented proper names for case organisations, no real places): the case organisation is now "a regional public health cluster", the capstone's "a regional education directorate", and the districts in the appointment data are coded D-01 to D-08 (D-08 is the small village of finding F09). The helper module is now `health.py`, and quick mode is `HEALTH_QUICK=1`. The data was regenerated from the same seed: every value is unchanged, only the labels.
 - Re-aimed: day 2 session 1 is now "Titles, reference lines and breaks". Chart choice and decluttering are left to DS-203 (one recall slide, `recap-marks-encodings`). New slides `reference-lines`, `series-break-before`, `series-break-why`, `series-break-after` and checkpoint `check-series-break`; removed `remove-what-does-not-serve`, `monthly-before-after`, `mobile-after` and `check-explanatory`.
 - Lab 2.1 rewritten: a finding title and a reference line on the lead-time chart, and a labelled break where the monthly report's definition of missed changed (new data `monthly_report.csv`).
 - Added: two slides on mix shift in day 2 session 4 (`mix-shift-total`, `mix-shift-brief`, new data `phase_one_bands.csv`); the day 3 review checkpoint `review-day2` now tests it.

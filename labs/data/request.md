@@ -1,4 +1,4 @@
-From: Chief Executive, Al-Nakhla Health Cluster
+From: Chief Executive, regional health cluster
 To: Analytics
 Subject: the reminder pilot
 

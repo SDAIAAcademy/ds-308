@@ -34,7 +34,7 @@ reference answers the safety-net cells load are in `labs/data/reference/`.
 | Thursday "best weekday", 5.9 points: the best of seven, picked after the fact | F06, `pilot.csv` `reminder_weekday` | Lab 1.3 step 3 |
 | Repliers miss 3.0%: self-selection, not an effect | F07, `replied_confirm` | Lab 1.3 step 3 |
 | Lobby wait 34 minutes: true, another decision | F08 | Lab 1.3 |
-| Wadi Al-Ghaf, 2 of 7: a small cell to suppress | F09, `district` | Lab 1.3 |
+| District D-08 (a village), 2 of 7: a small cell to suppress | F09, `district` | Lab 1.3 |
 | Intern's model (area under the curve 0.71): not an option | F14 | Lab 1.3 |
 | Dermatology shows no effect: a small, noisy subgroup | F03 | Labs 1.3 and 2.4 |
 | The effect fades in weeks 9 to 12 | F10, `week` | Labs 1.2, 2.2 and 2.4 |
@@ -97,7 +97,7 @@ reference answers the safety-net cells load are in `labs/data/reference/`.
   cannot be answered from the evidence. The five unseen challenges and what a strong answer holds
   are in `solutions/unseen_challenges.md`: keep that page off the screen.
 
-## Capstone: Al-Sarawat Education Directorate
+## Capstone: the education directorate
 
 Data in `labs/capstone/data/`, from the same generator (seed 570). Planted:
 

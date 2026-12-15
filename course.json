@@ -10,7 +10,7 @@
     "ar": "السرد القصصي للبيانات وإحاطات القرار"
   },
   "tagline": "Turn a finished analysis into a recommendation a decision maker can act on, in two pages and ten minutes",
-  "description": "Participants turn a completed analysis into a recommendation a decision maker can act on. Analysts at Al-Nakhla Health Cluster, a fictional regional health provider, have finished a study of missed outpatient appointments and a text-reminder pilot. Participants frame the decision, build an answer-first storyline from fourteen findings of mixed value, redesign exploratory charts to explain, state uncertainty in plain Arabic and English, weigh whether a result is worth its cost on the measure the committee asked for, write a two-page decision memo and give an assessed live briefing to a panel playing the cluster's executives. Chart construction is DS-203.",
+  "description": "Participants turn a completed analysis into a recommendation a decision maker can act on. Analysts at a fictional regional public health cluster (the case organisation) have finished a study of missed outpatient appointments and a text-reminder pilot. Participants frame the decision, build an answer-first storyline from fourteen findings of mixed value, redesign exploratory charts to explain, state uncertainty in plain Arabic and English, weigh whether a result is worth its cost on the measure the committee asked for, write a two-page decision memo and give an assessed live briefing to a panel playing the cluster's executives. Chart construction is DS-203.",
   "track": "data-science",
   "level": 300,
   "badge": {
@@ -67,8 +67,8 @@
     }
   ],
   "case_study": {
-    "name": "Al-Nakhla Health Cluster",
-    "summary": "Al-Nakhla Health Cluster is a fictional regional health provider whose analysts have finished a study of missed outpatient appointments (30,000 appointments in six clinics in 2025) and a randomised 12-week text-reminder pilot (5,012 appointments). Participants frame the decision for the chief executive, sort fourteen findings of mixed value, redesign the charts, put the interval into plain words, write the memo, test whether reminders are worth their cost on the measure the committee asked for, and defend the recommendation. All data is synthetic and generated with a fixed seed."
+    "name": "A regional public health cluster",
+    "summary": "The case organisation is a fictional regional public health cluster whose analysts have finished a study of missed outpatient appointments (30,000 appointments in six clinics in 2025) and a randomised 12-week text-reminder pilot (5,012 appointments). Participants frame the decision for the chief executive, sort fourteen findings of mixed value, redesign the charts, put the interval into plain words, write the memo, test whether reminders are worth their cost on the measure the committee asked for, and defend the recommendation. All data is synthetic and generated with a fixed seed."
   },
   "format": "intensive",
   "format_note": "Intensive: 3 teaching days of four sessions and a capstone day, with guided pre-work and a tracked follow-up task",

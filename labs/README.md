@@ -7,7 +7,7 @@
   later; everything runs on a laptop processor, with no model download.
 
 Each lab starts from the files in `data/`: none needs the output of another lab. An exercise you skip is replaced
-by its reference result (`data/reference/`), so every later cell still runs. Set `NAKHLA_QUICK=1` for a faster run
+by its reference result (`data/reference/`), so every later cell still runs. Set `HEALTH_QUICK=1` for a faster run
 of the bootstrap in Lab 2.3.
 
 The AI-tutor cells use a free hosted model through OpenRouter when the key

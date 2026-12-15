@@ -17,7 +17,7 @@
 # **AI policy: AI-tutor.** Build the charts yourself; ask the tutor about your titles if you like.
 #
 # **Reference state.** `data/appointments_2025.csv`, `data/monthly_report.csv` and the two exploratory charts in
-# `nakhla.exploratory()`. Nothing from Day 1.
+# `health.exploratory()`. Nothing from Day 1.
 #
 # **Tasks**
 # - [ ] 1 · Audit the two exploratory charts (4')
@@ -39,13 +39,13 @@ if IN_COLAB:
     os.chdir("/content/data-storytelling/labs")
     subprocess.run([sys.executable, "-m", "pip", "install", "-q", "-r", "requirements-colab.txt"], check=True)
 else:
-    while not Path("nakhla.py").exists() and Path.cwd() != Path.cwd().parent:
+    while not Path("health.py").exists() and Path.cwd() != Path.cwd().parent:
         os.chdir("..")  # solutions/ notebooks run from labs/
 sys.path.insert(0, os.getcwd())
 
 import pandas as pd
 import altair as alt
-import nakhla as U
+import health as U
 
 base = U.csv("appointments_2025")
 report = U.csv("monthly_report")

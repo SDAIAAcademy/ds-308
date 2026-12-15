@@ -1,9 +1,9 @@
 """Helpers shared by every lab of Data Storytelling and Decision Briefings (DS-308).
 
-The case: Al-Nakhla Health Cluster, a fictional regional health provider, its 2025 outpatient
+The case: a fictional regional public health cluster (the case organisation), its 2025 outpatient
 appointments and a randomised text-reminder pilot. All data is synthetic (prepare_data.py).
 
-    import nakhla as U
+    import health as U
     df = U.csv("pilot")            # a DataFrame from data/pilot.csv
     U.check(cond, "what is true")  # prints a tick, or stops with what went wrong
     U.tutor(draft, "what to look at")   # AI-tutor feedback from a free hosted model, or a stand-in
@@ -25,7 +25,7 @@ import pandas as pd
 LABS = Path(__file__).resolve().parent
 DATA = LABS / "data"
 OUT = LABS / "out"
-QUICK = os.getenv("NAKHLA_QUICK", "0") == "1"
+QUICK = os.getenv("HEALTH_QUICK", "0") == "1"
 
 
 def _load_env():
@@ -47,7 +47,7 @@ _load_env()
 
 # ------------------------------------------------------------------ data
 def pick(full, quick):
-    """The small value in quick mode (NAKHLA_QUICK=1), the full one otherwise."""
+    """The small value in quick mode (HEALTH_QUICK=1), the full one otherwise."""
     return quick if QUICK else full
 
 

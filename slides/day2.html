@@ -55,7 +55,7 @@
       <li><b>Is 27% high?</b> Nothing on the chart says what a normal rate is</li>
     </ul>
   </div>
-  <aside class="notes"><p>Drawn by nakhla.exploratory("lead"), the "before" of Lab 2.1. Ask the room: is the tallest bar bad? Someone will say "compared with what?". That is the question a reference line answers. The order and colours are DS-203 fixes; do not spend time on them here.</p></aside>
+  <aside class="notes"><p>Drawn by health.exploratory("lead"), the "before" of Lab 2.1. Ask the room: is the tallest bar bad? Someone will say "compared with what?". That is the question a reference line answers. The order and colours are DS-203 fixes; do not spend time on them here.</p></aside>
 </section>
 
 <section class="slide" id="title-states-finding" data-label="Titles" data-lo="LO3">
@@ -91,7 +91,7 @@
   <div class="kicker">Lab 2.1, the lead-time chart</div>
   <h2>Same bars: a finding title and the average the reader compares against</h2>
   <div class="figure"><img src="../assets/fig-lead-after.svg" width="1300" alt="Bar chart titled: appointments booked over 30 days ahead were missed 27.4% of the time, well above the 19.7% average. Grey bars in order of days with a dashed line at 19.7% labelled 2025 average"/></div>
-  <aside class="notes"><p>Two bands sit above the line and two below: the reader sees that at once, without reading a value. The lab checks the line and its label with nakhla.chart_audit and the chart's layers.</p></aside>
+  <aside class="notes"><p>Two bands sit above the line and two below: the reader sees that at once, without reading a value. The lab checks the line and its label with health.chart_audit and the chart's layers.</p></aside>
 </section>
 
 <section class="slide" id="series-break-before" data-label="The report" data-lo="LO3">
@@ -105,7 +105,7 @@
       <li>Nothing on the chart says what happened in July</li>
     </ul>
   </div>
-  <aside class="notes"><p>Drawn by nakhla.exploratory("report") from data/monthly_report.csv. Ask: what would the committee conclude? That patients got worse at keeping appointments in the second half of the year, just as reminders are being proposed.</p></aside>
+  <aside class="notes"><p>Drawn by health.exploratory("report") from data/monthly_report.csv. Ask: what would the committee conclude? That patients got worse at keeping appointments in the second half of the year, just as reminders are being proposed.</p></aside>
 </section>
 
 <section class="slide" id="series-break-why" data-label="The definition" data-lo="LO3">
@@ -348,7 +348,7 @@
 </section>
 
 <section class="slide lab" id="lab-2-3" data-auto="lab" data-lab="2.3">
-  <aside class="notes"><p>The bootstrap runs 4,000 resamples, or 400 in quick mode (NAKHLA_QUICK=1): either finishes in seconds. The jargon check is strict on purpose: "pp" and "95%" fail it. For the timed test, the notebook holds an example restatement; replace it with what the real reader said.</p></aside>
+  <aside class="notes"><p>The bootstrap runs 4,000 resamples, or 400 in quick mode (HEALTH_QUICK=1): either finishes in seconds. The jargon check is strict on purpose: "pp" and "95%" fail it. For the timed test, the notebook holds an example restatement; replace it with what the real reader said.</p></aside>
 </section>
 
 <!-- ======================= SESSION 4 ======================= -->
@@ -393,7 +393,7 @@ breakeven = 100 * annual / (60 * reminded)</code></pre>
     <tr class="hl"><td>Weeks 9 to 12 only</td><td class="num">1.9</td><td class="num">76</td></tr>
   </table>
   <p class="small mt">The ceiling is SAR 60 per extra attended visit.</p>
-  <aside class="notes"><p>Each scenario is computed from pilot.csv with nakhla.pilot_effect() and priced with nakhla.cost_per_visit(). The third scenario may be noise, but it is the one that would reverse the recommendation, so it is priced and named. Scenarios beat a single number because they show what is at stake.</p></aside>
+  <aside class="notes"><p>Each scenario is computed from pilot.csv with health.pilot_effect() and priced with health.cost_per_visit(). The third scenario may be noise, but it is the one that would reverse the recommendation, so it is priced and named. Scenarios beat a single number because they show what is at stake.</p></aside>
 </section>
 
 <section class="slide" id="cost-curve" data-label="Curve" data-lo="LO4">

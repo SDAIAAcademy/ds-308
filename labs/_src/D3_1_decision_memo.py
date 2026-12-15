@@ -37,13 +37,13 @@ if IN_COLAB:
     os.chdir("/content/data-storytelling/labs")
     subprocess.run([sys.executable, "-m", "pip", "install", "-q", "-r", "requirements-colab.txt"], check=True)
 else:
-    while not Path("nakhla.py").exists() and Path.cwd() != Path.cwd().parent:
+    while not Path("health.py").exists() and Path.cwd() != Path.cwd().parent:
         os.chdir("..")  # solutions/ notebooks run from labs/
 sys.path.insert(0, os.getcwd())
 
 import re
 import pandas as pd
-import nakhla as U
+import health as U
 
 # %% [markdown]
 # ## 1 · The template, the storyline and the ledger (3')
