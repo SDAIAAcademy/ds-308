@@ -24,7 +24,7 @@ reference answers the safety-net cells load are in `labs/data/reference/`.
 | Slots that served a patient, control / reminder | 80.6% / 83.8%: a gain of 3.2 points (1.1 to 5.3) | `pilot.csv` status and `slot_refilled`, ledger |
 | Priced on slots served | SAR 44 per extra visit; expected net value SAR 239,000 a year; 22% chance below the break-even | ledger, `reference/value_objective.json` |
 | Reminders for bookings over 30 days ahead only | 5.8 points (0.9 to 10.8), 1,141 appointments; SAR 106 per extra visit | ledger |
-| Monthly report, June to July 2025 | +4.3 points, of which about 2.5 is the new definition | `monthly_report.csv`, `reference/chart_findings.json` |
+| Monthly report, June to July 2025 | +4.3 points, of which 2.3 is the new definition (about 2.5 over the three months counted both ways) | `monthly_report.csv`, `reference/chart_findings.json` |
 | Mix shift, Q4 2025 to Q1 2026 (rehearsal) | total 19.3% to 20.4%, every band lower, 18.0% at the Q4 mix | `phase_one_bands.csv`, `reference/mix_shift.json` |
 
 ## Planted problems and the lab that finds each
@@ -61,7 +61,8 @@ reference answers the safety-net cells load are in `labs/data/reference/`.
 
 - **Lab 2.1.** Miss rate by lead-time band 11.4%, 18.6%, 21.7%, 27.4%, against the 2025 average of
   19.7% (the reference line). The published report rises 4.3 points from June (20.0%) to July (24.3%);
-  in the three months counted both ways the new definition adds 2.3, 2.7 and 2.6 points (about 2.5).
+  in the three months counted both ways the new definition adds 2.3, 2.7 and 2.6 points (about 2.5), so in July
+  2.3 of the 4.3 points is the new definition and 2.0 is a rise on the old one (22.0% against 20.0%).
   Accept any rebuild that keeps both segments, labels each definition and marks July; reject a
   joined line, a footnote only, or dropped months.
 - **Lab 2.2.** Miss rates by block, no reminder and with a reminder: 18.7 and 12.5, 19.1 and 13.4,

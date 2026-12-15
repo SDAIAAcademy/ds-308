@@ -117,7 +117,7 @@
     <tr><td>August</td><td>20.2%</td><td>22.9%</td><td>2.7</td></tr>
     <tr><td>September</td><td>18.7%</td><td>21.3%</td><td>2.6</td></tr>
   </table>
-  <p class="small mt">Three months were counted both ways while the systems overlapped. About 2.5 of the 4.3 points is the new definition; on the old one, July rose 2.0 points from June.</p>
+  <p class="small mt">Three months were counted both ways while the systems overlapped: the new definition adds 2.3 to 2.7 points, about 2.5. In July it is 2.3 of the 4.3 points; on the old definition, July rose 2.0 points from June.</p>
   <aside class="notes"><p>From data/monthly_report.csv, rows marked published "no". A change of instrument or definition is common: a new survey question, a new coding standard, a new booking system. The bridge months are what let you say how big the change is; ask the data owner for them.</p></aside>
 </section>
 
@@ -437,7 +437,7 @@ breakeven = 100 * annual / (60 * reminded)</code></pre>
 </section>
 
 <section class="slide" id="mix-shift-total" data-label="Mix shift" data-lo="LO4">
-  <div class="kicker">Reading the monitoring after rollout</div>
+  <div class="kicker">Recall from DS-203: when the total reverses</div>
   <h2>The total can rise while every kind of booking is missed less</h2>
   <table class="t small">
     <tr><th>Booked ahead</th><th class="num">Share, Q4 2025</th><th class="num">Missed, Q4 2025</th><th class="num">Share, Q1 2026</th><th class="num">Missed, Q1 2026</th></tr>
@@ -448,7 +448,7 @@ breakeven = 100 * annual / (60 * reminded)</code></pre>
     <tr><td><b>All appointments</b></td><td class="num">100%</td><td class="num"><b>19.3%</b></td><td class="num">100%</td><td class="num"><b>20.4%</b></td></tr>
   </table>
   <p class="small mt">Every band fell by 0.9 to 1.9 points. The total rose 1.1 points, because bookings over 30 days ahead, the ones missed most, went from about a fifth of appointments to almost half.</p>
-  <aside class="notes"><p>A rehearsal with synthetic figures (data/phase_one_bands.csv): the last quarter of 2025 from the appointments table, and a first quarter of phase one in which a new booking rule opened appointments up to 60 days ahead. This is a mix shift, the pattern behind Simpson's paradox. Ask: what would a committee member say on seeing only the bottom row?</p></aside>
+  <aside class="notes"><p>A rehearsal with synthetic figures (data/phase_one_bands.csv): the last quarter of 2025 from the appointments table, and a first quarter of phase one in which a new booking rule opened appointments up to 60 days ahead. This is a mix shift, the pattern behind Simpson's paradox, taught with the fixed-mix rate in DS-203 (when the total reverses); this slide only recalls it, and the next one is how to brief it. Ask: what would a committee member say on seeing only the bottom row?</p></aside>
 </section>
 
 <section class="slide" id="mix-shift-brief" data-label="Like for like" data-lo="LO4">

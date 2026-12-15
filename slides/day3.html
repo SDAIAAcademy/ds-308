@@ -149,14 +149,14 @@ U.check(not missing,
 </section>
 
 <section class="slide" id="significance-vs-value" data-label="Two questions" data-lo="LO4">
-  <div class="kicker">Two different questions</div>
+  <div class="kicker">Builds on DS-201: practical significance</div>
   <h2>Significance asks "is it zero?"; value asks "is it worth what it costs?"</h2>
   <div class="cols cols-2">
     <div class="card c-navy"><h4>Significance</h4><p class="small mb0">Whether the interval excludes zero. "p &lt; 0.05" is a convention about chance, not about price or size.</p></div>
     <div class="card c-teal"><h4>Value</h4><p class="small mb0">The gain times what one unit is worth, minus the cost, across the whole interval.</p></div>
   </div>
   <div class="callout tip mt"><b>Rule.</b> Decide on expected value, with the interval beside it, not on p &lt; 0.05.</div>
-  <aside class="notes"><p>The American Statistical Association's 2016 statement on p-values says a p-value does not measure the size of an effect or the importance of a result, and that decisions should not be based only on whether it passes a threshold. Source: Wasserstein and Lazar (2016), The American Statistician, doi.org/10.1080/00031305.2016.1154108.</p></aside>
+  <aside class="notes"><p>DS-201 (effect size and practical significance) set the interval against zero and against a threshold; here the threshold is a price, and the whole interval is priced. The American Statistical Association's 2016 statement on p-values says a p-value does not measure the size of an effect or the importance of a result, and that decisions should not be based only on whether it passes a threshold. Source: Wasserstein and Lazar (2016), The American Statistician, doi.org/10.1080/00031305.2016.1154108.</p></aside>
 </section>
 
 <section class="slide" id="clear-not-worth-it" data-label="Clear, not worth it" data-lo="LO4">
@@ -189,7 +189,7 @@ U.check(not missing,
 </section>
 
 <section class="slide" id="expected-value" data-label="Expected value" data-lo="LO4">
-  <div class="kicker">Weigh the whole range</div>
+  <div class="kicker">Builds on DS-201: expected value</div>
   <h2>Expected value and the chance of a loss use the whole interval</h2>
   <div class="cols cols-2">
     <pre class="code s" data-file="Lab 3.2 · step 4"><code class="language-python">net = 60 * gain / 100 * reminders - annual_cost
@@ -201,7 +201,7 @@ loss = ((60 * g / 100 * reminders - annual_cost) &lt; 0).mean()</code></pre>
       <li>On missed appointments: about SAR 630,000 a year; 2 chances in 100 of a loss</li>
     </ul>
   </div>
-  <aside class="notes"><p>The normal draws stand for the interval: centre at the estimate, spread at the standard error. A bootstrap would do the same job. The point is the pair of numbers the committee can use: what it is worth on average, and how likely it is to lose money.</p></aside>
+  <aside class="notes"><p>DS-201 (relative change and small groups) priced a decision by its expected value; here the same arithmetic goes into the memo with the chance of a loss beside it. The normal draws stand for the interval: centre at the estimate, spread at the standard error. A bootstrap would do the same job. The point is the pair of numbers the committee can use: what it is worth on average, and how likely it is to lose money.</p></aside>
 </section>
 
 <section class="slide" id="stated-objective" data-label="Objective" data-lo="LO5">
@@ -252,7 +252,7 @@ loss = ((60 * g / 100 * reminders - annual_cost) &lt; 0).mean()</code></pre>
     <tr><td>Monitor</td><td>The miss-rate gap</td><td>Slots served, and the refill rate</td></tr>
   </table>
   <p class="small mt">The lever: at 90% of cancelled slots refilled, the gain would be about 4.2 points.</p>
-  <aside class="notes"><p>The revised memo is data/reference_memo.md, which Sessions 3 and 4 start from. The 90% figure is the lab's stretch: the gain among booked patients who came (0.6 points) plus 90% of the rise in cancellations (4.0 points).</p></aside>
+  <aside class="notes"><p>The revised memo is data/reference_memo.md, which Sessions 3 and 4 start from. The 90% figure is the lab's stretch: the gain among booked patients who came (0.6 points) plus 90% of the 4.0-point rise in cancellations (3.6 points).</p></aside>
 </section>
 
 <section class="slide" id="check-value" data-lo="LO4">
