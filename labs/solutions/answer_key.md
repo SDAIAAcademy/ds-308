@@ -20,7 +20,12 @@ reference answers the safety-net cells load are in `labs/data/reference/`.
 | Cost per extra attended visit | SAR 31 (21 to 56 across the interval); ceiling SAR 60 | F02, `costs.json` |
 | Break-even effect at the ceiling | 2.4 points | ledger |
 | Effect by four-week block | 6.2, 5.7, 1.9 points | F10 |
-| Dermatology | 0.3 points, 301 appointments, interval -8.1 to 8.8 | F03 |
+| Dermatology | 0.3 points, 301 appointments, interval -8.1 to 8.8; one extra message pays above 0.12 points | F03, `costs.json` |
+| Slots that served a patient, control / reminder | 80.6% / 83.8%: a gain of 3.2 points (1.1 to 5.3) | `pilot.csv` status and `slot_refilled`, ledger |
+| Priced on slots served | SAR 44 per extra visit; expected net value SAR 239,000 a year; 22% chance below the break-even | ledger, `reference/value_objective.json` |
+| Reminders for bookings over 30 days ahead only | 5.8 points (0.9 to 10.8), 1,141 appointments; SAR 106 per extra visit | ledger |
+| Monthly report, June to July 2025 | +4.3 points, of which 2.3 is the new definition (about 2.5 over the three months counted both ways) | `monthly_report.csv`, `reference/chart_findings.json` |
+| Mix shift, Q4 2025 to Q1 2026 (rehearsal) | total 19.3% to 20.4%, every band lower, 18.0% at the Q4 mix | `phase_one_bands.csv`, `reference/mix_shift.json` |
 
 ## Planted problems and the lab that finds each
 
@@ -29,12 +34,15 @@ reference answers the safety-net cells load are in `labs/data/reference/`.
 | Thursday "best weekday", 5.9 points: the best of seven, picked after the fact | F06, `pilot.csv` `reminder_weekday` | Lab 1.3 step 3 |
 | Repliers miss 3.0%: self-selection, not an effect | F07, `replied_confirm` | Lab 1.3 step 3 |
 | Lobby wait 34 minutes: true, another decision | F08 | Lab 1.3 |
-| Wadi Al-Ghaf, 2 of 7: a small cell to suppress | F09, `district` | Lab 1.3 |
+| District D-08 (a village), 2 of 7: a small cell to suppress | F09, `district` | Lab 1.3 |
 | Intern's model (area under the curve 0.71): not an option | F14 | Lab 1.3 |
 | Dermatology shows no effect: a small, noisy subgroup | F03 | Labs 1.3 and 2.4 |
 | The effect fades in weeks 9 to 12 | F10, `week` | Labs 1.2, 2.2 and 2.4 |
 | Patients without a mobile were excluded from the pilot | F05 | Labs 1.2, 2.4 and 3.1 |
-| Seven errors in Raqim's summary | `raqim_summary.md`, `reference/raqim_errors.json` | Lab 3.2 |
+| The July jump in the monthly report is a change of definition | `monthly_report.csv` | Lab 2.1 step 4 |
+| The total rises while every booking band falls: a mix shift | `phase_one_bands.csv` | Day 2 Session 4; Day 3 review |
+| The miss rate moved more than slots that served a patient | `pilot.csv` `status`, `slot_refilled` | Lab 3.2 step 3 |
+| A significant option that is not worth it; an unclear one that is | `pilot.csv` `lead_days`, `clinic` | Lab 3.2 steps 1 and 2 |
 
 ## Day 1
 
@@ -51,9 +59,12 @@ reference answers the safety-net cells load are in `labs/data/reference/`.
 
 ## Day 2
 
-- **Lab 2.1.** Miss rate by lead-time band 11.4%, 18.6%, 21.7%, 27.4%; monthly miss rate 18.3% to
-  22.0%; share without a mobile by age band 5.0%, 2.8%, 5.5%, 20.3%, 51.3% (75 or over). The
-  third chart surprises: the analysts drew counts, which hid the share.
+- **Lab 2.1.** Miss rate by lead-time band 11.4%, 18.6%, 21.7%, 27.4%, against the 2025 average of
+  19.7% (the reference line). The published report rises 4.3 points from June (20.0%) to July (24.3%);
+  in the three months counted both ways the new definition adds 2.3, 2.7 and 2.6 points (about 2.5), so in July
+  2.3 of the 4.3 points is the new definition and 2.0 is a rise on the old one (22.0% against 20.0%).
+  Accept any rebuild that keeps both segments, labels each definition and marks July; reject a
+  joined line, a footnote only, or dropped months.
 - **Lab 2.2.** Miss rates by block, no reminder and with a reminder: 18.7 and 12.5, 19.1 and 13.4,
   17.9 and 16.0 (gaps 6.2, 5.7, 1.9 points). The last block's interval crosses zero (-1.7 to 5.5):
   "reminders stopped working" is not supported; "check monthly" is.
@@ -67,23 +78,27 @@ reference answers the safety-net cells load are in `labs/data/reference/`.
 
 ## Day 3
 
-- **Lab 3.1.** Reference sections: `reference/memo_sections.json`; the full reference memo is
-  `data/reference_memo.md` (504 words, every number in the ledger). The checks: the
+- **Lab 3.1.** Reference sections: `reference/memo_sections.json` (the Session 1 draft, SAR 31 per
+  extra visit on missed appointments); the full reference memo, `data/reference_memo.md` (578 words,
+  every number in the ledger), is the memo after the Lab 3.2 revision. The checks: the
   recommendation leads with the action and fits 90 words; three evidence points each name a
   finding; every number traces to the ledger.
-- **Lab 3.2.** Raqim's summary holds seven planted errors (`reference/raqim_errors.json`): 5,200
-  appointments (altered, truth 5,012); "a reduction of 46%" (wrong unit: 4.6 points, relative 25%);
-  interval 4.0 to 5.2 (altered, truth 2.5 to 6.6); "Every clinic benefited" (overstated:
-  Dermatology 0.3 points); SAR 22 (altered, truth 31); SAR 3.2 million a year (invented); 21% without
-  a mobile (altered, truth 11.9%). Eight of the fifteen numbers extracted are not in the ledger;
-  "95%" is the interval's level, not an error.
-- **Lab 3.3.** Reference script 325 words: 2.8 minutes at 116 words a minute (a 58-word paragraph
+- **Lab 3.2.** Far-ahead only: 5.8 points (0.9 to 10.8), clearly above zero, at SAR 106 per extra
+  visit (fee spread over 22.0% of the reminders). Dermatology: 0.3 points (-8.1 to 8.8), not
+  significant, but one extra message pays above 0.12 points. Slots that served a patient: 80.6% and
+  83.8%, a gain of 3.2 points (1.1 to 5.3), against 4.6 fewer missed: reminded patients cancelled
+  ahead more often (6.1% against 2.1%) and 62% of cancelled slots were refilled. Priced on slots
+  served: SAR 44 per extra visit; expected net value about SAR 239,000 a year; about 21% of 10,000
+  normal draws (seed 4) fall below the break-even (the ledger's 22% is the exact normal
+  probability). On missed appointments the same chance is about 2%. Stretch: at 90% refilled, 4.2
+  points and SAR 34. The revised lines are in `reference/value_objective.json`.
+- **Lab 3.3.** Reference script 321 words: 2.8 minutes at 116 words a minute (a 58-word paragraph
   read in 30 seconds). The answer and a number fall in the first 30 seconds.
 - **Lab 3.4.** Practice types are in `reference/challenge_types.json`; C5 (emergency admissions)
   cannot be answered from the evidence. The five unseen challenges and what a strong answer holds
   are in `solutions/unseen_challenges.md`: keep that page off the screen.
 
-## Capstone: Al-Sarawat Education Directorate
+## Capstone: the education directorate
 
 Data in `labs/capstone/data/`, from the same generator (seed 570). Planted:
 

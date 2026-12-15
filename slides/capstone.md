@@ -1,7 +1,7 @@
 ---
 course: "Data Storytelling and Decision Briefings"
 code: "DS-308"
-version: "2027.1.0"
+version: "2027.2.0"
 deck: "capstone"
 day: 4
 language: "en"
@@ -30,7 +30,7 @@ Data Science Track · 3 teaching days + capstone day · 10 min talk and demo · 
 - **Briefings**: ten minutes each, then five minutes of questions from the panel
 - **Review and closing**: the panel's review, what comes next
 
-#### [capstone#the-brief] Al-Sarawat Education Directorate: should the routing tool run on every bus route?
+#### [capstone#the-brief] A regional education directorate: should the routing tool run on every bus route?
 
 *The case*
 
@@ -41,16 +41,16 @@ Data Science Track · 3 teaching days + capstone day · 10 min talk and demo · 
 - The licence cost and the rule on the longest ride
 - The analysts' number ledger
 
-#### [capstone#deliverables] A public repository: the memo, the charts, the log, the history
+#### [capstone#deliverables] A public repository: the memo, the charts, the ledger, the history
 
 *What you submit*
 
 - **The memo.** Two pages, the six sections of the template
 - **The charts.** Source code or specs, in Arabic and English
-- **Verification log.** Every number checked; every error found, by kind
+- **Number ledger.** Every number in the memo, with its unit and source
 - **Drafting history.** Commits that show how the memo was written
 
-> **AI policy.** AI-full for polishing the memo, provided every number is checked and logged. The briefing and its answers are unaided.
+> **AI policy.** AI-full for polishing the memo, provided every number is traced to the ledger. The briefing and its answers are unaided.
 
 #### [capstone#rubric] Six criteria, 100 points
 
@@ -61,8 +61,8 @@ Data Science Track · 3 teaching days + capstone day · 10 min talk and demo · 
 | Decision framed, recommendation first | 20% |
 | Evidence chosen, grouped and sourced | 20% |
 | Explanatory charts in Arabic and English | 15% |
-| Uncertainty, limits and harm, in plain words | 15% |
-| Every number verified and logged | 10% |
+| Uncertainty, value, limits and harm, in plain words | 15% |
+| Every number traced to the ledger | 10% |
 | The briefing and the answers | 20% |
 
 #### [capstone#course-result] Three assessed pieces make the course result
@@ -133,7 +133,7 @@ Rehearse once against a timer, open your charts on this screen, check your repos
 
 *After the course*
 
-- **The follow-up task:** brief one real decision at work with a two-page memo and a verification log, and share it with your trainer
+- **The follow-up task:** brief one real decision at work with a two-page memo and its number ledger, and share it with your trainer
 - **Your memo and charts stay yours:** keep the repository as a portfolio piece
 - **Next Academy courses:** DS-310 Problem Framing and Analytical Review, and the DS-390 Data Science Practicum
 

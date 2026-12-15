@@ -1,7 +1,7 @@
 ---
 course: "Data Storytelling and Decision Briefings"
 code: "DS-308"
-version: "2027.1.0"
+version: "2027.2.0"
 deck: "day3"
 day: 3
 language: "en"
@@ -28,20 +28,20 @@ Data Science Track · 3 teaching days + capstone day · 4 sessions · 4 labs · 
 *Today*
 
 - **Session 1 · The two-page memo**: A memo the decision maker can act on: recommendation, evidence, uncertainty, alternatives, what to monitor, limits
-- **Session 2 · Checking AI-drafted material**: Assistants alter and invent numbers fluently: extract every number, match it to its source, log every error
+- **Session 2 · Significance, value and the stated objective**: A clear effect can be worth less than it costs and an unclear one can be a good bet; decide on expected value, measured on what the decision maker asked for
 - **Session 3 · Spoken briefings**: A briefing is not the memo read aloud: answer first, signposts, timing, and saying what is not known
 - **Session 4 · Handling hard questions**: Answer, evidence, limit; and when the evidence cannot answer, say so and say how you would find out
 
-#### [day3#review-day2] How do you state the pilot's result for the chief executive?
+#### [day3#review-day2] The total rose while every band fell. What do you brief?
 
 *Review of Day 2*
 
-**Question:** The pilot's effect is 4.6 points, with a 95% interval of 2.5 to 6.6. Which sentence goes in the memo's body?
+**Question:** In phase one's first quarter every booking band was missed less, yet the total rose from 19.3% to 20.4%. Far-ahead bookings went from 22% to 45%; at last quarter's mix the rate is 18.0%. What do you say first?
 
-- A. 4.6 pp (95% CI 2.5 to 6.6)
-- B. About 5 fewer missed in every 100 appointments, somewhere between 3 and 7
-- C. Reminders very likely reduce missed appointments
-- D. A 25% reduction in missed appointments
+- A. Missed appointments rose 1.1 points, so phase one is not working
+- B. Every band was missed less; at last quarter's mix the rate fell to 18.0%
+- C. Report only the like-for-like 18.0% and leave the total out
+- D. The rate fell about 1.4 points, the average of the four band changes
 
 ### Session 1: The two-page memo
 
@@ -95,7 +95,7 @@ Data Science Track · 3 teaching days + capstone day · 4 sessions · 4 labs · 
 | `breakeven_pp` | 2.4 | points | costs.json; computed |
 | `nomobile_share` | 11.9 | % | F05 |
 
-Four of the 42 rows of `labs/data/ledger.csv`.
+Four of the 52 rows of `labs/data/ledger.csv`.
 
 #### [day3#trace-every-number] Trace every number before anyone else reads the draft
 
@@ -124,7 +124,7 @@ U.check(not missing,
 
 *The limit is the point*
 
-- **504** words in the reference memo
+- **578** words in the reference memo
 - **6** sections
 - **0** numbers outside the ledger
 
@@ -156,99 +156,142 @@ Draft the memo's recommendation and evidence sections from the two-page template
 - [ ] Check the length and save (2 min)
 - [ ] ✱ Stretch: Draft the alternatives section
 
-### Session 2: Checking AI-drafted material
+### Session 2: Significance, value and the stated objective
 
-#### [day3#s2] Checking AI-drafted material
+#### [day3#s2] Significance, value and the stated objective
 
 *Session 2*
 
-- Extract every number and its unit from a draft
-- Match each number to its source and classify the errors
-- Keep a verification log a reviewer can audit
+- Tell whether a result is significant from whether it is worth its cost
+- Weigh an option by expected value and the chance of a loss, using the interval
+- Measure the stated objective, not the proxy that moved most
 
-#### [day3#raqim-reads-well] Raqim's summary reads well, and seven of its claims are wrong
+#### [day3#breakeven-recall] The memo's cost line clears yesterday's break-even by 0.1 points
 
-*An assistant-drafted summary*
+*Recall from Day 2*
 
-- "The 12-week text-reminder pilot covered 5,200 appointments. Missed appointments fell from 18.6% to 14.0%, a reduction of 46% (95% interval 4.0 to 5.2 points). Every clinic benefited."
+- **2.4** points: below it, an extra visit costs over SAR 60
+- **2.5 to 6.6** points fewer missed appointments, the pilot's range
+- **SAR 31** per extra visit in the Session 1 memo
 
-The first paragraph of `labs/data/raqim_summary.md`.
+Two checks: is a clear result a good buy, and was the right thing measured?
 
-#### [day3#four-kinds] Four kinds of error, each with its own way of hiding
+#### [day3#significance-vs-value] Significance asks "is it zero?"; value asks "is it worth what it costs?"
 
-*How drafted numbers go wrong*
+*Builds on DS-201: practical significance*
 
-- **Altered.** A real number, changed: 5,012 became 5,200
-- **Wrong unit.** 4.6 points became "a reduction of 46%"
-- **Invented.** "SAR 3.2 million a year": never computed
-- **Overstated.** "Every clinic benefited": no number, still false
+- **Significance.** Whether the interval excludes zero. "p < 0.05" is a convention about chance, not about price or size.
+- **Value.** The gain times what one unit is worth, minus the cost, across the whole interval.
 
-#### [day3#extract-match-log] Extract every number, match it to its source, log every error
+> **Rule.** Decide on expected value, with the interval beside it, not on p < 0.05.
 
-*The method*
+#### [day3#clear-not-worth-it] Clear but not worth it: reminders for far-ahead bookings only
 
-1. **1 · Extract** every number with its unit
-2. **2 · Match** each against the ledger
-3. **3 · Read** the claims with no number
-4. **4 · Log** claim, kind, truth
+*Lab 3.2, step 1*
 
-#### [day3#match-results] Eight of fifteen numbers are not in the ledger, and one of those is not an error
+- **5.8** points fewer missed (0.9 to 10.8): clearly above zero
+- **22.0%** of appointments are booked over 30 days ahead
+- **SAR 106** per extra visit, against a ceiling of SAR 60
 
-*Lab 3.2, steps 2 and 3*
+A fixed fee over a fifth of the reminders: almost twice the ceiling per visit.
 
-| In the draft | In the ledger |
-| --- | --- |
-| 5,200 appointments | 5,012 |
-| 46% | 4.6 points; relative 25% |
-| 4.0 to 5.2 points | 2.5 to 6.6 |
-| SAR 22 | SAR 31 |
-| 21% without a mobile | 11.9% |
-| 95% | the interval's level: not an error |
+#### [day3#unclear-worth-it] Unclear but worth it: the next message in Dermatology
 
-#### [day3#narrowed-interval] A narrowed interval makes the result look surer than it is
+*Lab 3.2, step 2*
 
-*The most dangerous error*
+- Dermatology alone: 0.3 points, between −8.1 and 8.8. Not significant
+- With the platform bought, one more message costs SAR 0.07
+- It pays above 0.07 / 60 = **0.12 points**
 
-| Item | Value |
-| --- | --- |
-| Ledger | 2.5 to 6.6 |
-| Raqim | 4.0 to 5.2 |
+- **SAR 70** of messages per 1,000 appointments
+- **SAR 2,760** of visits per 1,000, if it behaves like the cluster
 
-Width of the 95% interval, in points: 4.1 in the analysis, 1.2 in the draft.
+#### [day3#expected-value] Expected value and the chance of a loss use the whole interval
 
-#### [day3#genai-guideline] Government guidance asks users to verify generative AI output before official use
+*Builds on DS-201: expected value*
 
-*The national reference*
+```python
+# file: Lab 3.2 · step 4
+net = 60 * gain / 100 * reminders - annual_cost
+g = rng.normal(gain, se, 10_000)   # plausible gains
+loss = ((60 * g / 100 * reminders - annual_cost) < 0).mean()
+```
 
-- SDAIA's Generative AI Guideline for Government warns that outputs may be inaccurate, outdated or misleading
-- It asks users to check accuracy, especially in official reports, and to keep a person reviewing results in decisions that affect people
-- The course's policy follows it: AI-full for polishing the capstone memo, with every number checked and logged
+- Expected net value: the net value at the estimate
+- Chance of a loss: the share of plausible gains below the break-even
+- On missed appointments: about SAR 630,000 a year; 2 chances in 100 of a loss
 
-#### [day3#check-verify] What kind of error is "a reduction of 46%"?
+#### [day3#stated-objective] The committee asked for visits; the pilot reported missed appointments
+
+*Measure what was asked*
+
+- **The proxy.** The missed-appointment rate: easy to count, and the pilot's headline.
+- **The stated objective.** Slots that served a patient: the booked patient came, or the slot went to someone else. Finance pays per visit.
+
+> **What goes wrong.** A reminder turns a miss into a cancellation; if nobody takes the slot, no extra patient is seen.
+
+#### [day3#proxy-moved-more] Missed appointments fell 4.6 points; slots that served a patient rose 3.2
+
+*Lab 3.2, step 3*
+
+| In the pilot | Without a reminder | With a reminder |
+| --- | --- | --- |
+| Missed | 18.6% | 14.0% |
+| Cancelled ahead | 2.1% | 6.1% |
+| The booked patient came | 79.3% | 79.9% |
+| Slot served a patient | 80.6% | 83.8% |
+
+Most of the drop became cancellations, and 62% of cancelled slots were refilled. Gain: 3.2 points (1.1 to 5.3).
+
+#### [day3#priced-on-objective] On slots served: SAR 44 per extra visit, and about a 1 in 5 chance of falling short
+
+*The same option, priced on what was asked*
+
+| Measure | Gain, points | SAR per extra visit | Expected net value a year | Chance below break-even |
+| --- | --- | --- | --- | --- |
+| Missed appointments | 4.6 (2.5 to 6.6) | 31 | about SAR 630,000 | about 2 in 100 |
+| Slots that served a patient | 3.2 (1.1 to 5.3) | 44 | about SAR 239,000 | about 1 in 5 |
+
+> **The decision.** Still worth buying, but not safe across the interval: phase one is the test.
+
+#### [day3#memo-after-check] What changes in the memo before it goes out
+
+*Lab 3.2, step 5*
+
+| Section | Session 1 draft | After the check |
+| --- | --- | --- |
+| Evidence 3 | SAR 31 per extra visit | SAR 44, on slots that served a patient |
+| Uncertainty | Under the ceiling across the range | 1 in 5 chance the gain is below 2.4 points |
+| Alternatives | Far-ahead only: not priced | SAR 106 per extra visit |
+| Monitor | The miss-rate gap | Slots served, and the refill rate |
+
+The lever: at 90% of cancelled slots refilled, the gain would be about 4.2 points.
+
+#### [day3#check-value] Significant, or worth it?
 
 *Checkpoint*
 
-**Question:** The analysis found 4.6 percentage points fewer missed appointments (from 18.6% to 14.0%). The assistant wrote "a reduction of 46%". How do you log it?
+**Question:** Far-ahead only: 5.8 points (0.9 to 10.8), SAR 106 per extra visit. Dermatology alone: 0.3 points (−8.1 to 8.8); a message there pays above 0.12 points. The ceiling is SAR 60. What do you recommend?
 
-- A. Wrong unit: 4.6 points became 46%; the relative reduction is 25%
-- B. Correct: it is the relative reduction
-- C. Invented: no such number exists in the analysis
-- D. Overstated: the wording is a little strong
+- A. Choose far-ahead only, since its effect is significant and Dermatology's is not
+- B. Drop Dermatology from the rollout until a larger trial there shows a clear effect
+- C. Reject far-ahead only as too costly, and keep Dermatology because a message costs little
+- D. Use neither result, because both intervals are too wide for a decision
 
-#### [day3#lab-3-2] Verify an assistant's summary
+#### [day3#lab-3-2] Worth it, and on the objective
 
 Lab 3.2 · 25 min
 
-Check every number in Raqim's assistant-drafted summary against the ledger and log each error by kind: altered, invented, wrong unit, overstated.
+Price a clear option that is not worth it and an unclear one that is, recompute the pilot on slots that served a patient, weigh it by expected value, and revise the memo's evidence and monitoring lines.
 
-[D3_2_verify_numbers.ipynb](https://colab.research.google.com/github/SDAIAAcademy/ds-308/blob/main/labs/D3_2_verify_numbers.ipynb)
+[D3_2_value_and_objective.ipynb](https://colab.research.google.com/github/SDAIAAcademy/ds-308/blob/main/labs/D3_2_value_and_objective.ipynb)
 
-- [ ] Read the summary as the decision maker would (3 min)
-- [ ] Extract every number with its unit (6 min)
-- [ ] Match each number against the ledger (6 min)
-- [ ] Find the claims that carry no number (4 min)
-- [ ] Log the errors and their kinds (6 min)
-- [ ] ✱ Stretch: Ask a free hosted model for its own summary and check it the same way
+- [ ] Clear but not worth it: reminders for far-ahead bookings only (5 min)
+- [ ] Unclear but worth it: the extra message in Dermatology (4 min)
+- [ ] The objective: slots that served a patient (6 min)
+- [ ] Expected net value and the chance of falling short (6 min)
+- [ ] Revise the memo's evidence and monitoring lines (4 min)
+- [ ] ✱ Stretch: The gain in slots served if the clinics refilled 90% of cancelled slots
 
 ### Session 3: Spoken briefings
 
@@ -264,8 +307,8 @@ Check every number in Raqim's assistant-drafted summary against the ledger and l
 
 *Speaking is a different text*
 
-- **The memo.** 504 words, six headings, about thirty numbers. The reader skims, rereads, checks a figure.
-- **The three-minute briefing.** 325 words, five signposts, a handful of round numbers, each said in words a listener can hold.
+- **The memo.** 578 words, six headings, about fifty numbers. The reader skims, rereads, checks a figure.
+- **The three-minute briefing.** 321 words, five signposts, a handful of round numbers, each said in words a listener can hold.
 
 #### [day3#speaking-rate] Measure your own speaking rate before you write a timed script
 
@@ -288,13 +331,13 @@ Check every number in Raqim's assistant-drafted summary against the ledger and l
 
 *The opening of the reference script*
 
-- "Chief Executive, my recommendation is to buy the text-reminder platform and send a reminder before every outpatient appointment, in two phases. In our pilot, reminders cut missed appointments by about 5 in every 100, at about SAR 31 per extra visit, well under finance's limit of SAR 60."
+- "Chief Executive, my recommendation is to buy the text-reminder platform and send a reminder before every outpatient appointment, in two phases. In our pilot, reminders cut missed appointments by about 5 in every 100. Counting only the slots that served a patient, each extra visit cost about SAR 44, under finance's limit of SAR 60."
 
 #### [day3#say-what-is-not-known] Name the gap before the panel finds it, and say how you will close it
 
 *Saying what is not known*
 
-- "The effect was smaller in the last four weeks of the pilot. That may be chance, and we do not know yet. So we will check it every month, and if it falls below 2.4 points two months running, I will come back to this committee."
+- "The effect was smaller in the last four weeks of the pilot. That may be chance, and we do not know yet. So we will check slots served every month, and if the gain falls below 2.4 points two months running, I will come back to this committee."
 
 > **Pattern.** What we see, what we do not know, what we will do, and when you will hear.
 
@@ -370,9 +413,9 @@ Cut the memo to a three-minute spoken script with the answer in the first 30 sec
 *One shape for every answer*
 
 - The finance director: "What if the effect is half what the pilot showed?"
-- answer: At half the effect it would be just over the limit.
-- evidence: The cost passes SAR 60 below 2.4 points; half of 4.6 is 2.3.
-- limit: That is why we check monthly and come back if it falls that low.
+- answer: At half the gain it would be well over the limit.
+- evidence: The cost passes SAR 60 below 2.4 points; half of 3.2 is 1.6, about SAR 88 per visit.
+- limit: That is why phase one is checked every month before phase two.
 
 #### [day3#evidence-question] "Is it just luck?" is answered by the design, then the range
 
@@ -399,7 +442,7 @@ Cut the memo to a three-minute spoken script with the answer in the first 30 sec
 - Do not defend the analysis; show the evidence and its limit
 - Bridge back to the recommendation in one sentence, then stop
 
-#### [day3#capstone-case] A second decision: a school-bus routing tool at Al-Sarawat Education Directorate
+#### [day3#capstone-case] A second decision: a school-bus routing tool at a regional education directorate
 
 *The capstone case*
 
@@ -407,7 +450,7 @@ Cut the memo to a three-minute spoken script with the answer in the first 30 sec
 - One person wants it everywhere, one asks if it pays for its licence, one hears that village rides got longer
 - Twelve findings of mixed value, a routes file, costs and a rule on the longest ride
 
-- **You submit.** A public GitHub repository with the two-page memo, the source charts, the verification log and the memo's drafting history. Then a ten-minute briefing and five minutes of questions.
+- **You submit.** A public GitHub repository with the two-page memo, the source charts, the number ledger and the memo's drafting history. Then a ten-minute briefing and five minutes of questions.
 
 #### [day3#check-hard-questions] How do you answer a question the evidence cannot answer?
 
@@ -440,11 +483,11 @@ Practise answer, evidence and limit on the practice questions, then answer five 
 *Day 3 · wrap-up*
 
 - **One page decides.** The recommendation leads; every number comes from the ledger and traces back.
-- **Verify, then sign.** Extract, match, read, log: altered, invented, wrong unit, overstated.
+- **Worth it, on what was asked.** Decide on expected value with the interval; price the option on the committee's own measure.
 - **Answer, evidence, limit.** Say the answer first; say what you do not know and how you would find out.
 
 #### [day3#next] Capstone: the routing study
 
 *Next*
 
-Frame the decision, sort the twelve findings, build the charts, write the memo with its verification log, and rehearse ten minutes. The data is in the capstone folder of the labs.
+Frame the decision, sort the twelve findings, build the charts, write the memo with its number ledger, and rehearse ten minutes. The data is in the capstone folder of the labs.

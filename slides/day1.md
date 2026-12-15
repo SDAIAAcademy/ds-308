@@ -1,7 +1,7 @@
 ---
 course: "Data Storytelling and Decision Briefings"
 code: "DS-308"
-version: "2027.1.0"
+version: "2027.2.0"
 deck: "day1"
 day: 1
 language: "en"
@@ -44,7 +44,7 @@ Data Science Track · 3 teaching days + capstone day · 4 sessions · 4 labs · 
 
 #### [day1#the-case] An analysis is finished; a decision is three weeks away
 
-*Al-Nakhla Health Cluster*
+*A regional public health cluster*
 
 - **The problem:** missed outpatient appointments in six clinics
 - **The pilot:** 12 weeks, 5,012 appointments randomised to a text reminder or none
@@ -319,7 +319,7 @@ Points fewer missed than the control arm, by the weekday the reminder was sent (
 
 > **Self-selection.** Replying is a choice the patient makes. The randomised comparison is reminder against no reminder, never repliers against everyone else.
 
-#### [day1#small-cells] "2 of 7 in Wadi Al-Ghaf" is too small to mean anything, and small enough to identify someone
+#### [day1#small-cells] "2 of 7 in district D-08" is too small to mean anything, and small enough to identify someone
 
 *Trap 3*
 
@@ -394,7 +394,7 @@ Sort the analysts' fourteen findings into claims, context and discards with a re
 
 *Situation, complication, question, answer*
 
-| Part | At Al-Nakhla |
+| Part | At the cluster |
 | --- | --- |
 | Situation | One outpatient appointment in five is missed across the cluster's clinics. |
 | Complication | A 12-week randomised pilot of text reminders has ended, and the platform must be bought or dropped. |

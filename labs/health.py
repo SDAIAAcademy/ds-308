@@ -1,9 +1,9 @@
 """Helpers shared by every lab of Data Storytelling and Decision Briefings (DS-308).
 
-The case: Al-Nakhla Health Cluster, a fictional regional health provider, its 2025 outpatient
+The case: a fictional regional public health cluster (the case organisation), its 2025 outpatient
 appointments and a randomised text-reminder pilot. All data is synthetic (prepare_data.py).
 
-    import nakhla as U
+    import health as U
     df = U.csv("pilot")            # a DataFrame from data/pilot.csv
     U.check(cond, "what is true")  # prints a tick, or stops with what went wrong
     U.tutor(draft, "what to look at")   # AI-tutor feedback from a free hosted model, or a stand-in
@@ -25,7 +25,7 @@ import pandas as pd
 LABS = Path(__file__).resolve().parent
 DATA = LABS / "data"
 OUT = LABS / "out"
-QUICK = os.getenv("NAKHLA_QUICK", "0") == "1"
+QUICK = os.getenv("HEALTH_QUICK", "0") == "1"
 
 
 def _load_env():
@@ -47,7 +47,7 @@ _load_env()
 
 # ------------------------------------------------------------------ data
 def pick(full, quick):
-    """The small value in quick mode (NAKHLA_QUICK=1), the full one otherwise."""
+    """The small value in quick mode (HEALTH_QUICK=1), the full one otherwise."""
     return quick if QUICK else full
 
 
@@ -205,24 +205,21 @@ def speaking_minutes(s: str, words_per_minute: float) -> float:
 
 # ------------------------------------------------------------------ charts (Vega-Altair)
 def exploratory(name: str):
-    """One of the three exploratory charts the analysts left: the 'before' of Lab 2.1."""
+    """One of the two exploratory charts the analysts left: the 'before' of Lab 2.1."""
     import altair as alt
-    base = csv("appointments_2025")
     if name == "lead":
+        base = csv("appointments_2025")
         bands = pd.cut(base.lead_days, [0, 6, 14, 30, 999],
                        labels=["under 7 days", "7 to 14 days", "15 to 30 days", "over 30 days"])
         d = base.assign(lead_band=bands.astype(str)).groupby("lead_band").apply(
             miss_rate, include_groups=False).rename("no_show_rate").reset_index()
         return alt.Chart(d, title="no_show_rate by lead_band").mark_bar().encode(
             x="lead_band:N", y="no_show_rate:Q", color="lead_band:N")
-    if name == "monthly":
-        d = base.groupby(["month", "clinic"]).apply(miss_rate, include_groups=False).rename("rate").reset_index()
-        return alt.Chart(d, title="rate by month, clinic").mark_line(point=True).encode(
-            x="month:N", y="rate:Q", color="clinic:N")
-    if name == "mobile":
-        d = base.groupby(["age_band", "has_mobile"]).size().rename("n").reset_index()
-        return alt.Chart(d, title="has_mobile x age_band").mark_bar().encode(
-            x="age_band:N", y="n:Q", color="has_mobile:N", xOffset="has_mobile:N")
+    if name == "report":
+        d = csv("monthly_report")
+        d = d[d.published == "yes"]
+        return alt.Chart(d, title="missed_rate by month").mark_line(point=True).encode(
+            x="month:N", y=alt.Y("rate:Q", scale=alt.Scale(zero=False)))
     raise KeyError(name)
 
 
@@ -309,18 +306,3 @@ def tutor(draft: str, focus: str, timeout: int = 60) -> str:
     except (urllib.error.URLError, KeyError, TimeoutError) as e:
         return _standin(draft, focus, f"the free model did not answer: {e.__class__.__name__}")
 
-
-def draft_with_model(prompt: str, timeout: int = 90) -> str:
-    """Ask the free hosted model to draft a text (Lab 3.2 stretch). Without a key: the supplied draft."""
-    key = os.getenv("OPENROUTER_API_KEY", "")
-    if key:
-        body = {"model": MODEL, "models": [MODEL] + FALLBACKS, "messages": [{"role": "user", "content": prompt}]}
-        req = urllib.request.Request(OPENROUTER, data=json.dumps(body).encode(), method="POST",
-                                     headers={"Authorization": f"Bearer {key}", "Content-Type": "application/json"})
-        try:
-            with urllib.request.urlopen(req, timeout=timeout) as r:
-                return json.loads(r.read())["choices"][0]["message"]["content"]
-        except (urllib.error.URLError, KeyError, TimeoutError):
-            pass
-    print("[no model answer: using the supplied draft data/raqim_summary.md]")
-    return text("raqim_summary.md")

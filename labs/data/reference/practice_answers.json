@@ -5,9 +5,9 @@
     "limit": "Randomisation rules out chance as the whole story, not a smaller effect after rollout."
   },
   "C2": {
-    "answer": "At half the effect it would be just over the limit.",
-    "evidence": "The cost passes SAR 60 below 2.4 points.",
-    "limit": "That is why we check monthly."
+    "answer": "At half the gain it would be well over the limit.",
+    "evidence": "The cost passes SAR 60 below 2.4 points; half of 3.2 points is well under that.",
+    "limit": "That is why phase one is checked every month before phase two."
   },
   "C3": {
     "answer": "They get a phone call instead.",
@@ -26,7 +26,7 @@
   },
   "C7": {
     "answer": "It would cost more per extra visit.",
-    "evidence": "Long-lead appointments are missed most (27.4%), but the fee is fixed.",
+    "evidence": "Long-lead appointments are missed most (27.4%), but the fee is fixed: about SAR 106 per extra visit.",
     "limit": "Targeted reminders were not tested."
   },
   "C8": {

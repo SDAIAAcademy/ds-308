@@ -1,7 +1,7 @@
 ---
 course: "Data Storytelling and Decision Briefings"
 code: "DS-308"
-version: "2027.1.0"
+version: "2027.2.0"
 scope: "course"
 language: "en"
 view: "trainee"
@@ -12,19 +12,19 @@ source: "https://sdaiaacademy.github.io/ds-308/"
 
 Turn a finished analysis into a recommendation a decision maker can act on, in two pages and ten minutes
 
-Participants turn a completed analysis into a recommendation a decision maker can act on. Analysts at Al-Nakhla Health Cluster, a fictional regional health provider, have finished a study of missed outpatient appointments and a text-reminder pilot. Participants frame the decision, build an answer-first storyline from fourteen findings of mixed value, redesign exploratory charts to explain, state uncertainty in plain Arabic and English, write a two-page decision memo and give an assessed live briefing to a panel playing the cluster's executives. Chart construction is DS-203.
+Participants turn a completed analysis into a recommendation a decision maker can act on. Analysts at a fictional regional public health cluster (the case organisation) have finished a study of missed outpatient appointments and a text-reminder pilot. Participants frame the decision, build an answer-first storyline from fourteen findings of mixed value, redesign exploratory charts to explain, state uncertainty in plain Arabic and English, weigh whether a result is worth its cost on the measure the committee asked for, write a two-page decision memo and give an assessed live briefing to a panel playing the cluster's executives. Chart construction is DS-203.
 
 - **Audience:** Practitioners. Data scientists and analysts who have completed the level 200 set or can show equivalent work: an analysis they framed, carried out and explained to a stakeholder.
 - **Prerequisites:** DS-203 Exploratory Analysis and Visualisation; DS-201 Statistical Inference by Simulation; Reads confidence intervals and effect sizes; Brings a completed analysis of their own or works from the one provided
-- **Case study:** Al-Nakhla Health Cluster: Al-Nakhla Health Cluster is a fictional regional health provider whose analysts have finished a study of missed outpatient appointments (30,000 appointments in six clinics in 2025) and a randomised 12-week text-reminder pilot (5,012 appointments). Participants frame the decision for the chief executive, sort fourteen findings of mixed value, redesign the charts, put the interval into plain words, write the memo, check an assistant's summary for altered numbers and defend the recommendation. All data is synthetic and generated with a fixed seed.
+- **Case study:** A regional public health cluster: The case organisation is a fictional regional public health cluster whose analysts have finished a study of missed outpatient appointments (30,000 appointments in six clinics in 2025) and a randomised 12-week text-reminder pilot (5,012 appointments). Participants frame the decision for the chief executive, sort fourteen findings of mixed value, redesign the charts, put the interval into plain words, write the memo, test whether reminders are worth their cost on the measure the committee asked for, and defend the recommendation. All data is synthetic and generated with a fixed seed.
 
 ## Outcomes
 
 - LO1 (Applied): Analyse a decision context to name the decision maker, options, criteria and the evidence that would change the choice, given a stakeholder request and the completed analysis
 - LO2 (Applied): Draft an answer-first storyline that groups and orders the supporting reasons and discards weak findings, given fourteen findings of mixed relevance
-- LO3 (Applied): Prepare explanatory charts whose titles state the finding, annotated for one message in Arabic and English, given three exploratory charts from the analysis
-- LO4 (Applied): Draft plain-language statements of uncertainty, assumptions and risks using ranges, natural frequencies and scenarios, given pilot estimates with intervals
-- LO5 (Performance): Deliver a decision memo stating recommendation, evidence, uncertainty, alternatives and what to monitor, given a two-page limit
+- LO3 (Applied): Prepare explanatory charts whose titles state the finding, with the reference lines the decision uses and a labelled break where a measure changed, annotated for one message in Arabic and English, given exploratory charts and a monthly report from the analysis
+- LO4 (Applied): Draft plain-language statements of uncertainty, value and risk using ranges, natural frequencies, scenarios, expected value and like-for-like comparisons, given pilot estimates with intervals and costs
+- LO5 (Performance): Deliver a decision memo stating recommendation, evidence on the stated objective, uncertainty, alternatives and what to monitor, given a two-page limit
 - LO6 (Performance): Defend a recommendation in a live briefing under questioning, given a ten-minute slot and a panel with unseen challenges
 
 ## Day 1: Find the decision
@@ -60,7 +60,7 @@ Data Science Track · 3 teaching days + capstone day · 4 sessions · 4 labs · 
 
 #### [day1#the-case] An analysis is finished; a decision is three weeks away
 
-*Al-Nakhla Health Cluster*
+*A regional public health cluster*
 
 - **The problem:** missed outpatient appointments in six clinics
 - **The pilot:** 12 weeks, 5,012 appointments randomised to a text reminder or none
@@ -335,7 +335,7 @@ Points fewer missed than the control arm, by the weekday the reminder was sent (
 
 > **Self-selection.** Replying is a choice the patient makes. The randomised comparison is reminder against no reminder, never repliers against everyone else.
 
-#### [day1#small-cells] "2 of 7 in Wadi Al-Ghaf" is too small to mean anything, and small enough to identify someone
+#### [day1#small-cells] "2 of 7 in district D-08" is too small to mean anything, and small enough to identify someone
 
 *Trap 3*
 
@@ -410,7 +410,7 @@ Sort the analysts' fourteen findings into claims, context and discards with a re
 
 *Situation, complication, question, answer*
 
-| Part | At Al-Nakhla |
+| Part | At the cluster |
 | --- | --- |
 | Situation | One outpatient appointment in five is missed across the cluster's clinics. |
 | Complication | A 12-week randomised pilot of text reminders has ended, and the platform must be bought or dropped. |
@@ -527,10 +527,10 @@ Data Science Track · 3 teaching days + capstone day · 4 sessions · 4 labs · 
 
 *Today*
 
-- **Session 1 · Charts that explain**: An exploratory chart answers your questions; an explanatory chart answers the reader's, with the finding in its title
+- **Session 1 · Titles, reference lines and breaks**: A chart for a decision states its finding in the title, shows the value the decision compares against, and breaks the series where the measure changed
 - **Session 2 · Annotation and emphasis**: One message per chart: direct labels, one colour for emphasis, one annotation, in Arabic and English
 - **Session 3 · Uncertainty people can use**: Ranges and natural frequencies, and why words such as 'likely' are read so differently
-- **Session 4 · What would change our mind**: The assumptions under a recommendation, the result that would reverse it, scenarios, and who could be harmed
+- **Session 4 · What would change our mind**: The assumptions under a recommendation, the result that would reverse it, scenarios, who could be harmed, and reading the monitoring when the mix shifts
 
 #### [day2#review-day1] Which finding carries the recommendation?
 
@@ -543,43 +543,41 @@ Data Science Track · 3 teaching days + capstone day · 4 sessions · 4 labs · 
 - C. Reminders cut missed appointments from 18.6% to 14.0% in a randomised pilot
 - D. Reminders sent on Thursdays cut misses by 5.9 points
 
-### Session 1: Charts that explain
+### Session 1: Titles, reference lines and breaks
 
-#### [day2#s1] Charts that explain
+#### [day2#s1] Titles, reference lines and breaks
 
 *Session 1*
 
-- Tell an exploratory chart from an explanatory one
 - Write a chart title that states the finding
-- Remove what does not serve the finding
+- Add only the reference lines the decision uses, labelled on the chart
+- Break and label a series where a definition or instrument changed
 
 #### [day2#exploratory-vs-explanatory] An exploratory chart answers your question; an explanatory chart answers the reader's
 
 *Two jobs for a chart*
 
 - **Exploratory.** For you, while you look. Many charts, default settings, titles that name variables. Fast and disposable.
-- **Explanatory.** For a reader with ten minutes. One chart per message, the finding in the title, nothing that does not serve it.
+- **Explanatory.** For a reader with ten minutes and a decision. The finding in the title, the comparison on the chart, nothing they could misread.
 
 > **What goes wrong.** Pasting the exploratory chart into the memo because it is correct. Correct is not the same as clear.
 
-#### [day2#recap-marks-encodings] Building a chart is DS-203; this course decides what the chart says
+#### [day2#recap-marks-encodings] You chose and built the chart in DS-203; here it has to carry a decision
 
-*Recap from DS-203*
+*Recall from DS-203*
 
-- A chart maps data to **marks** (bars, lines, points) through **encodings** (position, length, colour)
-- Position and length are read most accurately; colour is for grouping and emphasis
-- The labs use Vega-Altair, a Python interface to the Vega-Lite grammar; ggplot2 or a business intelligence tool work the same way
+- Chart type, order, baseline and colour are DS-203 choices: Lab 2.1 gives you those parts ready made
+- This session adds what a decision maker needs on top: a **title that states the finding**, a **reference line** the decision uses, and a **labelled break** where the measure changed
+- The labs use Vega-Altair; ggplot2 or a business intelligence tool work the same way
 
-#### [day2#lead-chart-before] The analysts' lead-time chart is correct, and the reader still has to find the point
+#### [day2#lead-chart-before] The analysts' lead-time chart is correct, and still leaves the reader two questions
 
 *The analysts' chart*
 
-Figure: Bar chart titled no_show_rate by lead_band: four bars in alphabetical order, each a different colour, with a legend repeating the band names
+Figure: Bar chart titled no_show_rate by lead_band: four bars, each a different colour, with a legend repeating the band names
 
-- The title names two variables
-- Bands in alphabetical order, not by days
-- Four colours that mean nothing, and a legend for them
-- Axis titles in code: `no_show_rate`
+- **What is the finding?** The title names two variables
+- **Is 27% high?** Nothing on the chart says what a normal rate is
 
 #### [day2#title-states-finding] Write the finding in the title, with its number
 
@@ -587,68 +585,84 @@ Figure: Bar chart titled no_show_rate by lead_band: four bars in alphabetical or
 
 | Before: names variables | After: states the finding |
 | --- | --- |
-| `no_show_rate by lead_band` | Appointments booked over 30 days ahead were missed 27.4% of the time |
-| `rate by month, clinic` | About one appointment in five was missed in every month of 2025 |
-| `has_mobile x age_band` | Half the appointments of patients aged 75 or over had no mobile to remind |
+| `no_show_rate by lead_band` | Appointments booked over 30 days ahead were missed 27.4% of the time, well above the 19.7% average |
+| `missed_rate by month` | The July jump is a new definition of missed, not more patients missing |
 
-The subtitle says what is measured: the comparison, the population, the year.
+The subtitle says what is measured: the comparison, the population, the year. Compute first, then title: a title that states what the chart does not show is contradicted in front of the committee.
 
-#### [day2#lead-chart-after] Same data: ordered bands, one highlight, the finding on top
+#### [day2#reference-lines] A reference line puts on the chart the value the decision compares against
 
-*Lab 2.1, the lead-time chart rebuilt*
+*Compared with what?*
 
-Figure: Bar chart titled: appointments booked over 30 days ahead were missed 27.4% of the time, against 11.4% when booked under 7 days ahead. Bands in order of days, grey bars with the over 30 days bar in coral
+| Kind | In this case | What it lets the reader say |
+| --- | --- | --- |
+| Average or baseline | The cluster's 2025 rate, 19.7% | Which groups are above normal |
+| Target or threshold | Finance's SAR 60 ceiling; the 2.4-point break-even | Whether the option passes |
+| Event | The month the booking system changed | Why the series moves there |
 
-#### [day2#remove-what-does-not-serve] Everything on the chart either serves the finding or competes with it
+- Thin and dashed, in grey: it is context, not data
+- Labelled on the chart with what it is and its value, never in a legend
+- Only lines the decision uses: a round number nobody chose tells a story you did not compute
 
-*Subtract before you add*
+#### [day2#lead-chart-after] Same bars: a finding title and the average the reader compares against
 
-- **Legend**: replace with direct labels or an axis
-- **Colours**: one for the message, grey for the rest
-- **Gridlines and borders**: off, unless the reader reads values
-- **Code names**: replace with words
+*Lab 2.1, the lead-time chart*
 
-> **Keep** what protects the reader from misreading: a zero baseline for bars, the unit, the population.
+Figure: Bar chart titled: appointments booked over 30 days ahead were missed 27.4% of the time, well above the 19.7% average. Grey bars in order of days with a dashed line at 19.7% labelled 2025 average
 
-#### [day2#monthly-before-after] Six tangled clinic lines become one line that says the year was steady
+#### [day2#series-break-before] The monthly report says missed appointments jumped in July
 
-*Lab 2.1, the monthly chart*
+*The cluster's monthly report*
 
-Figure: Before: six coloured lines, one per clinic, crossing each other month by month, with a legend
+Figure: Line chart titled missed_rate by month: one joined line from January to December 2025 that jumps from 20.0% in June to 24.3% in July, on an axis that starts near 18%
 
-Figure: After: one line for the cluster, between 18.3% and 22.0% in every month of 2025, titled about one appointment in five was missed in every month
+- 20.0% in June, 24.3% in July: a rise of 4.3 points
+- One line, so it reads as one measure
+- Nothing on the chart says what happened in July
 
-#### [day2#mobile-after] The chart that surprises the committee is the one about who is left out
+#### [day2#series-break-why] From July the booking system counts a late cancellation as missed
 
-*Lab 2.1, the third chart*
+*What changed in July*
 
-Figure: Bar chart of the share of appointments without a registered mobile by age band: 5.0% for 0 to 17, 2.8% for 18 to 39, 5.5% for 40 to 59, 20.3% for 60 to 74 and 51.3% for 75 or over, highlighted
+| Month | No-shows only | No-shows and late cancellations | Gap (points) |
+| --- | --- | --- | --- |
+| July | 22.0% | 24.3% | 2.3 |
+| August | 20.2% | 22.9% | 2.7 |
+| September | 18.7% | 21.3% | 2.6 |
 
-#### [day2#check-explanatory] Which title makes the chart explanatory?
+Three months were counted both ways while the systems overlapped: the new definition adds 2.3 to 2.7 points, about 2.5. In July it is 2.3 of the 4.3 points; on the old definition, July rose 2.0 points from June.
+
+#### [day2#series-break-after] Break the line where the measure changed, and label the break
+
+*Lab 2.1, the report rebuilt*
+
+Figure: Line chart titled: the July jump is a new definition of missed, not more patients missing. Two separate segments, January to June labelled no-shows only and July to December labelled no-shows and late cancellations, with a dashed rule at July labelled new booking system
+
+#### [day2#check-series-break] How should the report show a change of definition?
 
 *Checkpoint*
 
-**Question:** A bar chart shows the miss rate for four lead-time bands, from 11.4% to 27.4%. Which title turns it into an explanatory chart?
+**Question:** The published rate rose from 20.0% in June to 24.3% in July, when late cancellations began to count as missed. Months counted both ways differ by 2.5 points. What should the chart show?
 
-- A. Appointments booked over 30 days ahead were missed 27.4% of the time
-- B. Miss rate by booking lead time, 2025
-- C. Lead time and attendance: an overview
-- D. Remind only appointments booked far ahead
+- A. One joined line, with the change of definition explained in a footnote below it
+- B. A break in July, each definition labelled, and about 2.5 points named as the new count
+- C. One line, with 2.5 points subtracted from every month from July
+- D. Only January to June on the chart, so that the two definitions never meet
 
-#### [day2#lab-2-1] Charts retitled as findings
+#### [day2#lab-2-1] A finding title, a reference line and a labelled break
 
 Lab 2.1 · 25 min
 
-Rebuild the analysts' three exploratory charts in Vega-Altair so each title states its finding and everything that does not serve it goes, with a note on each change.
+Give the analysts' lead-time chart a finding title and the cluster average as a reference line, and rebuild the monthly report so the July change of definition is a labelled break, not a jump.
 
-[D2_1_explanatory_charts.ipynb](https://colab.research.google.com/github/SDAIAAcademy/ds-308/blob/main/labs/D2_1_explanatory_charts.ipynb)
+[D2_1_reference_lines_breaks.ipynb](https://colab.research.google.com/github/SDAIAAcademy/ds-308/blob/main/labs/D2_1_reference_lines_breaks.ipynb)
 
-- [ ] Audit the three exploratory charts (4 min)
-- [ ] Compute the finding each chart shows (6 min)
-- [ ] Rebuild the lead-time chart: title, order, one highlight (6 min)
-- [ ] Rebuild the other two charts (6 min)
+- [ ] Audit the two exploratory charts (4 min)
+- [ ] Compute the findings and the reference values (5 min)
+- [ ] Lead-time chart: a finding title and a reference line (6 min)
+- [ ] Monthly report: break the series where the definition changed (7 min)
 - [ ] Note each change and save before and after (3 min)
-- [ ] ✱ Stretch: Rebuild one of the charts in ggplot2 or a business intelligence tool
+- [ ] ✱ Stretch: Show the three months counted both ways, so the reader sees the size of the change
 
 ### Session 2: Annotation and emphasis
 
@@ -858,6 +872,7 @@ Recompute the pilot's interval, check it with a bootstrap, rewrite it as natural
 - List the assumptions a recommendation rests on
 - Compute the result that would reverse it
 - Name who could be harmed and what protects them
+- Brief a like-for-like figure when the mix shifts
 
 #### [day2#assumptions-under-it] Every recommendation rests on assumptions; list them with the sign that one has failed
 
@@ -928,6 +943,32 @@ Figure: Curve of SAR per extra visit against the effect from 1 to 8 points, fall
 - The measure, the threshold, and what you would do
 - It goes into the memo's "What we will monitor"
 
+#### [day2#mix-shift-total] The total can rise while every kind of booking is missed less
+
+*Recall from DS-203: when the total reverses*
+
+| Booked ahead | Share, Q4 2025 | Missed, Q4 2025 | Share, Q1 2026 | Missed, Q1 2026 |
+| --- | --- | --- | --- | --- |
+| Under 7 days | 24.7% | 11.9% | 14.0% | 11.0% |
+| 7 to 14 days | 25.5% | 18.0% | 17.0% | 16.7% |
+| 15 to 30 days | 27.9% | 21.0% | 24.0% | 19.5% |
+| Over 30 days | 21.9% | 27.2% | 45.0% | 25.3% |
+| **All appointments** | 100% | **19.3%** | 100% | **20.4%** |
+
+Every band fell by 0.9 to 1.9 points. The total rose 1.1 points, because bookings over 30 days ahead, the ones missed most, went from about a fifth of appointments to almost half.
+
+#### [day2#mix-shift-brief] Give the like-for-like figure first, then the total and why they differ
+
+*How to brief it*
+
+- **18.0%** Q1 2026 rates at the Q4 2025 mix, against 19.3%
+- **20.4%** the total as recorded: more far-ahead bookings
+
+- "Every kind of booking was missed less than last quarter. The overall rate rose because far more appointments are now booked over 30 days ahead, the kind missed most. At last quarter's mix, the rate fell from 19.3% to 18.0%."
+
+- Compute the like-for-like figure: this quarter's rates weighted by the earlier quarter's shares
+- Show the parts beside the total, and name what moved the mix
+
 #### [day2#check-reversal] Which result should reverse the recommendation?
 
 *Checkpoint*
@@ -958,15 +999,15 @@ List the assumptions under the recommendation, compute the break-even effect and
 
 *Day 2 · wrap-up*
 
-- **The title is the finding.** One message per chart, one colour for it, direct labels, one annotation; the same numbers in both languages.
+- **The title is the finding.** A reference line the decision uses, a labelled break where the measure changed, one annotation; the same numbers in both languages.
 - **Frequencies, not jargon.** About 5 fewer in every 100, between 3 and 7. Test it on someone who is not an analyst.
-- **Name the reversal.** The assumptions, the break-even, the scenarios, and who could be harmed.
+- **Name the reversal.** The assumptions, the break-even, the scenarios and who could be harmed; like for like when the mix moves.
 
 #### [day2#next] Day 3: Brief and defend
 
 *Next*
 
-Tomorrow you write the memo, check an assistant's summary number by number, and brief and defend the recommendation out loud.
+Tomorrow you write the memo, test whether it is worth its cost on the committee's own measure, and brief and defend it out loud.
 
 ## Day 3: Brief and defend
 
@@ -985,20 +1026,20 @@ Data Science Track · 3 teaching days + capstone day · 4 sessions · 4 labs · 
 *Today*
 
 - **Session 1 · The two-page memo**: A memo the decision maker can act on: recommendation, evidence, uncertainty, alternatives, what to monitor, limits
-- **Session 2 · Checking AI-drafted material**: Assistants alter and invent numbers fluently: extract every number, match it to its source, log every error
+- **Session 2 · Significance, value and the stated objective**: A clear effect can be worth less than it costs and an unclear one can be a good bet; decide on expected value, measured on what the decision maker asked for
 - **Session 3 · Spoken briefings**: A briefing is not the memo read aloud: answer first, signposts, timing, and saying what is not known
 - **Session 4 · Handling hard questions**: Answer, evidence, limit; and when the evidence cannot answer, say so and say how you would find out
 
-#### [day3#review-day2] How do you state the pilot's result for the chief executive?
+#### [day3#review-day2] The total rose while every band fell. What do you brief?
 
 *Review of Day 2*
 
-**Question:** The pilot's effect is 4.6 points, with a 95% interval of 2.5 to 6.6. Which sentence goes in the memo's body?
+**Question:** In phase one's first quarter every booking band was missed less, yet the total rose from 19.3% to 20.4%. Far-ahead bookings went from 22% to 45%; at last quarter's mix the rate is 18.0%. What do you say first?
 
-- A. 4.6 pp (95% CI 2.5 to 6.6)
-- B. About 5 fewer missed in every 100 appointments, somewhere between 3 and 7
-- C. Reminders very likely reduce missed appointments
-- D. A 25% reduction in missed appointments
+- A. Missed appointments rose 1.1 points, so phase one is not working
+- B. Every band was missed less; at last quarter's mix the rate fell to 18.0%
+- C. Report only the like-for-like 18.0% and leave the total out
+- D. The rate fell about 1.4 points, the average of the four band changes
 
 ### Session 1: The two-page memo
 
@@ -1052,7 +1093,7 @@ Data Science Track · 3 teaching days + capstone day · 4 sessions · 4 labs · 
 | `breakeven_pp` | 2.4 | points | costs.json; computed |
 | `nomobile_share` | 11.9 | % | F05 |
 
-Four of the 42 rows of `labs/data/ledger.csv`.
+Four of the 52 rows of `labs/data/ledger.csv`.
 
 #### [day3#trace-every-number] Trace every number before anyone else reads the draft
 
@@ -1081,7 +1122,7 @@ U.check(not missing,
 
 *The limit is the point*
 
-- **504** words in the reference memo
+- **578** words in the reference memo
 - **6** sections
 - **0** numbers outside the ledger
 
@@ -1113,99 +1154,142 @@ Draft the memo's recommendation and evidence sections from the two-page template
 - [ ] Check the length and save (2 min)
 - [ ] ✱ Stretch: Draft the alternatives section
 
-### Session 2: Checking AI-drafted material
+### Session 2: Significance, value and the stated objective
 
-#### [day3#s2] Checking AI-drafted material
+#### [day3#s2] Significance, value and the stated objective
 
 *Session 2*
 
-- Extract every number and its unit from a draft
-- Match each number to its source and classify the errors
-- Keep a verification log a reviewer can audit
+- Tell whether a result is significant from whether it is worth its cost
+- Weigh an option by expected value and the chance of a loss, using the interval
+- Measure the stated objective, not the proxy that moved most
 
-#### [day3#raqim-reads-well] Raqim's summary reads well, and seven of its claims are wrong
+#### [day3#breakeven-recall] The memo's cost line clears yesterday's break-even by 0.1 points
 
-*An assistant-drafted summary*
+*Recall from Day 2*
 
-- "The 12-week text-reminder pilot covered 5,200 appointments. Missed appointments fell from 18.6% to 14.0%, a reduction of 46% (95% interval 4.0 to 5.2 points). Every clinic benefited."
+- **2.4** points: below it, an extra visit costs over SAR 60
+- **2.5 to 6.6** points fewer missed appointments, the pilot's range
+- **SAR 31** per extra visit in the Session 1 memo
 
-The first paragraph of `labs/data/raqim_summary.md`.
+Two checks: is a clear result a good buy, and was the right thing measured?
 
-#### [day3#four-kinds] Four kinds of error, each with its own way of hiding
+#### [day3#significance-vs-value] Significance asks "is it zero?"; value asks "is it worth what it costs?"
 
-*How drafted numbers go wrong*
+*Builds on DS-201: practical significance*
 
-- **Altered.** A real number, changed: 5,012 became 5,200
-- **Wrong unit.** 4.6 points became "a reduction of 46%"
-- **Invented.** "SAR 3.2 million a year": never computed
-- **Overstated.** "Every clinic benefited": no number, still false
+- **Significance.** Whether the interval excludes zero. "p < 0.05" is a convention about chance, not about price or size.
+- **Value.** The gain times what one unit is worth, minus the cost, across the whole interval.
 
-#### [day3#extract-match-log] Extract every number, match it to its source, log every error
+> **Rule.** Decide on expected value, with the interval beside it, not on p < 0.05.
 
-*The method*
+#### [day3#clear-not-worth-it] Clear but not worth it: reminders for far-ahead bookings only
 
-1. **1 · Extract** every number with its unit
-2. **2 · Match** each against the ledger
-3. **3 · Read** the claims with no number
-4. **4 · Log** claim, kind, truth
+*Lab 3.2, step 1*
 
-#### [day3#match-results] Eight of fifteen numbers are not in the ledger, and one of those is not an error
+- **5.8** points fewer missed (0.9 to 10.8): clearly above zero
+- **22.0%** of appointments are booked over 30 days ahead
+- **SAR 106** per extra visit, against a ceiling of SAR 60
 
-*Lab 3.2, steps 2 and 3*
+A fixed fee over a fifth of the reminders: almost twice the ceiling per visit.
 
-| In the draft | In the ledger |
-| --- | --- |
-| 5,200 appointments | 5,012 |
-| 46% | 4.6 points; relative 25% |
-| 4.0 to 5.2 points | 2.5 to 6.6 |
-| SAR 22 | SAR 31 |
-| 21% without a mobile | 11.9% |
-| 95% | the interval's level: not an error |
+#### [day3#unclear-worth-it] Unclear but worth it: the next message in Dermatology
 
-#### [day3#narrowed-interval] A narrowed interval makes the result look surer than it is
+*Lab 3.2, step 2*
 
-*The most dangerous error*
+- Dermatology alone: 0.3 points, between −8.1 and 8.8. Not significant
+- With the platform bought, one more message costs SAR 0.07
+- It pays above 0.07 / 60 = **0.12 points**
 
-| Item | Value |
-| --- | --- |
-| Ledger | 2.5 to 6.6 |
-| Raqim | 4.0 to 5.2 |
+- **SAR 70** of messages per 1,000 appointments
+- **SAR 2,760** of visits per 1,000, if it behaves like the cluster
 
-Width of the 95% interval, in points: 4.1 in the analysis, 1.2 in the draft.
+#### [day3#expected-value] Expected value and the chance of a loss use the whole interval
 
-#### [day3#genai-guideline] Government guidance asks users to verify generative AI output before official use
+*Builds on DS-201: expected value*
 
-*The national reference*
+```python
+# file: Lab 3.2 · step 4
+net = 60 * gain / 100 * reminders - annual_cost
+g = rng.normal(gain, se, 10_000)   # plausible gains
+loss = ((60 * g / 100 * reminders - annual_cost) < 0).mean()
+```
 
-- SDAIA's Generative AI Guideline for Government warns that outputs may be inaccurate, outdated or misleading
-- It asks users to check accuracy, especially in official reports, and to keep a person reviewing results in decisions that affect people
-- The course's policy follows it: AI-full for polishing the capstone memo, with every number checked and logged
+- Expected net value: the net value at the estimate
+- Chance of a loss: the share of plausible gains below the break-even
+- On missed appointments: about SAR 630,000 a year; 2 chances in 100 of a loss
 
-#### [day3#check-verify] What kind of error is "a reduction of 46%"?
+#### [day3#stated-objective] The committee asked for visits; the pilot reported missed appointments
+
+*Measure what was asked*
+
+- **The proxy.** The missed-appointment rate: easy to count, and the pilot's headline.
+- **The stated objective.** Slots that served a patient: the booked patient came, or the slot went to someone else. Finance pays per visit.
+
+> **What goes wrong.** A reminder turns a miss into a cancellation; if nobody takes the slot, no extra patient is seen.
+
+#### [day3#proxy-moved-more] Missed appointments fell 4.6 points; slots that served a patient rose 3.2
+
+*Lab 3.2, step 3*
+
+| In the pilot | Without a reminder | With a reminder |
+| --- | --- | --- |
+| Missed | 18.6% | 14.0% |
+| Cancelled ahead | 2.1% | 6.1% |
+| The booked patient came | 79.3% | 79.9% |
+| Slot served a patient | 80.6% | 83.8% |
+
+Most of the drop became cancellations, and 62% of cancelled slots were refilled. Gain: 3.2 points (1.1 to 5.3).
+
+#### [day3#priced-on-objective] On slots served: SAR 44 per extra visit, and about a 1 in 5 chance of falling short
+
+*The same option, priced on what was asked*
+
+| Measure | Gain, points | SAR per extra visit | Expected net value a year | Chance below break-even |
+| --- | --- | --- | --- | --- |
+| Missed appointments | 4.6 (2.5 to 6.6) | 31 | about SAR 630,000 | about 2 in 100 |
+| Slots that served a patient | 3.2 (1.1 to 5.3) | 44 | about SAR 239,000 | about 1 in 5 |
+
+> **The decision.** Still worth buying, but not safe across the interval: phase one is the test.
+
+#### [day3#memo-after-check] What changes in the memo before it goes out
+
+*Lab 3.2, step 5*
+
+| Section | Session 1 draft | After the check |
+| --- | --- | --- |
+| Evidence 3 | SAR 31 per extra visit | SAR 44, on slots that served a patient |
+| Uncertainty | Under the ceiling across the range | 1 in 5 chance the gain is below 2.4 points |
+| Alternatives | Far-ahead only: not priced | SAR 106 per extra visit |
+| Monitor | The miss-rate gap | Slots served, and the refill rate |
+
+The lever: at 90% of cancelled slots refilled, the gain would be about 4.2 points.
+
+#### [day3#check-value] Significant, or worth it?
 
 *Checkpoint*
 
-**Question:** The analysis found 4.6 percentage points fewer missed appointments (from 18.6% to 14.0%). The assistant wrote "a reduction of 46%". How do you log it?
+**Question:** Far-ahead only: 5.8 points (0.9 to 10.8), SAR 106 per extra visit. Dermatology alone: 0.3 points (−8.1 to 8.8); a message there pays above 0.12 points. The ceiling is SAR 60. What do you recommend?
 
-- A. Wrong unit: 4.6 points became 46%; the relative reduction is 25%
-- B. Correct: it is the relative reduction
-- C. Invented: no such number exists in the analysis
-- D. Overstated: the wording is a little strong
+- A. Choose far-ahead only, since its effect is significant and Dermatology's is not
+- B. Drop Dermatology from the rollout until a larger trial there shows a clear effect
+- C. Reject far-ahead only as too costly, and keep Dermatology because a message costs little
+- D. Use neither result, because both intervals are too wide for a decision
 
-#### [day3#lab-3-2] Verify an assistant's summary
+#### [day3#lab-3-2] Worth it, and on the objective
 
 Lab 3.2 · 25 min
 
-Check every number in Raqim's assistant-drafted summary against the ledger and log each error by kind: altered, invented, wrong unit, overstated.
+Price a clear option that is not worth it and an unclear one that is, recompute the pilot on slots that served a patient, weigh it by expected value, and revise the memo's evidence and monitoring lines.
 
-[D3_2_verify_numbers.ipynb](https://colab.research.google.com/github/SDAIAAcademy/ds-308/blob/main/labs/D3_2_verify_numbers.ipynb)
+[D3_2_value_and_objective.ipynb](https://colab.research.google.com/github/SDAIAAcademy/ds-308/blob/main/labs/D3_2_value_and_objective.ipynb)
 
-- [ ] Read the summary as the decision maker would (3 min)
-- [ ] Extract every number with its unit (6 min)
-- [ ] Match each number against the ledger (6 min)
-- [ ] Find the claims that carry no number (4 min)
-- [ ] Log the errors and their kinds (6 min)
-- [ ] ✱ Stretch: Ask a free hosted model for its own summary and check it the same way
+- [ ] Clear but not worth it: reminders for far-ahead bookings only (5 min)
+- [ ] Unclear but worth it: the extra message in Dermatology (4 min)
+- [ ] The objective: slots that served a patient (6 min)
+- [ ] Expected net value and the chance of falling short (6 min)
+- [ ] Revise the memo's evidence and monitoring lines (4 min)
+- [ ] ✱ Stretch: The gain in slots served if the clinics refilled 90% of cancelled slots
 
 ### Session 3: Spoken briefings
 
@@ -1221,8 +1305,8 @@ Check every number in Raqim's assistant-drafted summary against the ledger and l
 
 *Speaking is a different text*
 
-- **The memo.** 504 words, six headings, about thirty numbers. The reader skims, rereads, checks a figure.
-- **The three-minute briefing.** 325 words, five signposts, a handful of round numbers, each said in words a listener can hold.
+- **The memo.** 578 words, six headings, about fifty numbers. The reader skims, rereads, checks a figure.
+- **The three-minute briefing.** 321 words, five signposts, a handful of round numbers, each said in words a listener can hold.
 
 #### [day3#speaking-rate] Measure your own speaking rate before you write a timed script
 
@@ -1245,13 +1329,13 @@ Check every number in Raqim's assistant-drafted summary against the ledger and l
 
 *The opening of the reference script*
 
-- "Chief Executive, my recommendation is to buy the text-reminder platform and send a reminder before every outpatient appointment, in two phases. In our pilot, reminders cut missed appointments by about 5 in every 100, at about SAR 31 per extra visit, well under finance's limit of SAR 60."
+- "Chief Executive, my recommendation is to buy the text-reminder platform and send a reminder before every outpatient appointment, in two phases. In our pilot, reminders cut missed appointments by about 5 in every 100. Counting only the slots that served a patient, each extra visit cost about SAR 44, under finance's limit of SAR 60."
 
 #### [day3#say-what-is-not-known] Name the gap before the panel finds it, and say how you will close it
 
 *Saying what is not known*
 
-- "The effect was smaller in the last four weeks of the pilot. That may be chance, and we do not know yet. So we will check it every month, and if it falls below 2.4 points two months running, I will come back to this committee."
+- "The effect was smaller in the last four weeks of the pilot. That may be chance, and we do not know yet. So we will check slots served every month, and if the gain falls below 2.4 points two months running, I will come back to this committee."
 
 > **Pattern.** What we see, what we do not know, what we will do, and when you will hear.
 
@@ -1327,9 +1411,9 @@ Cut the memo to a three-minute spoken script with the answer in the first 30 sec
 *One shape for every answer*
 
 - The finance director: "What if the effect is half what the pilot showed?"
-- answer: At half the effect it would be just over the limit.
-- evidence: The cost passes SAR 60 below 2.4 points; half of 4.6 is 2.3.
-- limit: That is why we check monthly and come back if it falls that low.
+- answer: At half the gain it would be well over the limit.
+- evidence: The cost passes SAR 60 below 2.4 points; half of 3.2 is 1.6, about SAR 88 per visit.
+- limit: That is why phase one is checked every month before phase two.
 
 #### [day3#evidence-question] "Is it just luck?" is answered by the design, then the range
 
@@ -1356,7 +1440,7 @@ Cut the memo to a three-minute spoken script with the answer in the first 30 sec
 - Do not defend the analysis; show the evidence and its limit
 - Bridge back to the recommendation in one sentence, then stop
 
-#### [day3#capstone-case] A second decision: a school-bus routing tool at Al-Sarawat Education Directorate
+#### [day3#capstone-case] A second decision: a school-bus routing tool at a regional education directorate
 
 *The capstone case*
 
@@ -1364,7 +1448,7 @@ Cut the memo to a three-minute spoken script with the answer in the first 30 sec
 - One person wants it everywhere, one asks if it pays for its licence, one hears that village rides got longer
 - Twelve findings of mixed value, a routes file, costs and a rule on the longest ride
 
-- **You submit.** A public GitHub repository with the two-page memo, the source charts, the verification log and the memo's drafting history. Then a ten-minute briefing and five minutes of questions.
+- **You submit.** A public GitHub repository with the two-page memo, the source charts, the number ledger and the memo's drafting history. Then a ten-minute briefing and five minutes of questions.
 
 #### [day3#check-hard-questions] How do you answer a question the evidence cannot answer?
 
@@ -1397,14 +1481,14 @@ Practise answer, evidence and limit on the practice questions, then answer five 
 *Day 3 · wrap-up*
 
 - **One page decides.** The recommendation leads; every number comes from the ledger and traces back.
-- **Verify, then sign.** Extract, match, read, log: altered, invented, wrong unit, overstated.
+- **Worth it, on what was asked.** Decide on expected value with the interval; price the option on the committee's own measure.
 - **Answer, evidence, limit.** Say the answer first; say what you do not know and how you would find out.
 
 #### [day3#next] Capstone: the routing study
 
 *Next*
 
-Frame the decision, sort the twelve findings, build the charts, write the memo with its verification log, and rehearse ten minutes. The data is in the capstone folder of the labs.
+Frame the decision, sort the twelve findings, build the charts, write the memo with its number ledger, and rehearse ten minutes. The data is in the capstone folder of the labs.
 
 ## Capstone: Capstone project presentations
 
@@ -1425,7 +1509,7 @@ Data Science Track · 3 teaching days + capstone day · 10 min talk and demo · 
 - **Briefings**: ten minutes each, then five minutes of questions from the panel
 - **Review and closing**: the panel's review, what comes next
 
-#### [capstone#the-brief] Al-Sarawat Education Directorate: should the routing tool run on every bus route?
+#### [capstone#the-brief] A regional education directorate: should the routing tool run on every bus route?
 
 *The case*
 
@@ -1436,16 +1520,16 @@ Data Science Track · 3 teaching days + capstone day · 10 min talk and demo · 
 - The licence cost and the rule on the longest ride
 - The analysts' number ledger
 
-#### [capstone#deliverables] A public repository: the memo, the charts, the log, the history
+#### [capstone#deliverables] A public repository: the memo, the charts, the ledger, the history
 
 *What you submit*
 
 - **The memo.** Two pages, the six sections of the template
 - **The charts.** Source code or specs, in Arabic and English
-- **Verification log.** Every number checked; every error found, by kind
+- **Number ledger.** Every number in the memo, with its unit and source
 - **Drafting history.** Commits that show how the memo was written
 
-> **AI policy.** AI-full for polishing the memo, provided every number is checked and logged. The briefing and its answers are unaided.
+> **AI policy.** AI-full for polishing the memo, provided every number is traced to the ledger. The briefing and its answers are unaided.
 
 #### [capstone#rubric] Six criteria, 100 points
 
@@ -1456,8 +1540,8 @@ Data Science Track · 3 teaching days + capstone day · 10 min talk and demo · 
 | Decision framed, recommendation first | 20% |
 | Evidence chosen, grouped and sourced | 20% |
 | Explanatory charts in Arabic and English | 15% |
-| Uncertainty, limits and harm, in plain words | 15% |
-| Every number verified and logged | 10% |
+| Uncertainty, value, limits and harm, in plain words | 15% |
+| Every number traced to the ledger | 10% |
 | The briefing and the answers | 20% |
 
 #### [capstone#course-result] Three assessed pieces make the course result
@@ -1528,7 +1612,7 @@ Rehearse once against a timer, open your charts on this screen, check your repos
 
 *After the course*
 
-- **The follow-up task:** brief one real decision at work with a two-page memo and a verification log, and share it with your trainer
+- **The follow-up task:** brief one real decision at work with a two-page memo and its number ledger, and share it with your trainer
 - **Your memo and charts stay yours:** keep the repository as a portfolio piece
 - **Next Academy courses:** DS-310 Problem Framing and Analytical Review, and the DS-390 Data Science Practicum
 

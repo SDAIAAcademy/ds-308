@@ -1,7 +1,7 @@
 ---
 course: "Data Storytelling and Decision Briefings"
 code: "DS-308"
-version: "2027.1.0"
+version: "2027.2.0"
 deck: "day2"
 day: 2
 language: "en"
@@ -27,10 +27,10 @@ Data Science Track · 3 teaching days + capstone day · 4 sessions · 4 labs · 
 
 *Today*
 
-- **Session 1 · Charts that explain**: An exploratory chart answers your questions; an explanatory chart answers the reader's, with the finding in its title
+- **Session 1 · Titles, reference lines and breaks**: A chart for a decision states its finding in the title, shows the value the decision compares against, and breaks the series where the measure changed
 - **Session 2 · Annotation and emphasis**: One message per chart: direct labels, one colour for emphasis, one annotation, in Arabic and English
 - **Session 3 · Uncertainty people can use**: Ranges and natural frequencies, and why words such as 'likely' are read so differently
-- **Session 4 · What would change our mind**: The assumptions under a recommendation, the result that would reverse it, scenarios, and who could be harmed
+- **Session 4 · What would change our mind**: The assumptions under a recommendation, the result that would reverse it, scenarios, who could be harmed, and reading the monitoring when the mix shifts
 
 #### [day2#review-day1] Which finding carries the recommendation?
 
@@ -43,43 +43,41 @@ Data Science Track · 3 teaching days + capstone day · 4 sessions · 4 labs · 
 - C. Reminders cut missed appointments from 18.6% to 14.0% in a randomised pilot
 - D. Reminders sent on Thursdays cut misses by 5.9 points
 
-### Session 1: Charts that explain
+### Session 1: Titles, reference lines and breaks
 
-#### [day2#s1] Charts that explain
+#### [day2#s1] Titles, reference lines and breaks
 
 *Session 1*
 
-- Tell an exploratory chart from an explanatory one
 - Write a chart title that states the finding
-- Remove what does not serve the finding
+- Add only the reference lines the decision uses, labelled on the chart
+- Break and label a series where a definition or instrument changed
 
 #### [day2#exploratory-vs-explanatory] An exploratory chart answers your question; an explanatory chart answers the reader's
 
 *Two jobs for a chart*
 
 - **Exploratory.** For you, while you look. Many charts, default settings, titles that name variables. Fast and disposable.
-- **Explanatory.** For a reader with ten minutes. One chart per message, the finding in the title, nothing that does not serve it.
+- **Explanatory.** For a reader with ten minutes and a decision. The finding in the title, the comparison on the chart, nothing they could misread.
 
 > **What goes wrong.** Pasting the exploratory chart into the memo because it is correct. Correct is not the same as clear.
 
-#### [day2#recap-marks-encodings] Building a chart is DS-203; this course decides what the chart says
+#### [day2#recap-marks-encodings] You chose and built the chart in DS-203; here it has to carry a decision
 
-*Recap from DS-203*
+*Recall from DS-203*
 
-- A chart maps data to **marks** (bars, lines, points) through **encodings** (position, length, colour)
-- Position and length are read most accurately; colour is for grouping and emphasis
-- The labs use Vega-Altair, a Python interface to the Vega-Lite grammar; ggplot2 or a business intelligence tool work the same way
+- Chart type, order, baseline and colour are DS-203 choices: Lab 2.1 gives you those parts ready made
+- This session adds what a decision maker needs on top: a **title that states the finding**, a **reference line** the decision uses, and a **labelled break** where the measure changed
+- The labs use Vega-Altair; ggplot2 or a business intelligence tool work the same way
 
-#### [day2#lead-chart-before] The analysts' lead-time chart is correct, and the reader still has to find the point
+#### [day2#lead-chart-before] The analysts' lead-time chart is correct, and still leaves the reader two questions
 
 *The analysts' chart*
 
-Figure: Bar chart titled no_show_rate by lead_band: four bars in alphabetical order, each a different colour, with a legend repeating the band names
+Figure: Bar chart titled no_show_rate by lead_band: four bars, each a different colour, with a legend repeating the band names
 
-- The title names two variables
-- Bands in alphabetical order, not by days
-- Four colours that mean nothing, and a legend for them
-- Axis titles in code: `no_show_rate`
+- **What is the finding?** The title names two variables
+- **Is 27% high?** Nothing on the chart says what a normal rate is
 
 #### [day2#title-states-finding] Write the finding in the title, with its number
 
@@ -87,68 +85,84 @@ Figure: Bar chart titled no_show_rate by lead_band: four bars in alphabetical or
 
 | Before: names variables | After: states the finding |
 | --- | --- |
-| `no_show_rate by lead_band` | Appointments booked over 30 days ahead were missed 27.4% of the time |
-| `rate by month, clinic` | About one appointment in five was missed in every month of 2025 |
-| `has_mobile x age_band` | Half the appointments of patients aged 75 or over had no mobile to remind |
+| `no_show_rate by lead_band` | Appointments booked over 30 days ahead were missed 27.4% of the time, well above the 19.7% average |
+| `missed_rate by month` | The July jump is a new definition of missed, not more patients missing |
 
-The subtitle says what is measured: the comparison, the population, the year.
+The subtitle says what is measured: the comparison, the population, the year. Compute first, then title: a title that states what the chart does not show is contradicted in front of the committee.
 
-#### [day2#lead-chart-after] Same data: ordered bands, one highlight, the finding on top
+#### [day2#reference-lines] A reference line puts on the chart the value the decision compares against
 
-*Lab 2.1, the lead-time chart rebuilt*
+*Compared with what?*
 
-Figure: Bar chart titled: appointments booked over 30 days ahead were missed 27.4% of the time, against 11.4% when booked under 7 days ahead. Bands in order of days, grey bars with the over 30 days bar in coral
+| Kind | In this case | What it lets the reader say |
+| --- | --- | --- |
+| Average or baseline | The cluster's 2025 rate, 19.7% | Which groups are above normal |
+| Target or threshold | Finance's SAR 60 ceiling; the 2.4-point break-even | Whether the option passes |
+| Event | The month the booking system changed | Why the series moves there |
 
-#### [day2#remove-what-does-not-serve] Everything on the chart either serves the finding or competes with it
+- Thin and dashed, in grey: it is context, not data
+- Labelled on the chart with what it is and its value, never in a legend
+- Only lines the decision uses: a round number nobody chose tells a story you did not compute
 
-*Subtract before you add*
+#### [day2#lead-chart-after] Same bars: a finding title and the average the reader compares against
 
-- **Legend**: replace with direct labels or an axis
-- **Colours**: one for the message, grey for the rest
-- **Gridlines and borders**: off, unless the reader reads values
-- **Code names**: replace with words
+*Lab 2.1, the lead-time chart*
 
-> **Keep** what protects the reader from misreading: a zero baseline for bars, the unit, the population.
+Figure: Bar chart titled: appointments booked over 30 days ahead were missed 27.4% of the time, well above the 19.7% average. Grey bars in order of days with a dashed line at 19.7% labelled 2025 average
 
-#### [day2#monthly-before-after] Six tangled clinic lines become one line that says the year was steady
+#### [day2#series-break-before] The monthly report says missed appointments jumped in July
 
-*Lab 2.1, the monthly chart*
+*The cluster's monthly report*
 
-Figure: Before: six coloured lines, one per clinic, crossing each other month by month, with a legend
+Figure: Line chart titled missed_rate by month: one joined line from January to December 2025 that jumps from 20.0% in June to 24.3% in July, on an axis that starts near 18%
 
-Figure: After: one line for the cluster, between 18.3% and 22.0% in every month of 2025, titled about one appointment in five was missed in every month
+- 20.0% in June, 24.3% in July: a rise of 4.3 points
+- One line, so it reads as one measure
+- Nothing on the chart says what happened in July
 
-#### [day2#mobile-after] The chart that surprises the committee is the one about who is left out
+#### [day2#series-break-why] From July the booking system counts a late cancellation as missed
 
-*Lab 2.1, the third chart*
+*What changed in July*
 
-Figure: Bar chart of the share of appointments without a registered mobile by age band: 5.0% for 0 to 17, 2.8% for 18 to 39, 5.5% for 40 to 59, 20.3% for 60 to 74 and 51.3% for 75 or over, highlighted
+| Month | No-shows only | No-shows and late cancellations | Gap (points) |
+| --- | --- | --- | --- |
+| July | 22.0% | 24.3% | 2.3 |
+| August | 20.2% | 22.9% | 2.7 |
+| September | 18.7% | 21.3% | 2.6 |
 
-#### [day2#check-explanatory] Which title makes the chart explanatory?
+Three months were counted both ways while the systems overlapped: the new definition adds 2.3 to 2.7 points, about 2.5. In July it is 2.3 of the 4.3 points; on the old definition, July rose 2.0 points from June.
+
+#### [day2#series-break-after] Break the line where the measure changed, and label the break
+
+*Lab 2.1, the report rebuilt*
+
+Figure: Line chart titled: the July jump is a new definition of missed, not more patients missing. Two separate segments, January to June labelled no-shows only and July to December labelled no-shows and late cancellations, with a dashed rule at July labelled new booking system
+
+#### [day2#check-series-break] How should the report show a change of definition?
 
 *Checkpoint*
 
-**Question:** A bar chart shows the miss rate for four lead-time bands, from 11.4% to 27.4%. Which title turns it into an explanatory chart?
+**Question:** The published rate rose from 20.0% in June to 24.3% in July, when late cancellations began to count as missed. Months counted both ways differ by 2.5 points. What should the chart show?
 
-- A. Appointments booked over 30 days ahead were missed 27.4% of the time
-- B. Miss rate by booking lead time, 2025
-- C. Lead time and attendance: an overview
-- D. Remind only appointments booked far ahead
+- A. One joined line, with the change of definition explained in a footnote below it
+- B. A break in July, each definition labelled, and about 2.5 points named as the new count
+- C. One line, with 2.5 points subtracted from every month from July
+- D. Only January to June on the chart, so that the two definitions never meet
 
-#### [day2#lab-2-1] Charts retitled as findings
+#### [day2#lab-2-1] A finding title, a reference line and a labelled break
 
 Lab 2.1 · 25 min
 
-Rebuild the analysts' three exploratory charts in Vega-Altair so each title states its finding and everything that does not serve it goes, with a note on each change.
+Give the analysts' lead-time chart a finding title and the cluster average as a reference line, and rebuild the monthly report so the July change of definition is a labelled break, not a jump.
 
-[D2_1_explanatory_charts.ipynb](https://colab.research.google.com/github/SDAIAAcademy/ds-308/blob/main/labs/D2_1_explanatory_charts.ipynb)
+[D2_1_reference_lines_breaks.ipynb](https://colab.research.google.com/github/SDAIAAcademy/ds-308/blob/main/labs/D2_1_reference_lines_breaks.ipynb)
 
-- [ ] Audit the three exploratory charts (4 min)
-- [ ] Compute the finding each chart shows (6 min)
-- [ ] Rebuild the lead-time chart: title, order, one highlight (6 min)
-- [ ] Rebuild the other two charts (6 min)
+- [ ] Audit the two exploratory charts (4 min)
+- [ ] Compute the findings and the reference values (5 min)
+- [ ] Lead-time chart: a finding title and a reference line (6 min)
+- [ ] Monthly report: break the series where the definition changed (7 min)
 - [ ] Note each change and save before and after (3 min)
-- [ ] ✱ Stretch: Rebuild one of the charts in ggplot2 or a business intelligence tool
+- [ ] ✱ Stretch: Show the three months counted both ways, so the reader sees the size of the change
 
 ### Session 2: Annotation and emphasis
 
@@ -358,6 +372,7 @@ Recompute the pilot's interval, check it with a bootstrap, rewrite it as natural
 - List the assumptions a recommendation rests on
 - Compute the result that would reverse it
 - Name who could be harmed and what protects them
+- Brief a like-for-like figure when the mix shifts
 
 #### [day2#assumptions-under-it] Every recommendation rests on assumptions; list them with the sign that one has failed
 
@@ -428,6 +443,32 @@ Figure: Curve of SAR per extra visit against the effect from 1 to 8 points, fall
 - The measure, the threshold, and what you would do
 - It goes into the memo's "What we will monitor"
 
+#### [day2#mix-shift-total] The total can rise while every kind of booking is missed less
+
+*Recall from DS-203: when the total reverses*
+
+| Booked ahead | Share, Q4 2025 | Missed, Q4 2025 | Share, Q1 2026 | Missed, Q1 2026 |
+| --- | --- | --- | --- | --- |
+| Under 7 days | 24.7% | 11.9% | 14.0% | 11.0% |
+| 7 to 14 days | 25.5% | 18.0% | 17.0% | 16.7% |
+| 15 to 30 days | 27.9% | 21.0% | 24.0% | 19.5% |
+| Over 30 days | 21.9% | 27.2% | 45.0% | 25.3% |
+| **All appointments** | 100% | **19.3%** | 100% | **20.4%** |
+
+Every band fell by 0.9 to 1.9 points. The total rose 1.1 points, because bookings over 30 days ahead, the ones missed most, went from about a fifth of appointments to almost half.
+
+#### [day2#mix-shift-brief] Give the like-for-like figure first, then the total and why they differ
+
+*How to brief it*
+
+- **18.0%** Q1 2026 rates at the Q4 2025 mix, against 19.3%
+- **20.4%** the total as recorded: more far-ahead bookings
+
+- "Every kind of booking was missed less than last quarter. The overall rate rose because far more appointments are now booked over 30 days ahead, the kind missed most. At last quarter's mix, the rate fell from 19.3% to 18.0%."
+
+- Compute the like-for-like figure: this quarter's rates weighted by the earlier quarter's shares
+- Show the parts beside the total, and name what moved the mix
+
 #### [day2#check-reversal] Which result should reverse the recommendation?
 
 *Checkpoint*
@@ -458,12 +499,12 @@ List the assumptions under the recommendation, compute the break-even effect and
 
 *Day 2 · wrap-up*
 
-- **The title is the finding.** One message per chart, one colour for it, direct labels, one annotation; the same numbers in both languages.
+- **The title is the finding.** A reference line the decision uses, a labelled break where the measure changed, one annotation; the same numbers in both languages.
 - **Frequencies, not jargon.** About 5 fewer in every 100, between 3 and 7. Test it on someone who is not an analyst.
-- **Name the reversal.** The assumptions, the break-even, the scenarios, and who could be harmed.
+- **Name the reversal.** The assumptions, the break-even, the scenarios and who could be harmed; like for like when the mix moves.
 
 #### [day2#next] Day 3: Brief and defend
 
 *Next*
 
-Tomorrow you write the memo, check an assistant's summary number by number, and brief and defend the recommendation out loud.
+Tomorrow you write the memo, test whether it is worth its cost on the committee's own measure, and brief and defend it out loud.

@@ -2,9 +2,9 @@
   "v": 1,
   "engine": "1.0.3",
   "build": {
-    "at": "2026-12-14T18:27:58Z",
-    "version": "2027.1.0",
-    "commit": "41ca9ce"
+    "at": "2026-12-15T07:32:32Z",
+    "version": "2027.2.0",
+    "commit": "ccd28a6"
   },
   "lang": "en",
   "dir": "ltr",
@@ -15,10 +15,10 @@
   "course": {
     "id": "ds-308",
     "code": "DS-308",
-    "version": "2027.1.0",
+    "version": "2027.2.0",
     "title": "Data Storytelling and Decision Briefings",
     "tagline": "Turn a finished analysis into a recommendation a decision maker can act on, in two pages and ten minutes",
-    "description": "Participants turn a completed analysis into a recommendation a decision maker can act on. Analysts at Al-Nakhla Health Cluster, a fictional regional health provider, have finished a study of missed outpatient appointments and a text-reminder pilot. Participants frame the decision, build an answer-first storyline from fourteen findings of mixed value, redesign exploratory charts to explain, state uncertainty in plain Arabic and English, write a two-page decision memo and give an assessed live briefing to a panel playing the cluster's executives. Chart construction is DS-203.",
+    "description": "Participants turn a completed analysis into a recommendation a decision maker can act on. Analysts at a fictional regional public health cluster (the case organisation) have finished a study of missed outpatient appointments and a text-reminder pilot. Participants frame the decision, build an answer-first storyline from fourteen findings of mixed value, redesign exploratory charts to explain, state uncertainty in plain Arabic and English, weigh whether a result is worth its cost on the measure the committee asked for, write a two-page decision memo and give an assessed live briefing to a panel playing the cluster's executives. Chart construction is DS-203.",
     "track": "data-science",
     "track_name": "Data Science Track",
     "level": 300,
@@ -63,19 +63,19 @@
       },
       {
         "id": "LO3",
-        "text": "Prepare explanatory charts whose titles state the finding, annotated for one message in Arabic and English, given three exploratory charts from the analysis",
+        "text": "Prepare explanatory charts whose titles state the finding, with the reference lines the decision uses and a labelled break where a measure changed, annotated for one message in Arabic and English, given exploratory charts and a monthly report from the analysis",
         "level": "Applied",
         "evidence": "before-and-after versions with a note on each change"
       },
       {
         "id": "LO4",
-        "text": "Draft plain-language statements of uncertainty, assumptions and risks using ranges, natural frequencies and scenarios, given pilot estimates with intervals",
+        "text": "Draft plain-language statements of uncertainty, value and risk using ranges, natural frequencies, scenarios, expected value and like-for-like comparisons, given pilot estimates with intervals and costs",
         "level": "Applied",
         "evidence": "a paragraph that a non-specialist reader restates correctly in a timed test"
       },
       {
         "id": "LO5",
-        "text": "Deliver a decision memo stating recommendation, evidence, uncertainty, alternatives and what to monitor, given a two-page limit",
+        "text": "Deliver a decision memo stating recommendation, evidence on the stated objective, uncertainty, alternatives and what to monitor, given a two-page limit",
         "level": "Performance",
         "evidence": "a memo scored on a published rubric"
       },
@@ -87,8 +87,8 @@
       }
     ],
     "case_study": {
-      "name": "Al-Nakhla Health Cluster",
-      "summary": "Al-Nakhla Health Cluster is a fictional regional health provider whose analysts have finished a study of missed outpatient appointments (30,000 appointments in six clinics in 2025) and a randomised 12-week text-reminder pilot (5,012 appointments). Participants frame the decision for the chief executive, sort fourteen findings of mixed value, redesign the charts, put the interval into plain words, write the memo, check an assistant's summary for altered numbers and defend the recommendation. All data is synthetic and generated with a fixed seed."
+      "name": "A regional public health cluster",
+      "summary": "The case organisation is a fictional regional public health cluster whose analysts have finished a study of missed outpatient appointments (30,000 appointments in six clinics in 2025) and a randomised 12-week text-reminder pilot (5,012 appointments). Participants frame the decision for the chief executive, sort fourteen findings of mixed value, redesign the charts, put the interval into plain words, write the memo, test whether reminders are worth their cost on the measure the committee asked for, and defend the recommendation. All data is synthetic and generated with a fixed seed."
     },
     "days": [
       {
@@ -302,12 +302,12 @@
           {
             "n": 1,
             "label": "Session 1",
-            "title": "Charts that explain",
-            "summary": "An exploratory chart answers your questions; an explanatory chart answers the reader's, with the finding in its title",
+            "title": "Titles, reference lines and breaks",
+            "summary": "A chart for a decision states its finding in the title, shows the value the decision compares against, and breaks the series where the measure changed",
             "outcomes": [
-              "Tell an exploratory chart from an explanatory one",
               "Write a chart title that states the finding",
-              "Remove what does not serve the finding"
+              "Add only the reference lines the decision uses, labelled on the chart",
+              "Break and label a series where a definition or instrument changed"
             ],
             "lo": [
               "LO3"
@@ -315,33 +315,33 @@
             "minutes": 50,
             "lab": {
               "id": "2.1",
-              "title": "Charts retitled as findings",
-              "summary": "Rebuild the analysts' three exploratory charts in Vega-Altair so each title states its finding and everything that does not serve it goes, with a note on each change.",
+              "title": "A finding title, a reference line and a labelled break",
+              "summary": "Give the analysts' lead-time chart a finding title and the cluster average as a reference line, and rebuild the monthly report so the July change of definition is a labelled break, not a jump.",
               "minutes": 25,
-              "href": "../labs/D2_1_explanatory_charts.ipynb",
+              "href": "../labs/D2_1_reference_lines_breaks.ipynb",
               "steps": [
                 {
-                  "text": "Audit the three exploratory charts",
+                  "text": "Audit the two exploratory charts",
                   "minutes": 4
                 },
                 {
-                  "text": "Compute the finding each chart shows",
+                  "text": "Compute the findings and the reference values",
+                  "minutes": 5
+                },
+                {
+                  "text": "Lead-time chart: a finding title and a reference line",
                   "minutes": 6
                 },
                 {
-                  "text": "Rebuild the lead-time chart: title, order, one highlight",
-                  "minutes": 6
-                },
-                {
-                  "text": "Rebuild the other two charts",
-                  "minutes": 6
+                  "text": "Monthly report: break the series where the definition changed",
+                  "minutes": 7
                 },
                 {
                   "text": "Note each change and save before and after",
                   "minutes": 3
                 }
               ],
-              "stretch": "Rebuild one of the charts in ggplot2 or a business intelligence tool"
+              "stretch": "Show the three months counted both ways, so the reader sees the size of the change"
             }
           },
           {
@@ -442,11 +442,12 @@
             "n": 4,
             "label": "Session 4",
             "title": "What would change our mind",
-            "summary": "The assumptions under a recommendation, the result that would reverse it, scenarios, and who could be harmed",
+            "summary": "The assumptions under a recommendation, the result that would reverse it, scenarios, who could be harmed, and reading the monitoring when the mix shifts",
             "outcomes": [
               "List the assumptions a recommendation rests on",
               "Compute the result that would reverse it",
-              "Name who could be harmed and what protects them"
+              "Name who could be harmed and what protects them",
+              "Brief a like-for-like figure when the mix shifts"
             ],
             "lo": [
               "LO4"
@@ -546,46 +547,47 @@
           {
             "n": 2,
             "label": "Session 2",
-            "title": "Checking AI-drafted material",
-            "summary": "Assistants alter and invent numbers fluently: extract every number, match it to its source, log every error",
+            "title": "Significance, value and the stated objective",
+            "summary": "A clear effect can be worth less than it costs and an unclear one can be a good bet; decide on expected value, measured on what the decision maker asked for",
             "outcomes": [
-              "Extract every number and its unit from a draft",
-              "Match each number to its source and classify the errors",
-              "Keep a verification log a reviewer can audit"
+              "Tell whether a result is significant from whether it is worth its cost",
+              "Weigh an option by expected value and the chance of a loss, using the interval",
+              "Measure the stated objective, not the proxy that moved most"
             ],
             "lo": [
+              "LO4",
               "LO5"
             ],
             "minutes": 50,
             "lab": {
               "id": "3.2",
-              "title": "Verify an assistant's summary",
-              "summary": "Check every number in Raqim's assistant-drafted summary against the ledger and log each error by kind: altered, invented, wrong unit, overstated.",
+              "title": "Worth it, and on the objective",
+              "summary": "Price a clear option that is not worth it and an unclear one that is, recompute the pilot on slots that served a patient, weigh it by expected value, and revise the memo's evidence and monitoring lines.",
               "minutes": 25,
-              "href": "../labs/D3_2_verify_numbers.ipynb",
+              "href": "../labs/D3_2_value_and_objective.ipynb",
               "steps": [
                 {
-                  "text": "Read the summary as the decision maker would",
-                  "minutes": 3
+                  "text": "Clear but not worth it: reminders for far-ahead bookings only",
+                  "minutes": 5
                 },
                 {
-                  "text": "Extract every number with its unit",
-                  "minutes": 6
-                },
-                {
-                  "text": "Match each number against the ledger",
-                  "minutes": 6
-                },
-                {
-                  "text": "Find the claims that carry no number",
+                  "text": "Unclear but worth it: the extra message in Dermatology",
                   "minutes": 4
                 },
                 {
-                  "text": "Log the errors and their kinds",
+                  "text": "The objective: slots that served a patient",
                   "minutes": 6
+                },
+                {
+                  "text": "Expected net value and the chance of falling short",
+                  "minutes": 6
+                },
+                {
+                  "text": "Revise the memo's evidence and monitoring lines",
+                  "minutes": 4
                 }
               ],
-              "stretch": "Ask a free hosted model for its own summary and check it the same way"
+              "stretch": "The gain in slots served if the clinics refilled 90% of cancelled slots"
             }
           },
           {
@@ -696,8 +698,8 @@
       }
     ],
     "capstone": {
-      "summary": "A two-page decision memo and a ten-minute live briefing on a second synthetic case (a school-transport routing study), with the source charts and verification log in a repository, followed by five minutes of questions from a panel playing decision makers",
-      "submission": "A link to a public GitHub repository holding the two-page memo, the source charts, the verification log and the memo's drafting history",
+      "summary": "A two-page decision memo and a ten-minute live briefing on a second synthetic case (a school-transport routing study), with the source charts and number ledger in a repository, followed by five minutes of questions from a panel playing decision makers",
+      "submission": "A link to a public GitHub repository holding the two-page memo, the source charts, the number ledger and the memo's drafting history",
       "talk_minutes": 10,
       "qa_minutes": 5,
       "rubric": [
@@ -714,11 +716,11 @@
           "weight": 15
         },
         {
-          "criterion": "Uncertainty, assumptions, limits and who could be harmed, in plain words",
+          "criterion": "Uncertainty, value against cost on the stated objective, assumptions, limits and who could be harmed, in plain words",
           "weight": 15
         },
         {
-          "criterion": "Every number verified and logged",
+          "criterion": "Every number traced to the ledger, with its unit and source",
           "weight": 10
         },
         {
@@ -748,7 +750,7 @@
         ]
       },
       {
-        "slot": "Assistant for drafting and the verification exercise",
+        "slot": "AI tutor for feedback on drafts",
         "examples": [
           "a free hosted open-weight model",
           "any commercial chat assistant"
@@ -783,6 +785,10 @@
           {
             "title": "Mauboussin and Mauboussin (2018): If you say something is likely, how likely do people think it is? Harvard Business Review",
             "url": "https://hbr.org/2018/07/if-you-say-something-is-likely-how-likely-do-people-think-it-is"
+          },
+          {
+            "title": "Wasserstein and Lazar (2016): The ASA statement on p-values: context, process, and purpose. The American Statistician",
+            "url": "https://doi.org/10.1080/00031305.2016.1154108"
           }
         ]
       },

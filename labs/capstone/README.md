@@ -1,6 +1,6 @@
 # Capstone: the routing study
 
-Al-Sarawat Education Directorate, a fictional directorate of education, tried a routing tool on 36 of its 110
+A fictional regional education directorate (the capstone's case organisation) tried a routing tool on 36 of its 110
 school-bus routes for one term. The Director General needs a recommendation she can take to
 the steering committee: two pages, and ten minutes with the committee. All data here is synthetic.
 
@@ -23,9 +23,10 @@ the steering committee: two pages, and ten minutes with the committee. All data 
 4. Rebuild the charts you need so that each title states its finding, in Arabic and in English, with the same
    numbers.
 5. State the uncertainty in plain words, the assumptions, what would reverse the recommendation, and who could be
-   harmed.
+   harmed. Price the option on the measure the decision maker asked for, and weigh it by expected value.
 6. Write the two-page memo on the template of Lab 3.1 (`../data/memo_template.md`), with every number traced.
-7. If an assistant helped you draft or polish, check every number it touched and log it.
+7. Keep a number ledger: every number in the memo, with its unit and source. If an assistant helped you polish,
+   trace every number it touched back to the ledger.
 8. Rehearse the ten-minute briefing.
 
 ## What you submit
@@ -34,11 +35,11 @@ A link to a public GitHub repository holding:
 
 - `memo.md` (or a PDF of it): the two-page memo;
 - `charts/`: the code or specifications of every chart in the memo and the briefing, in both languages;
-- `verification_log.csv`: every number checked, with the claim, the kind of error and the truth;
+- `ledger.csv`: every number in the memo, with its name, value, unit and source;
 - the memo's drafting history: commit as you write, not once at the end.
 
-The capstone is individual. Assistants may be used to polish the memo, provided every number is checked and
-logged. The briefing and your answers to the panel are unaided.
+The capstone is individual. Assistants may be used to polish the memo, provided every number is traced to the
+ledger. The briefing and your answers to the panel are unaided.
 
 ## How it is scored
 

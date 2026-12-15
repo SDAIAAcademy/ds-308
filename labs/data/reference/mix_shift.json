@@ -1,0 +1,35 @@
+{
+  "rate": {
+    "2025 Q4": {
+      "under 7 days": 11.9,
+      "7 to 14 days": 18.0,
+      "15 to 30 days": 21.0,
+      "over 30 days": 27.2
+    },
+    "2026 Q1": {
+      "under 7 days": 11.0,
+      "7 to 14 days": 16.7,
+      "15 to 30 days": 19.5,
+      "over 30 days": 25.3
+    }
+  },
+  "share": {
+    "2025 Q4": {
+      "under 7 days": 24.7,
+      "7 to 14 days": 25.5,
+      "15 to 30 days": 27.9,
+      "over 30 days": 21.9
+    },
+    "2026 Q1": {
+      "under 7 days": 14.0,
+      "7 to 14 days": 17.0,
+      "15 to 30 days": 24.0,
+      "over 30 days": 45.0
+    }
+  },
+  "total": {
+    "2025 Q4": 19.3,
+    "2026 Q1": 20.4
+  },
+  "fixed_mix_q1": 18.0
+}
