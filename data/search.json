@@ -1,6 +1,6 @@
 {
   "v": 1,
-  "engine": "1.0.5",
+  "engine": "1.1.1",
   "build": {
     "at": "2026-12-15T07:32:32Z",
     "version": "2027.2.0",
@@ -33,7 +33,7 @@
       "n": 3,
       "session": 1,
       "title": "Analyses serve decisions",
-      "text": "Session 1 Analyses serve decisions Tell a request about the past from the decision behind it Name the decision maker, the options and the criteria State the evidence that would change the choice 01",
+      "text": "Session 1 Analyses serve decisions Tell a request about the past from the decision behind it Name the decision maker, the options and the criteria State the evidence that would change the choice 01 Day 1 Find the decision You are here Day 2 Make it clear Day 3 Brief and defend Capstone",
       "href": "../slides/day1.html#s1"
     },
     {
@@ -132,7 +132,7 @@
       "n": 14,
       "session": 2,
       "title": "Know the audience",
-      "text": "Session 2 Know the audience Map stakeholders by what they know, need and will challenge Prepare the number each challenge needs Order a briefing around the decision maker 02",
+      "text": "Session 2 Know the audience Map stakeholders by what they know, need and will challenge Prepare the number each challenge needs Order a briefing around the decision maker 02 Day 1 Find the decision You are here Day 2 Make it clear Day 3 Brief and defend Capstone",
       "href": "../slides/day1.html#s2"
     },
     {
@@ -222,7 +222,7 @@
       "n": 24,
       "session": 3,
       "title": "From findings to claims",
-      "text": "Session 3 From findings to claims Tell a finding, a claim and a recommendation apart Discard fished subgroups, self-selected groups and small cells Give a reason for every finding left out 03",
+      "text": "Session 3 From findings to claims Tell a finding, a claim and a recommendation apart Discard fished subgroups, self-selected groups and small cells Give a reason for every finding left out 03 Day 1 Find the decision You are here Day 2 Make it clear Day 3 Brief and defend Capstone",
       "href": "../slides/day1.html#s3"
     },
     {
@@ -321,7 +321,7 @@
       "n": 35,
       "session": 4,
       "title": "Answer first",
-      "text": "Session 4 Answer first Write situation, complication, question and answer Write a headline a reader could act on alone Group findings under three supporting points 04",
+      "text": "Session 4 Answer first Write situation, complication, question and answer Write a headline a reader could act on alone Group findings under three supporting points 04 Day 1 Find the decision You are here Day 2 Make it clear Day 3 Brief and defend Capstone",
       "href": "../slides/day1.html#s4"
     },
     {
@@ -456,7 +456,7 @@
       "n": 4,
       "session": 1,
       "title": "Titles, reference lines and breaks",
-      "text": "Session 1 Titles, reference lines and breaks Write a chart title that states the finding Add only the reference lines the decision uses, labelled on the chart Break and label a series where a definition or instrument changed 01",
+      "text": "Session 1 Titles, reference lines and breaks Write a chart title that states the finding Add only the reference lines the decision uses, labelled on the chart Break and label a series where a definition or instrument changed 01 Day 1 Find the decision Day 2 Make it clear You are here Day 3 Brief and defend Capstone",
       "href": "../slides/day2.html#s1"
     },
     {
@@ -564,7 +564,7 @@
       "n": 16,
       "session": 2,
       "title": "Annotation and emphasis",
-      "text": "Session 2 Annotation and emphasis Choose the one message a chart carries Replace a legend with direct labels and one annotation Lay out the same chart in Arabic with the same numbers 02",
+      "text": "Session 2 Annotation and emphasis Choose the one message a chart carries Replace a legend with direct labels and one annotation Lay out the same chart in Arabic with the same numbers 02 Day 1 Find the decision Day 2 Make it clear You are here Day 3 Brief and defend Capstone",
       "href": "../slides/day2.html#s2"
     },
     {
@@ -654,7 +654,7 @@
       "n": 26,
       "session": 3,
       "title": "Uncertainty people can use",
-      "text": "Session 3 Uncertainty people can use Restate an interval as a range in natural frequencies Avoid verbal probability words that readers misread Test a statement on a non-specialist 03",
+      "text": "Session 3 Uncertainty people can use Restate an interval as a range in natural frequencies Avoid verbal probability words that readers misread Test a statement on a non-specialist 03 Day 1 Find the decision Day 2 Make it clear You are here Day 3 Brief and defend Capstone",
       "href": "../slides/day2.html#s3"
     },
     {
@@ -744,7 +744,7 @@
       "n": 36,
       "session": 4,
       "title": "What would change our mind",
-      "text": "Session 4 What would change our mind List the assumptions a recommendation rests on Compute the result that would reverse it Name who could be harmed and what protects them Brief a like-for-like figure when the mix shifts 04",
+      "text": "Session 4 What would change our mind List the assumptions a recommendation rests on Compute the result that would reverse it Name who could be harmed and what protects them Brief a like-for-like figure when the mix shifts 04 Day 1 Find the decision Day 2 Make it clear You are here Day 3 Brief and defend Capstone",
       "href": "../slides/day2.html#s4"
     },
     {
@@ -897,7 +897,7 @@
       "n": 4,
       "session": 1,
       "title": "The two-page memo",
-      "text": "Session 1 The two-page memo Write a recommendation paragraph that leads Support it with three points, each with its number and source Trace every number to the number ledger 01",
+      "text": "Session 1 The two-page memo Write a recommendation paragraph that leads Support it with three points, each with its number and source Trace every number to the number ledger 01 Day 1 Find the decision Day 2 Make it clear Day 3 Brief and defend You are here Capstone",
       "href": "../slides/day3.html#s1"
     },
     {
@@ -987,7 +987,7 @@
       "n": 14,
       "session": 2,
       "title": "Significance, value and the stated objective",
-      "text": "Session 2 Significance, value and the stated objective Tell whether a result is significant from whether it is worth its cost Weigh an option by expected value and the chance of a loss, using the interval Measure the stated objective, not the proxy that moved most 02",
+      "text": "Session 2 Significance, value and the stated objective Tell whether a result is significant from whether it is worth its cost Weigh an option by expected value and the chance of a loss, using the interval Measure the stated objective, not the proxy that moved most 02 Day 1 Find the decision Day 2 Make it clear Day 3 Brief and defend You are here Capstone",
       "href": "../slides/day3.html#s2"
     },
     {
@@ -1095,7 +1095,7 @@
       "n": 26,
       "session": 3,
       "title": "Spoken briefings",
-      "text": "Session 3 Spoken briefings Cut a memo to a timed spoken script Put the answer in the first 30 seconds Use timed feedback to revise a delivery 03",
+      "text": "Session 3 Spoken briefings Cut a memo to a timed spoken script Put the answer in the first 30 seconds Use timed feedback to revise a delivery 03 Day 1 Find the decision Day 2 Make it clear Day 3 Brief and defend You are here Capstone",
       "href": "../slides/day3.html#s3"
     },
     {
@@ -1185,7 +1185,7 @@
       "n": 36,
       "session": 4,
       "title": "Handling hard questions",
-      "text": "Session 4 Handling hard questions Classify a challenge by what it tests Answer with a direct answer, the evidence and its limit Say what is not known without losing the room 04",
+      "text": "Session 4 Handling hard questions Classify a challenge by what it tests Answer with a direct answer, the evidence and its limit Say what is not known without losing the room 04 Day 1 Find the decision Day 2 Make it clear Day 3 Brief and defend You are here Capstone",
       "href": "../slides/day3.html#s4"
     },
     {

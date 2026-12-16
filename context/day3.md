@@ -53,6 +53,8 @@ Data Science Track · 3 teaching days + capstone day · 4 sessions · 4 labs · 
 - Support it with three points, each with its number and source
 - Trace every number to the number ledger
 
+Course map: Day 3 of 3, session 1 of 4
+
 #### [day3#memo-anatomy] Six sections, in the order the decision maker needs them
 
 *The two-page template*
@@ -165,6 +167,8 @@ Draft the memo's recommendation and evidence sections from the two-page template
 - Tell whether a result is significant from whether it is worth its cost
 - Weigh an option by expected value and the chance of a loss, using the interval
 - Measure the stated objective, not the proxy that moved most
+
+Course map: Day 3 of 3, session 2 of 4
 
 #### [day3#breakeven-recall] The memo's cost line clears yesterday's break-even by 0.1 points
 
@@ -303,6 +307,8 @@ Price a clear option that is not worth it and an unclear one that is, recompute 
 - Put the answer in the first 30 seconds
 - Use timed feedback to revise a delivery
 
+Course map: Day 3 of 3, session 3 of 4
+
 #### [day3#not-the-memo-aloud] A briefing is not the memo read aloud: a listener cannot go back
 
 *Speaking is a different text*
@@ -394,6 +400,8 @@ Cut the memo to a three-minute spoken script with the answer in the first 30 sec
 - Classify a challenge by what it tests
 - Answer with a direct answer, the evidence and its limit
 - Say what is not known without losing the room
+
+Course map: Day 3 of 3, session 4 of 4
 
 #### [day3#question-types] Knowing what a question tests tells you which evidence to reach for
 

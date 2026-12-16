@@ -42,6 +42,8 @@ Data Science Track · 3 teaching days + capstone day · 4 sessions · 4 labs · 
 - Name the decision maker, the options and the criteria
 - State the evidence that would change the choice
 
+Course map: Day 1 of 3, session 1 of 4
+
 #### [day1#the-case] An analysis is finished; a decision is three weeks away
 
 *A regional public health cluster*
@@ -160,6 +162,8 @@ Recompute the size of the problem from the 2025 appointments and write a one-pag
 - Prepare the number each challenge needs
 - Order a briefing around the decision maker
 
+Course map: Day 1 of 3, session 2 of 4
+
 #### [day1#four-readers] Each reader arrives knowing something different and fearing something different
 
 *One decision, four readers*
@@ -266,6 +270,8 @@ Map the chief executive, operations, finance and patient experience by what they
 - Tell a finding, a claim and a recommendation apart
 - Discard fished subgroups, self-selected groups and small cells
 - Give a reason for every finding left out
+
+Course map: Day 1 of 3, session 3 of 4
 
 #### [day1#finding-claim-recommendation] A finding is what the data shows; a claim is why it matters; a recommendation is what to do
 
@@ -379,6 +385,8 @@ Sort the analysts' fourteen findings into claims, context and discards with a re
 - Write situation, complication, question and answer
 - Write a headline a reader could act on alone
 - Group findings under three supporting points
+
+Course map: Day 1 of 3, session 4 of 4
 
 #### [day1#two-orders] An analysis ends with the answer; a briefing starts with it
 

@@ -53,6 +53,8 @@ Data Science Track · 3 teaching days + capstone day · 4 sessions · 4 labs · 
 - Add only the reference lines the decision uses, labelled on the chart
 - Break and label a series where a definition or instrument changed
 
+Course map: Day 2 of 3, session 1 of 4
+
 #### [day2#exploratory-vs-explanatory] An exploratory chart answers your question; an explanatory chart answers the reader's
 
 *Two jobs for a chart*
@@ -174,6 +176,8 @@ Give the analysts' lead-time chart a finding title and the cluster average as a 
 - Replace a legend with direct labels and one annotation
 - Lay out the same chart in Arabic with the same numbers
 
+Course map: Day 2 of 3, session 2 of 4
+
 #### [day2#one-message] Decide the one message the chart carries, in one sentence
 
 *Before you draw*
@@ -269,6 +273,8 @@ Annotate the pilot chart for one message, with direct labels and one annotation,
 - Restate an interval as a range in natural frequencies
 - Avoid verbal probability words that readers misread
 - Test a statement on a non-specialist
+
+Course map: Day 2 of 3, session 3 of 4
 
 #### [day2#interval-answers-how-sure] 4.6 points fewer misses, and the interval says how sure: 2.5 to 6.6
 
@@ -373,6 +379,8 @@ Recompute the pilot's interval, check it with a bootstrap, rewrite it as natural
 - Compute the result that would reverse it
 - Name who could be harmed and what protects them
 - Brief a like-for-like figure when the mix shifts
+
+Course map: Day 2 of 3, session 4 of 4
 
 #### [day2#assumptions-under-it] Every recommendation rests on assumptions; list them with the sign that one has failed
 

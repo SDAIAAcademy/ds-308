@@ -58,6 +58,8 @@ Data Science Track · 3 teaching days + capstone day · 4 sessions · 4 labs · 
 - Name the decision maker, the options and the criteria
 - State the evidence that would change the choice
 
+Course map: Day 1 of 3, session 1 of 4
+
 #### [day1#the-case] An analysis is finished; a decision is three weeks away
 
 *A regional public health cluster*
@@ -176,6 +178,8 @@ Recompute the size of the problem from the 2025 appointments and write a one-pag
 - Prepare the number each challenge needs
 - Order a briefing around the decision maker
 
+Course map: Day 1 of 3, session 2 of 4
+
 #### [day1#four-readers] Each reader arrives knowing something different and fearing something different
 
 *One decision, four readers*
@@ -282,6 +286,8 @@ Map the chief executive, operations, finance and patient experience by what they
 - Tell a finding, a claim and a recommendation apart
 - Discard fished subgroups, self-selected groups and small cells
 - Give a reason for every finding left out
+
+Course map: Day 1 of 3, session 3 of 4
 
 #### [day1#finding-claim-recommendation] A finding is what the data shows; a claim is why it matters; a recommendation is what to do
 
@@ -395,6 +401,8 @@ Sort the analysts' fourteen findings into claims, context and discards with a re
 - Write situation, complication, question and answer
 - Write a headline a reader could act on alone
 - Group findings under three supporting points
+
+Course map: Day 1 of 3, session 4 of 4
 
 #### [day1#two-orders] An analysis ends with the answer; a briefing starts with it
 
@@ -553,6 +561,8 @@ Data Science Track · 3 teaching days + capstone day · 4 sessions · 4 labs · 
 - Add only the reference lines the decision uses, labelled on the chart
 - Break and label a series where a definition or instrument changed
 
+Course map: Day 2 of 3, session 1 of 4
+
 #### [day2#exploratory-vs-explanatory] An exploratory chart answers your question; an explanatory chart answers the reader's
 
 *Two jobs for a chart*
@@ -674,6 +684,8 @@ Give the analysts' lead-time chart a finding title and the cluster average as a 
 - Replace a legend with direct labels and one annotation
 - Lay out the same chart in Arabic with the same numbers
 
+Course map: Day 2 of 3, session 2 of 4
+
 #### [day2#one-message] Decide the one message the chart carries, in one sentence
 
 *Before you draw*
@@ -769,6 +781,8 @@ Annotate the pilot chart for one message, with direct labels and one annotation,
 - Restate an interval as a range in natural frequencies
 - Avoid verbal probability words that readers misread
 - Test a statement on a non-specialist
+
+Course map: Day 2 of 3, session 3 of 4
 
 #### [day2#interval-answers-how-sure] 4.6 points fewer misses, and the interval says how sure: 2.5 to 6.6
 
@@ -873,6 +887,8 @@ Recompute the pilot's interval, check it with a bootstrap, rewrite it as natural
 - Compute the result that would reverse it
 - Name who could be harmed and what protects them
 - Brief a like-for-like figure when the mix shifts
+
+Course map: Day 2 of 3, session 4 of 4
 
 #### [day2#assumptions-under-it] Every recommendation rests on assumptions; list them with the sign that one has failed
 
@@ -1051,6 +1067,8 @@ Data Science Track · 3 teaching days + capstone day · 4 sessions · 4 labs · 
 - Support it with three points, each with its number and source
 - Trace every number to the number ledger
 
+Course map: Day 3 of 3, session 1 of 4
+
 #### [day3#memo-anatomy] Six sections, in the order the decision maker needs them
 
 *The two-page template*
@@ -1163,6 +1181,8 @@ Draft the memo's recommendation and evidence sections from the two-page template
 - Tell whether a result is significant from whether it is worth its cost
 - Weigh an option by expected value and the chance of a loss, using the interval
 - Measure the stated objective, not the proxy that moved most
+
+Course map: Day 3 of 3, session 2 of 4
 
 #### [day3#breakeven-recall] The memo's cost line clears yesterday's break-even by 0.1 points
 
@@ -1301,6 +1321,8 @@ Price a clear option that is not worth it and an unclear one that is, recompute 
 - Put the answer in the first 30 seconds
 - Use timed feedback to revise a delivery
 
+Course map: Day 3 of 3, session 3 of 4
+
 #### [day3#not-the-memo-aloud] A briefing is not the memo read aloud: a listener cannot go back
 
 *Speaking is a different text*
@@ -1392,6 +1414,8 @@ Cut the memo to a three-minute spoken script with the answer in the first 30 sec
 - Classify a challenge by what it tests
 - Answer with a direct answer, the evidence and its limit
 - Say what is not known without losing the room
+
+Course map: Day 3 of 3, session 4 of 4
 
 #### [day3#question-types] Knowing what a question tests tells you which evidence to reach for
 

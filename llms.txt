@@ -7,14 +7,14 @@ Each slide is a heading such as "#### [day1#slide-id] Title": cite slides by tha
 ## Course
 
 - [Course page](https://sdaiaacademy.github.io/ds-308/index.md): overview, outcomes, schedule and labs; the page itself is https://sdaiaacademy.github.io/ds-308/index.html
-- [The whole course](https://sdaiaacademy.github.io/ds-308/llms-full.txt): every unit, session and slide in one file, about 17,787 tokens
+- [The whole course](https://sdaiaacademy.github.io/ds-308/llms-full.txt): every unit, session and slide in one file, about 17,907 tokens
 - [Practice questions](https://sdaiaacademy.github.io/ds-308/practice.html): questions to check yourself, with feedback after each answer
 
 ## Slides
 
-- [Day 1: Find the decision](https://sdaiaacademy.github.io/ds-308/slides/day1.md): From a request to a decision, and from fourteen findings to one storyline; sessions: Analyses serve decisions, Know the audience, From findings to claims, Answer first; page: https://sdaiaacademy.github.io/ds-308/slides/day1.html; about 5,175 tokens
-- [Day 2: Make it clear](https://sdaiaacademy.github.io/ds-308/slides/day2.md): Charts that explain, and uncertainty in words a reader can use; sessions: Titles, reference lines and breaks, Annotation and emphasis, Uncertainty people can use, What would change our mind; page: https://sdaiaacademy.github.io/ds-308/slides/day2.html; about 5,509 tokens
-- [Day 3: Brief and defend](https://sdaiaacademy.github.io/ds-308/slides/day3.md): The two-page memo, the numbers checked, the briefing defended; sessions: The two-page memo, Significance, value and the stated objective, Spoken briefings, Handling hard questions; page: https://sdaiaacademy.github.io/ds-308/slides/day3.html; about 5,324 tokens
+- [Day 1: Find the decision](https://sdaiaacademy.github.io/ds-308/slides/day1.md): From a request to a decision, and from fourteen findings to one storyline; sessions: Analyses serve decisions, Know the audience, From findings to claims, Answer first; page: https://sdaiaacademy.github.io/ds-308/slides/day1.html; about 5,215 tokens
+- [Day 2: Make it clear](https://sdaiaacademy.github.io/ds-308/slides/day2.md): Charts that explain, and uncertainty in words a reader can use; sessions: Titles, reference lines and breaks, Annotation and emphasis, Uncertainty people can use, What would change our mind; page: https://sdaiaacademy.github.io/ds-308/slides/day2.html; about 5,549 tokens
+- [Day 3: Brief and defend](https://sdaiaacademy.github.io/ds-308/slides/day3.md): The two-page memo, the numbers checked, the briefing defended; sessions: The two-page memo, Significance, value and the stated objective, Spoken briefings, Handling hard questions; page: https://sdaiaacademy.github.io/ds-308/slides/day3.html; about 5,364 tokens
 - [Capstone: Capstone project presentations](https://sdaiaacademy.github.io/ds-308/slides/capstone.md): page: https://sdaiaacademy.github.io/ds-308/slides/capstone.html; about 1,222 tokens
 
 ## Labs
@@ -34,8 +34,8 @@ Each slide is a heading such as "#### [day1#slide-id] Title": cite slides by tha
 
 ## Context files
 
-- [context/course.md](https://sdaiaacademy.github.io/ds-308/context/course.md): the whole course, for an assistant that takes a file, about 17,787 tokens
-- [context/day1.md](https://sdaiaacademy.github.io/ds-308/context/day1.md): Day 1, about 5,175 tokens
-- [context/day2.md](https://sdaiaacademy.github.io/ds-308/context/day2.md): Day 2, about 5,509 tokens
-- [context/day3.md](https://sdaiaacademy.github.io/ds-308/context/day3.md): Day 3, about 5,324 tokens
+- [context/course.md](https://sdaiaacademy.github.io/ds-308/context/course.md): the whole course, for an assistant that takes a file, about 17,907 tokens
+- [context/day1.md](https://sdaiaacademy.github.io/ds-308/context/day1.md): Day 1, about 5,215 tokens
+- [context/day2.md](https://sdaiaacademy.github.io/ds-308/context/day2.md): Day 2, about 5,549 tokens
+- [context/day3.md](https://sdaiaacademy.github.io/ds-308/context/day3.md): Day 3, about 5,364 tokens
 - [context/capstone.md](https://sdaiaacademy.github.io/ds-308/context/capstone.md): Capstone, about 1,222 tokens
