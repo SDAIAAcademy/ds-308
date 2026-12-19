@@ -25,107 +25,111 @@
 
 <section class="slide" id="exploratory-vs-explanatory" data-label="Two jobs" data-lo="LO3">
   <div class="kicker">Two jobs for a chart</div>
-  <h2>An exploratory chart answers your question; an explanatory chart answers the reader's</h2>
+  <h2>An <dfn data-term="exploratory chart|exploratory">exploratory chart</dfn> answers your question; an <dfn data-term="explanatory chart|explanatory">explanatory chart</dfn> answers the reader's</h2>
   <div class="cols cols-2">
-    <div class="card c-navy"><h4>Exploratory</h4><p class="small mb0">For you, while you look. Many charts, default settings, titles that name variables. Fast and disposable.</p></div>
-    <div class="card c-teal"><h4>Explanatory</h4><p class="small mb0">For a reader with ten minutes and a decision. The finding in the title, the comparison on the chart, nothing they could misread.</p></div>
+    <div class="card c-navy frag"><h4>Exploratory</h4><p class="small mb0">For you, while you look. Many charts, default settings, titles that name variables. Fast and disposable.</p></div>
+    <div class="card c-teal frag"><h4>Explanatory</h4><p class="small mb0">For a reader with ten minutes and a decision. The finding in the title, the comparison on the chart, nothing they could misread.</p></div>
   </div>
-  <div class="callout warn mt"><b>What goes wrong.</b> Pasting the exploratory chart into the memo because it is correct. Correct is not the same as clear.</div>
-  <aside class="notes"><p>Ask participants to look at the chart they brought from their own work. Which job was it made for? Most will say explanatory; the title usually says otherwise.</p></aside>
+  <div class="callout warn mt frag"><b>What goes wrong.</b> Pasting the exploratory chart into the memo because it is correct. Correct is not the same as clear.</div>
+  <aside class="notes"><p>Press 1: the chart you make for yourself. Press 2: the chart you make for someone else. Now ask participants to look at the chart they brought from their own work: which job was it made for? Most will say explanatory; the title usually says otherwise. Press 3: the usual mistake.</p></aside>
 </section>
 
-<section class="slide" id="recap-marks-encodings" data-label="Recall" data-lo="LO3">
-  <div class="kicker">Recall from DS-203</div>
-  <h2>You chose and built the chart in DS-203; here it has to carry a decision</h2>
-  <ul class="bullets">
-    <li>Chart type, order, baseline and colour are DS-203 choices: Lab 2.1 gives you those parts ready made</li>
-    <li>This session adds what a decision maker needs on top: a <b>title that states the finding</b>, a <b>reference line</b> the decision uses, and a <b>labelled break</b> where the measure changed</li>
-    <li>The labs use Vega-Altair; ggplot2 or a business intelligence tool work the same way</li>
-  </ul>
-  <aside class="notes"><p>One slide only: choosing and building charts is the subject of DS-203, a prerequisite. If several participants have never used Vega-Altair, pair them with someone who has for Lab 2.1; the bars and lines are given and the exercises ask for the title, the reference line and the break. Sources: altair-viz.github.io, vega.github.io/vega-lite.</p></aside>
+<section class="slide" id="recap-marks-encodings" data-label="Three additions" data-lo="LO3">
+  <div class="kicker">From correct to ready</div>
+  <h2>A correct chart needs up to three additions before it can carry a decision</h2>
+  <div class="callout recap"><b>Recap.</b> Building a chart means choosing its type, order, zero line and colours. Lab 2.1 gives you those ready made.</div>
+  <div class="mt"><ul class="bullets">
+    <li class="frag">A <b>title</b> that states the finding</li>
+    <li class="frag">A <b>line</b> at the value the decision compares against</li>
+    <li class="frag">A <b>gap</b> in the series where the measure itself changed</li>
+  </ul></div>
+  <p class="xsmall muted">The labs use Vega-Altair; ggplot2 or a business intelligence tool work the same way.</p>
+  <aside class="notes"><p>The recap line is all the room needs on building charts; depth is in DS-203. Press 1: the title. Press 2: the line. Press 3: the gap. Not every chart needs all three, and the next slide asks which. If several participants have never used Vega-Altair, pair them with someone who has for Lab 2.1; the bars and lines are given, and the exercises ask for the title, the line and the gap. Sources: altair-viz.github.io, vega.github.io/vega-lite.</p></aside>
 </section>
 
 <section class="slide" id="lead-chart-before" data-label="Before" data-lo="LO3">
   <div class="kicker">The analysts' chart</div>
-  <h2>The analysts' lead-time chart is correct, and still leaves the reader two questions</h2>
+  <h2>This chart is correct. Which of the three additions does it need?</h2>
   <div class="cols cols-32 mid">
     <div class="figure"><img src="../assets/fig-lead-before.svg" width="900" alt="Bar chart titled no_show_rate by lead_band: four bars, each a different colour, with a legend repeating the band names"/></div>
     <ul class="bullets small">
-      <li><b>What is the finding?</b> The title names two variables</li>
-      <li><b>Is 27% high?</b> Nothing on the chart says what a normal rate is</li>
+      <li class="frag"><b>What is the finding?</b> The title names two variables</li>
+      <li class="frag"><b>Is 27% high?</b> Nothing on the chart says what a normal rate is</li>
     </ul>
   </div>
-  <aside class="notes"><p>Drawn by health.exploratory("lead"), the "before" of Lab 2.1. Ask the room: is the tallest bar bad? Someone will say "compared with what?". That is the question a reference line answers. The order and colours are DS-203 fixes; do not spend time on them here.</p></aside>
+  <aside class="notes"><p>Give the room half a minute with the chart, then ask the heading. Press 1: a title. Press 2: a line to compare with; someone will already have said "compared with what?". It does not need the third addition: the measure is the same in all four bars. Drawn by health.exploratory("lead"), the "before" of Lab 2.1. The order and the colours are for the chart's builder to fix; do not spend time on them here.</p></aside>
 </section>
 
 <section class="slide" id="title-states-finding" data-label="Titles" data-lo="LO3">
   <div class="kicker">The single biggest change</div>
   <h2>Write the finding in the title, with its number</h2>
-  <table class="t small">
-    <tr><th>Before: names variables</th><th>After: states the finding</th></tr>
-    <tr><td><code>no_show_rate by lead_band</code></td><td>Appointments booked over 30 days ahead were missed 27.4% of the time, well above the 19.7% average</td></tr>
-    <tr><td><code>missed_rate by month</code></td><td>The July jump is a new definition of missed, not more patients missing</td></tr>
-  </table>
-  <p class="small mt">The subtitle says what is measured: the comparison, the population, the year. Compute first, then title: a title that states what the chart does not show is contradicted in front of the committee.</p>
-  <aside class="notes"><p>These are the titles of the Lab 2.1 solution. A reader who reads only the titles gets both findings. The second title has no percentage in it, but it states a finding the reader would otherwise get wrong; its subtitle carries the size of the change.</p></aside>
+  <div class="cols cols-2">
+    <div class="card c-navy flat"><h4>Before: names variables</h4><p class="mb0"><code>no_show_rate by lead_band</code></p></div>
+    <div class="card c-teal flat frag"><h4>After: states the finding</h4><p class="mb0">Appointments booked over 30 days ahead were missed 27.4% of the time, well above the 19.7% average</p></div>
+  </div>
+  <div class="mt"><ul class="bullets small">
+    <li class="frag">The subtitle says what is measured: the comparison, the population, the year</li>
+    <li class="frag">Compute first, then title: the committee will check the title against the chart</li>
+  </ul></div>
+  <aside class="notes"><p>Ask each person to write a title for the chart they have just seen, in one sentence; hear two. Press 1: the title of the Lab 2.1 solution. Press 2: what belongs in the subtitle instead. Press 3: the order of work; a title that states what the chart does not show is contradicted in front of the committee. A reader who reads only the titles should still get the findings.</p></aside>
 </section>
 
 <section class="slide" id="reference-lines" data-label="Reference lines" data-lo="LO3">
   <div class="kicker">Compared with what?</div>
-  <h2>A reference line puts on the chart the value the decision compares against</h2>
+  <h2>A <dfn>reference line</dfn> puts on the chart the value the decision compares against</h2>
   <table class="t small">
     <tr><th>Kind</th><th>In this case</th><th>What it lets the reader say</th></tr>
-    <tr><td>Average or baseline</td><td>The cluster's 2025 rate, 19.7%</td><td>Which groups are above normal</td></tr>
-    <tr><td>Target or threshold</td><td>Finance's SAR 60 ceiling; the 2.4-point break-even</td><td>Whether the option passes</td></tr>
-    <tr><td>Event</td><td>The month the booking system changed</td><td>Why the series moves there</td></tr>
+    <tr class="frag"><td>Average or baseline</td><td>The cluster's 2025 rate, 19.7%</td><td>Which groups are above normal</td></tr>
+    <tr class="frag"><td>Target or threshold</td><td>Finance's SAR 60 ceiling</td><td>Whether the option passes</td></tr>
+    <tr class="frag"><td>Event</td><td>The week the reminders start</td><td>Why the series moves there</td></tr>
   </table>
-  <ul class="bullets small mt">
-    <li>Thin and dashed, in grey: it is context, not data</li>
-    <li>Labelled on the chart with what it is and its value, never in a legend</li>
-    <li>Only lines the decision uses: a round number nobody chose tells a story you did not compute</li>
-  </ul>
-  <aside class="notes"><p>Ask for one reference line from their own work that a decision maker would use: a service-level target, last year's figure, a budget. Day 2 Session 4 draws the SAR 60 ceiling on the cost curve; Day 3 uses the break-even as the monitoring threshold.</p></aside>
+  <div class="mt"><ul class="bullets small">
+    <li class="frag" data-frag="s">Thin and dashed, in grey: it is context, not data</li>
+    <li class="frag" data-frag="s">Labelled on the chart with what it is and its value, never in a legend</li>
+    <li class="frag" data-frag="s">Only lines the decision uses: a round number nobody chose tells a story you did not compute</li>
+  </ul></div>
+  <aside class="notes"><p>Press 1: an average. Press 2: a target. Press 3: an event, drawn as a vertical line. Press 4: how to draw it, and the rule that matters most: only lines the decision uses. Then ask for one reference line from their own work that a decision maker would use: a service-level target, last year's figure, a budget. Session 4 today draws the SAR 60 ceiling on a cost curve.</p></aside>
 </section>
 
 <section class="slide" id="lead-chart-after" data-label="After" data-lo="LO3">
-  <div class="kicker">Lab 2.1, the lead-time chart</div>
+  <div class="kicker">The lead-time chart, rebuilt</div>
   <h2>Same bars: a finding title and the average the reader compares against</h2>
   <div class="figure"><img src="../assets/fig-lead-after.svg" width="1300" alt="Bar chart titled: appointments booked over 30 days ahead were missed 27.4% of the time, well above the 19.7% average. Grey bars in order of days with a dashed line at 19.7% labelled 2025 average"/></div>
-  <aside class="notes"><p>Two bands sit above the line and two below: the reader sees that at once, without reading a value. The lab checks the line and its label with health.chart_audit and the chart's layers.</p></aside>
+  <aside class="notes"><p>Two bands sit above the line and two below: the reader sees that at once, without reading a value. Give the room a moment to read it as the committee would. Participants build this chart in Lab 2.1, which checks the line and its label with health.chart_audit and the chart's layers.</p></aside>
 </section>
 
 <section class="slide" id="series-break-before" data-label="The report" data-lo="LO3">
   <div class="kicker">The cluster's monthly report</div>
-  <h2>The monthly report says missed appointments jumped in July</h2>
+  <h2>What will the committee conclude from this report?</h2>
   <div class="cols cols-32 mid">
     <div class="figure"><img src="../assets/fig-report-before.svg" width="900" alt="Line chart titled missed_rate by month: one joined line from January to December 2025 that jumps from 20.0% in June to 24.3% in July, on an axis that starts near 18%"/></div>
     <ul class="bullets small">
       <li>20.0% in June, 24.3% in July: a rise of 4.3 points</li>
-      <li>One line, so it reads as one measure</li>
-      <li>Nothing on the chart says what happened in July</li>
+      <li class="frag">One joined line, so it reads as one measure: more patients are missing appointments</li>
+      <li class="frag">Nothing on the chart says what happened in July</li>
     </ul>
   </div>
-  <aside class="notes"><p>Drawn by health.exploratory("report") from data/monthly_report.csv. Ask: what would the committee conclude? That patients got worse at keeping appointments in the second half of the year, just as reminders are being proposed.</p></aside>
+  <aside class="notes"><p>Ask the heading. Press 1: that patients got worse at keeping appointments in the second half of the year, just as reminders are being proposed. Press 2: what the chart does not say; leave the cause for the next slide. Drawn by health.exploratory("report") from data/monthly_report.csv.</p></aside>
 </section>
 
-<section class="slide" id="series-break-why" data-label="The definition" data-lo="LO3">
+<section class="slide" id="series-break-why" data-label="July" data-lo="LO3">
   <div class="kicker">What changed in July</div>
   <h2>From July the booking system counts a late cancellation as missed</h2>
-  <table class="t small">
+  <table class="t small frag">
     <tr><th>Month</th><th>No-shows only</th><th>No-shows and late cancellations</th><th>Gap (points)</th></tr>
     <tr><td>July</td><td>22.0%</td><td>24.3%</td><td>2.3</td></tr>
     <tr><td>August</td><td>20.2%</td><td>22.9%</td><td>2.7</td></tr>
     <tr><td>September</td><td>18.7%</td><td>21.3%</td><td>2.6</td></tr>
   </table>
-  <p class="small mt">Three months were counted both ways while the systems overlapped: the new definition adds 2.3 to 2.7 points, about 2.5. In July it is 2.3 of the 4.3 points; on the old definition, July rose 2.0 points from June.</p>
-  <aside class="notes"><p>From data/monthly_report.csv, rows marked published "no". A change of instrument or definition is common: a new survey question, a new coding standard, a new booking system. The bridge months are what let you say how big the change is; ask the data owner for them.</p></aside>
+  <p class="small mt frag">Three months were counted both ways while the systems overlapped: the new definition adds 2.3 to 2.7 points, about 2.5. In July it is 2.3 of the 4.3 points; on the old definition, July rose 2.0 points from June.</p>
+  <aside class="notes"><p>The heading tells the cause. Ask for the size: of the 4.3-point jump, how much is the new definition? All of it, half, a little? Press 1: three months counted both ways. Press 2: about half; the rest is a normal month. From data/monthly_report.csv, rows marked published "no". A change of instrument or definition is common: a new survey question, a new coding standard, a new booking system. The months counted both ways are what let you say how big the change is; ask the data owner for them.</p></aside>
 </section>
 
 <section class="slide" id="series-break-after" data-label="The break" data-lo="LO3">
-  <div class="kicker">Lab 2.1, the report rebuilt</div>
-  <h2>Break the line where the measure changed, and label the break</h2>
+  <div class="kicker">The report, rebuilt</div>
+  <h2>A <dfn data-term="series break|labelled break">series break</dfn> is a labelled gap in the line where the measure changed</h2>
   <div class="figure"><img src="../assets/fig-report-after.svg" width="1300" alt="Line chart titled: the July jump is a new definition of missed, not more patients missing. Two separate segments, January to June labelled no-shows only and July to December labelled no-shows and late cancellations, with a dashed rule at July labelled new booking system"/></div>
-  <aside class="notes"><p>Three changes: two segments, each labelled with its definition; a rule at July saying what changed; a title that names the change, with its size in the subtitle. The axis starts at zero so the step looks its real size. Breaking the line does not hide the jump: both segments are still there.</p></aside>
+  <aside class="notes"><p>Three changes: two segments, each labelled with its definition; a rule at July saying what changed; a title that names the change, with its size in the subtitle. This title has no percentage in it, but it states a finding the reader would otherwise get wrong. The axis starts at zero so the step looks its real size. Breaking the line does not hide the jump: both segments are still there. Participants draw this in Lab 2.1.</p></aside>
 </section>
 
 <section class="slide" id="check-series-break" data-lo="LO3">
@@ -154,51 +158,52 @@
 <section class="slide" id="one-message" data-label="One message" data-lo="LO3">
   <div class="kicker">Before you draw</div>
   <h2>Decide the one message the chart carries, in one sentence</h2>
-  <div class="card c-teal"><p class="mb0">Reminders cut missed appointments in every block, but the gap narrowed to 1.9 points in weeks 9 to 12.</p></div>
-  <ul class="bullets mt">
-    <li>At most 20 words, with a number: it becomes the title</li>
-    <li>Everything else on the chart either supports that sentence or goes</li>
-  </ul>
-  <aside class="notes"><p>This is the message of the Lab 2.2 solution. Some participants will want "reminders work" as the message and leave the fading out. Ask what the finance director will ask. The message that survives her question is the honest one.</p></aside>
+  <div class="card c-teal frag"><p class="mb0">Reminders cut missed appointments in every block, but the gap narrowed to 1.9 points in weeks 9 to 12.</p></div>
+  <div class="mt"><ul class="bullets">
+    <li class="frag" data-frag="r">At most 20 words, with a number: it becomes the title</li>
+    <li class="frag" data-frag="r">Everything else on the chart either supports that sentence or goes</li>
+  </ul></div>
+  <aside class="notes"><p>Ask each person to write the pilot chart's one message, in one sentence with a number. Some will want "reminders work" and leave the fading out; ask them what the finance director will say to that. Press 1: the message of the Lab 2.2 solution. The message that survives her question is the honest one. Press 2: what the sentence is for.</p></aside>
 </section>
 
 <section class="slide" id="pilot-by-block" data-label="By block" data-lo="LO3">
-  <div class="kicker">Lab 2.2, computed from the pilot</div>
-  <h2>The gap between the arms was 6.2, 5.7 and then 1.9 points</h2>
+  <div class="kicker">The pilot in numbers</div>
+  <h2>Why did the gap narrow: which of the two arms moved?</h2>
   <table class="t">
     <tr><th>Block</th><th class="num">No reminder</th><th class="num">With a reminder</th><th class="num">Gap</th></tr>
     <tr><td>Weeks 1-4</td><td class="num">18.7%</td><td class="num">12.5%</td><td class="num">6.2</td></tr>
     <tr><td>Weeks 5-8</td><td class="num">19.1%</td><td class="num">13.4%</td><td class="num">5.7</td></tr>
-    <tr class="hl"><td>Weeks 9-12</td><td class="num">17.9%</td><td class="num">16.0%</td><td class="num">1.9</td></tr>
+    <tr class="frag"><td>Weeks 9-12</td><td class="num">17.9%</td><td class="num">16.0%</td><td class="num">1.9</td></tr>
   </table>
-  <aside class="notes"><p>Share of appointments missed in each arm and block, about 830 appointments per arm per block. The table is the data; the next slides turn it into a chart with one message.</p></aside>
+  <p class="small mt frag">Both moved: with a reminder 2.6 points up, without one 1.2 points down.</p>
+  <aside class="notes"><p>Share of appointments missed in each arm and block, about 830 appointments per arm per block. Ask the heading before the last row shows. Press 1: weeks 9 to 12. Press 2: both arms moved, the reminder arm more. The table is the data; the next slides turn it into a chart with one message.</p></aside>
 </section>
 
 <section class="slide" id="direct-labels" data-label="Labels" data-lo="LO3">
-  <div class="kicker">Legends make readers look away</div>
-  <h2>Label the lines where they end, and drop the legend</h2>
+  <div class="kicker">Labels</div>
+  <h2>A <dfn>direct label</dfn> names each line where it ends, so the legend can go</h2>
   <div class="flow">
     <div class="step c-coral"><b>With a legend</b>eye on the line, then the legend, then back to the line</div>
-    <div class="arrow">→</div>
-    <div class="step c-teal"><b>Direct labels</b>the name and the last value sit at the end of each line</div>
+    <div class="arrow frag" data-frag="d">→</div>
+    <div class="step c-teal frag" data-frag="d"><b>Direct labels</b>the name and the last value sit at the end of each line</div>
   </div>
-  <div class="callout tip mt"><b>Bonus.</b> Direct labels do not depend on telling colours apart.</div>
-  <aside class="notes"><p>In Vega-Altair a direct label is a second layer: a text mark on the last block of each line, with legend=None on the colour encoding. The lab checks that the legend is gone and that a text layer exists.</p></aside>
+  <div class="callout tip mt frag"><b>Bonus.</b> Direct labels do not depend on telling colours apart.</div>
+  <aside class="notes"><p>Trace the reader's eye with your finger: line, legend, line. Press 1: the label at the end of the line. Now ask who else gains from this, besides a reader in a hurry. Press 2: anyone who does not tell the two colours apart, and anyone with a black and white print. In Vega-Altair a direct label is a second layer: a text mark on the last block of each line, with legend=None on the colour encoding. The lab checks that the legend is gone and that a text layer exists.</p></aside>
 </section>
 
 <section class="slide" id="one-colour" data-label="Emphasis" data-lo="LO3">
   <div class="kicker">Colour is emphasis</div>
-  <h2>The reminder line in colour, the comparison in grey</h2>
+  <h2>Three roles on the chart, three treatments</h2>
   <div class="cols cols-3">
-    <div class="card c-teal"><h4>The subject</h4><p class="small mb0">The line the message is about: a strong colour, thicker</p></div>
-    <div class="card c-navy flat"><h4>The comparison</h4><p class="small mb0">Grey: present, readable, quiet</p></div>
-    <div class="card c-coral"><h4>The annotation</h4><p class="small mb0">One accent, at the point that matters</p></div>
+    <div class="card c-teal frag"><h4>The subject</h4><p class="small mb0">The reminder line, the one the message is about: a strong colour, thicker</p></div>
+    <div class="card c-navy flat frag"><h4>The comparison</h4><p class="small mb0">The line without a reminder, in grey: present, readable, quiet</p></div>
+    <div class="card c-coral frag"><h4>The <dfn>annotation</dfn></h4><p class="small mb0">A short note on the chart: one accent, at the point that matters</p></div>
   </div>
-  <aside class="notes"><p>Three roles, three treatments. Ask the room which colour they would use for "bad" in Arabic and English charts: there is no universal answer, so do not rely on colour alone; the words carry the meaning.</p></aside>
+  <aside class="notes"><p>Ask which of the two lines should get the strong colour, and what the other should get. Press 1: the subject. Press 2: the comparison. Press 3: the annotation. Then ask which colour means "bad" in their own charts, in Arabic and in English: there is no universal answer, so do not rely on colour alone; the words carry the meaning.</p></aside>
 </section>
 
 <section class="slide" id="pilot-chart-annotated" data-label="Annotated" data-lo="LO3">
-  <div class="kicker">Lab 2.2, the English version</div>
+  <div class="kicker">The pilot chart in English</div>
   <h2>One annotation, at the moment the message is about</h2>
   <div class="figure"><img src="../assets/fig-pilot-en.svg" width="1300" alt="Line chart of missed appointments by four-week block: the reminder line in blue at 12.5%, 13.4% and 16.0%, the no-reminder line in grey at 18.7%, 19.1% and 17.9%, labelled at their ends, with one note at weeks 9 to 12: gap 1.9 points, check monthly after rollout"/></div>
   <aside class="notes"><p>The annotation says what the point means for the decision, not what the chart already shows: "check monthly after rollout". A second annotation (for example on weeks 1 to 4) would compete with it. Drawn by the Lab 2.2 solution.</p></aside>
@@ -208,20 +213,20 @@
   <div class="kicker">Arabic and English</div>
   <h2>Two languages, one table of numbers</h2>
   <ul class="bullets">
-    <li>Both versions draw from the <b>same data</b>: only the words change</li>
-    <li><b>Western digits</b> in both, as the memo and the ledger use them</li>
-    <li>The Arabic title states the same finding and is aligned to the right</li>
-    <li>Decide the direction of the time axis once, and keep it in every chart</li>
+    <li class="frag">Both versions draw from the <b>same data</b>: only the words change</li>
+    <li class="frag"><b>Western digits</b> in both, as the memo and the ledger use them</li>
+    <li class="frag">The Arabic title states the same finding and is aligned to the right</li>
+    <li class="frag">Decide the direction of the time axis once, and keep it in every chart</li>
   </ul>
-  <div class="callout warn mt"><b>What goes wrong.</b> Retyping numbers into the second version. One digit changes, and the panel finds it.</div>
-  <aside class="notes"><p>The lab keeps time running left to right in both versions, as the cluster's other reports do; some publications reverse it for Arabic. Either is defensible if it is consistent. Two traps the lab meets: in Arabic text a range written 9-12 is displayed as 12-9 (write 9 إلى 12), and a percent sign after a number moves to its other side (keep the unit in the axis title). The lab's check compares the numbers of the two charts and fails if one differs or if an Eastern Arabic digit appears.</p></aside>
+  <div class="callout warn mt frag"><b>What goes wrong.</b> Retyping numbers into the second version. One digit changes, and the panel finds it.</div>
+  <aside class="notes"><p>Press 1: one source. Press 2: one kind of digit. Press 3: the title. Now ask which way time should run in the Arabic version. Press 4: either way is defensible, if it is the same in every chart. The lab keeps time running left to right in both versions, as the cluster's other reports do; some publications reverse it for Arabic. Press 5: the usual mistake. Two traps the lab meets: in Arabic text a range written 9-12 is displayed as 12-9 (write 9 إلى 12), and a percent sign after a number moves to its other side (keep the unit in the axis title). The lab's check compares the numbers of the two charts and fails if one differs or if an Eastern Arabic digit appears.</p></aside>
 </section>
 
 <section class="slide" id="pilot-chart-arabic" data-label="Arabic" data-lo="LO3">
-  <div class="kicker">Lab 2.2, the Arabic version</div>
+  <div class="kicker">The pilot chart in Arabic</div>
   <h2>The same chart for an Arabic reader, with the same numbers</h2>
   <div class="figure"><img src="../assets/fig-pilot-ar.svg" width="1300" alt="The same line chart with Arabic title, labels and annotation, the title aligned to the right, and the same values in Western digits: 12.5%, 13.4%, 16.0% with a reminder and 18.7%, 19.1%, 17.9% without"/></div>
-  <aside class="notes"><p>Ask an Arabic-speaking participant to read the title aloud and say whether it states the same finding as the English. Wording in the solution is a starting point; an Arabic-first editor may improve it. Sources: none needed; drawn by the Lab 2.2 solution.</p></aside>
+  <aside class="notes"><p>Ask an Arabic-speaking participant to read the title aloud and say how they would improve its wording. Wording in the solution is a starting point; an Arabic-first editor may improve it. Drawn by the Lab 2.2 solution.</p></aside>
 </section>
 
 <section class="slide" id="check-annotation" data-lo="LO3">
@@ -247,88 +252,92 @@
 <!-- ======================= SESSION 3 ======================= -->
 <section class="slide section" id="s3" data-auto="section" data-session="3"></section>
 
-<section class="slide" id="interval-answers-how-sure" data-label="Interval" data-lo="LO4">
+<section class="slide" id="interval-answers-how-sure" data-label="How sure" data-lo="LO4">
   <div class="kicker">What the analysis gives you</div>
-  <h2>4.6 points fewer misses, and the interval says how sure: 2.5 to 6.6</h2>
+  <h2>The pilot found 4.6 points fewer misses. Could the true effect be 3? Could it be 1?</h2>
   <div class="cols cols-3">
     <div class="stat"><div class="big">18.6%</div><div class="lbl">missed without a reminder</div></div>
     <div class="stat"><div class="big">14.0%</div><div class="lbl">missed with a reminder</div></div>
-    <div class="stat"><div class="big">2.5 to 6.6</div><div class="lbl">points fewer, 95% interval</div></div>
+    <div class="stat frag"><div class="big">2.5 to 6.6</div><div class="lbl">points fewer, 95% interval</div></div>
   </div>
-  <aside class="notes"><p>Recomputed in Lab 2.3 step 1 with the normal approximation for a difference of two proportions. Participants read intervals (a prerequisite); their readers do not. The rest of the session turns this slide into words a chief executive can repeat.</p></aside>
+  <p class="lead mt frag">An effect of 3 points fits the data; 1 point does not.</p>
+  <aside class="notes"><p>Ask the heading, and what they would need to see to answer. Press 1: the interval. Press 2: 3 is inside, 1 is outside. Recomputed in Lab 2.3 step 1 with the normal approximation for a difference of two proportions. Participants can read this interval; their readers cannot. The rest of the session turns this slide into words a chief executive can repeat.</p></aside>
 </section>
 
-<section class="slide" id="two-methods-agree" data-label="Bootstrap" data-lo="LO4">
+<section class="slide" id="two-methods-agree" data-label="Two methods" data-lo="LO4">
   <div class="kicker">Where the interval comes from</div>
-  <h2>A bootstrap gives the same range: the method is not the message</h2>
-  <table class="t">
+  <h2>Does a second method give the same range?</h2>
+  <div class="callout recap"><b>Recap.</b> A <dfn>bootstrap</dfn> draws new samples from the data itself, with replacement, many times, and keeps the middle 95% of the results.</div>
+  <table class="t mt">
     <tr><th>Method</th><th class="num">Interval, points</th></tr>
-    <tr><td>Normal approximation</td><td class="num">2.5 to 6.6</td></tr>
-    <tr><td>Bootstrap, 4,000 resamples</td><td class="num">2.6 to 6.5</td></tr>
+    <tr><td>Formula (normal approximation)</td><td class="num">2.5 to 6.6</td></tr>
+    <tr><td>Bootstrap, 4,000 resamples</td><td class="num"><span class="frag">2.6 to 6.5</span></td></tr>
   </table>
-  <p class="small mt">Resampling each arm with replacement, the middle 95% of the differences (DS-201).</p>
-  <aside class="notes"><p>Full-mode run of Lab 2.3 step 2 (quick mode uses 400 resamples and gives 2.6 to 6.4). The point for this course: you should know where the range came from, so you can defend it; the reader needs only what it means for them.</p></aside>
+  <p class="lead mt frag">The method is not the message.</p>
+  <aside class="notes"><p>Read the recap line. Ask for a guess: the same range, a narrower one, a wider one? Press 1: almost the same. Press 2: the point for this course. You should know where the range came from, so you can defend it; the reader needs only what it means for them. Full-mode run of Lab 2.3 step 2 (quick mode uses 400 resamples and gives 2.6 to 6.4). Depth on the bootstrap is in DS-201.</p></aside>
 </section>
 
-<section class="slide" id="natural-frequencies" data-label="Frequencies" data-lo="LO4">
-  <div class="kicker">Natural frequencies</div>
-  <h2>Say it as people out of a group: about 5 fewer missed in every 100</h2>
+<section class="slide" id="natural-frequencies" data-label="In words" data-lo="LO4">
+  <div class="kicker">For a reader who is not an analyst</div>
+  <h2>How would you say this result without a percentage?</h2>
+  <p class="small">18.6% missed without a reminder, 14.0% with one; 4.6 points fewer (2.5 to 6.6).</p>
   <div class="cols cols-3">
-    <div class="stat"><div class="big">19 in 100</div><div class="lbl">missed without a reminder</div></div>
-    <div class="stat"><div class="big">14 in 100</div><div class="lbl">missed with a reminder</div></div>
-    <div class="stat"><div class="big">3 to 7</div><div class="lbl">fewer in every 100, the range</div></div>
+    <div class="stat frag" data-frag="a"><div class="big">19 in 100</div><div class="lbl">missed without a reminder</div></div>
+    <div class="stat frag" data-frag="a"><div class="big">14 in 100</div><div class="lbl">missed with a reminder</div></div>
+    <div class="stat frag" data-frag="b"><div class="big">3 to 7</div><div class="lbl">fewer in every 100, the range around 5</div></div>
   </div>
-  <p class="small mt">Per 1,000 appointments: 186 and 140 missed, 46 fewer (between 25 and 66).</p>
-  <aside class="notes"><p>Counts of people in a stated group are easier to reason with than percentages and probabilities; Gigerenzer and Hoffrage (1995) showed this for Bayesian reasoning with frequency formats. Do not quote their numbers from memory: the paper is cited for the idea. Sources: doi.org/10.1037/0033-295X.102.4.684.</p></aside>
+  <p class="small mt frag">A count of cases out of a stated group is a <dfn data-term="natural frequency|natural frequencies">natural frequency</dfn>. Per 1,000 appointments: 186 and 140 missed, 46 fewer (between 25 and 66).</p>
+  <aside class="notes"><p>Ask each person to rewrite the small line for the chief executive, with no percent sign. Press 1: people out of 100. Press 2: the saving with its range. Press 3: the name, and the same result per 1,000 for a reader who plans clinics. Counts of people in a stated group are easier to reason with than percentages and probabilities; Gigerenzer and Hoffrage (1995) showed this for Bayesian reasoning with frequency formats. Do not quote their numbers from memory: the paper is cited for the idea. Sources: doi.org/10.1037/0033-295X.102.4.684.</p></aside>
 </section>
 
 <section class="slide" id="verbal-probability" data-label="Likely" data-lo="LO4">
-  <div class="kicker">Words readers misread</div>
-  <h2>"Likely" meant anything from 40% to 90% to the same 46 readers</h2>
+  <div class="kicker">Words for chance</div>
+  <h2>What percentage does "likely" mean to you?</h2>
   <table class="t small">
     <tr><th>Phrase</th><th class="num">Median answer</th><th class="num">Middle 80% of answers</th></tr>
-    <tr><td>Almost certainly</td><td class="num">95%</td><td class="num">85% to 99%</td></tr>
-    <tr><td>Likely</td><td class="num">70%</td><td class="num">60% to 86%</td></tr>
-    <tr><td>We believe</td><td class="num">70%</td><td class="num">50% to 85%</td></tr>
-    <tr><td>We doubt</td><td class="num">25%</td><td class="num">9% to 43%</td></tr>
-    <tr><td>Unlikely</td><td class="num">20%</td><td class="num">9% to 35%</td></tr>
+    <tr><td>Almost certainly</td><td class="num"><span class="frag" data-frag="o">95%</span></td><td class="num"><span class="frag" data-frag="o">85% to 99%</span></td></tr>
+    <tr><td>Likely</td><td class="num"><span class="frag" data-frag="l">70%</span></td><td class="num"><span class="frag" data-frag="l">60% to 86%</span></td></tr>
+    <tr><td>We believe</td><td class="num"><span class="frag" data-frag="o">70%</span></td><td class="num"><span class="frag" data-frag="o">50% to 85%</span></td></tr>
+    <tr><td>We doubt</td><td class="num"><span class="frag" data-frag="o">25%</span></td><td class="num"><span class="frag" data-frag="o">9% to 43%</span></td></tr>
+    <tr><td>Unlikely</td><td class="num"><span class="frag" data-frag="o">20%</span></td><td class="num"><span class="frag" data-frag="o">9% to 35%</span></td></tr>
   </table>
-  <aside class="notes"><p>Computed from the survey data in the zonination/perceptions repository on GitHub (46 respondents asked what probability each phrase means to them; an informal online sample, not a representative one). Sherman Kent documented the same problem in intelligence estimates in the 1960s, and Mauboussin and Mauboussin found it again in a 2018 survey for Harvard Business Review. The lesson: give the number or the frequency, not the word. Sources: github.com/zonination/perceptions; cia.gov, Words of Estimative Probability; hbr.org, 2018.</p></aside>
+  <p class="lead mt frag">The full range for "likely", from 46 readers: 40% to 90%. Give the number, not the word.</p>
+  <aside class="notes"><p>Have everyone write one number, then read them out: the spread in the room is the lesson. Press 1: the other four phrases. Press 2: "likely", to compare with the room's spread. Press 3: the full range, and the rule. Computed from the survey data in the zonination/perceptions repository on GitHub (46 respondents asked what probability each phrase means to them; an informal online sample, not a representative one). Sherman Kent documented the same problem in intelligence estimates in the 1960s, and Mauboussin and Mauboussin found it again in a 2018 survey for Harvard Business Review. Sources: github.com/zonination/perceptions; cia.gov, Words of Estimative Probability; hbr.org, 2018.</p></aside>
 </section>
 
 <section class="slide" id="absolute-before-relative" data-label="Units" data-lo="LO4">
-  <div class="kicker">Absolute and relative</div>
+  <div class="kicker">Two ways to state one change</div>
   <h2>"A 25% reduction" and "4.6 points fewer" are the same result; lead with the one people can picture</h2>
   <div class="cols cols-2">
-    <div class="card c-coral flat"><h4>Relative</h4><p class="small mb0">25% fewer missed appointments. Sounds large; hides that the start was 18.6%.</p></div>
-    <div class="card c-teal flat"><h4>Absolute</h4><p class="small mb0">From about 19 to about 14 in every 100. The reader sees the start and the end.</p></div>
+    <div class="card c-coral flat frag"><h4><dfn data-term="relative change|relative">Relative</dfn></h4><p class="small mb0">The fall as a share of the start: 25% fewer missed. Sounds large; hides that the start was 18.6%.</p></div>
+    <div class="card c-teal flat frag"><h4><dfn data-term="absolute change|absolute">Absolute</dfn></h4><p class="small mb0">The fall itself: from about 19 to about 14 in every 100. The reader sees the start and the end.</p></div>
   </div>
-  <div class="callout tip mt"><b>Rule.</b> Absolute first, in natural frequencies. Add the relative figure only if someone asks for it.</div>
-  <aside class="notes"><p>The relative reduction (4.6 / 18.6 = 25%) is in the ledger, so it can be used, but never alone. A common slip in drafts turns 4.6 points into "a reduction of 46%": a unit error that only someone who knows the difference catches.</p></aside>
+  <div class="callout tip mt frag"><b>Rule.</b> Absolute first, in natural frequencies. Add the relative figure only if someone asks for it.</div>
+  <aside class="notes"><p>Start away from the case. Ask: a service goes from 2 missed visits in every 100 to 1; how would its brochure describe that? "Cut by half". Press 1: that is the relative change. Press 2: the absolute change. Press 3: the rule. The relative reduction (4.6 / 18.6 = 25%) is in the ledger, so it can be used, but never alone. A common slip in drafts turns 4.6 points into "a reduction of 46%": a unit error that only someone who knows the difference catches.</p></aside>
 </section>
 
 <section class="slide" id="the-paragraph" data-label="Paragraph" data-lo="LO4">
-  <div class="kicker">Lab 2.3, the reference paragraph</div>
+  <div class="kicker">The reference paragraph</div>
   <h2>58 words a chief executive can restate after one reading</h2>
   <div class="card c-teal"><p class="small mb0">Without a reminder, about 19 in every 100 appointments were missed; with a text reminder, about 14. So reminders saved about 5 appointments in every 100. The true saving could be as low as 3 or as high as 7 in every 100. Even at the low end, the cost per extra visit stays under the finance ceiling.</p></div>
-  <ul class="bullets mt small">
-    <li>No "confidence interval", no "percentage points", no "significant"</li>
-    <li>The range as two numbers, and what the range means for the decision</li>
-  </ul>
-  <aside class="notes"><p>The lab's checks: at most 80 words, none of the jargon list, a natural frequency, both ends of the range. The last sentence is the important one: it connects the uncertainty to the decision. Day 2 Session 4 checks that claim, and Day 3 Session 2 checks it again on the committee's own measure.</p></aside>
+  <div class="mt"><ul class="bullets small">
+    <li class="frag">No "confidence interval", no "percentage points", no "significant"</li>
+    <li class="frag">The range as two numbers, and what the range means for the decision</li>
+  </ul></div>
+  <aside class="notes"><p>Read it aloud once. Ask which words an analyst would have used that are not here. Press 1: the three that stop a reader. Press 2: what stayed. The last sentence of the paragraph is the important one: it connects the uncertainty to the decision. Session 4 today checks that claim, and Day 3 Session 2 checks it again on the committee's own measure. Lab 2.3 checks the length (at most 80 words), the jargon list, a natural frequency, and both ends of the range.</p></aside>
 </section>
 
 <section class="slide" id="timed-restatement" data-label="Timed test" data-lo="LO4">
-  <div class="kicker">The evidence for this outcome</div>
+  <div class="kicker">Does the paragraph work?</div>
   <h2>The test is whether a non-specialist restates it correctly, against a timer</h2>
   <div class="flow">
-    <div class="step c-teal"><b>Read once</b>30 seconds, then hide the paragraph</div>
-    <div class="arrow">→</div>
-    <div class="step c-cyan"><b>Restate</b>in their own words, timed</div>
-    <div class="arrow">→</div>
-    <div class="step c-coral"><b>Score</b>the saving and a range kept, within a minute</div>
+    <div class="step c-teal frag" data-frag="a"><b>Read once</b>30 seconds, then hide the paragraph</div>
+    <div class="arrow frag" data-frag="b">→</div>
+    <div class="step c-cyan frag" data-frag="b"><b>Restate</b>in their own words, timed</div>
+    <div class="arrow frag" data-frag="c">→</div>
+    <div class="step c-coral frag" data-frag="c"><b>Score</b>the saving and a range kept, within a minute</div>
   </div>
-  <aside class="notes"><p>This is LO4's evidence from the catalog: a paragraph that a non-specialist reader restates correctly in a timed test. In the room, pair participants with someone from another table playing a non-specialist; better still, ask a colleague outside data work during the follow-up task.</p></aside>
+  <aside class="notes"><p>Press 1: one reading. Press 2: restate without looking. Press 3: the score; both the saving and a range must survive. Your own opinion of the paragraph does not count. In the room, pair participants with someone from another table playing a non-specialist; better still, have them try it on a colleague outside data work during the follow-up task.</p></aside>
 </section>
 
 <section class="slide" id="check-uncertainty" data-lo="LO4">
@@ -356,116 +365,117 @@
 
 <section class="slide" id="assumptions-under-it" data-label="Assumptions" data-lo="LO4">
   <div class="kicker">What the recommendation rests on</div>
-  <h2>Every recommendation rests on assumptions; list them with the sign that one has failed</h2>
+  <h2>List each assumption with the sign that it has failed</h2>
   <table class="t small">
     <tr><th>Assumption</th><th>You would see, if it were wrong</th></tr>
-    <tr><td>The pilot's effect holds in every clinic</td><td>The miss rate falls by less than the break-even</td></tr>
-    <tr><td>The effect stops fading</td><td>The monthly gap keeps shrinking</td></tr>
-    <tr><td>Fee and message price stay as quoted</td><td>Cost per visit over the ceiling at the same effect</td></tr>
-    <tr><td>Patients without a mobile can be reached</td><td>Their miss rate rises</td></tr>
+    <tr><td>The pilot's effect holds in every clinic</td><td><span class="frag">The miss rate falls far less than in the pilot</span></td></tr>
+    <tr><td>The effect stops fading</td><td><span class="frag">The monthly gap keeps shrinking</span></td></tr>
+    <tr><td>Fee and message price stay as quoted</td><td><span class="frag">Cost per visit over the ceiling at the same effect</span></td></tr>
+    <tr><td>Patients without a mobile can be reached</td><td><span class="frag">Their miss rate rises</span></td></tr>
   </table>
-  <aside class="notes"><p>From the Lab 2.4 solution. The second column is what makes an assumption useful: it turns it into something to monitor. Ask the room for a fifth (the solution has one about refilled slots).</p></aside>
+  <aside class="notes"><p>Before each press, ask what the room would see in the monthly figures if that assumption were wrong. Press 1: the effect. Press 2: the fading. Press 3: the price. Press 4: the patients a text cannot reach. The second column is what makes an assumption useful: it turns it into something to monitor. Then ask for a fifth (the Lab 2.4 solution has one about refilled slots).</p></aside>
 </section>
 
 <section class="slide" id="break-even" data-label="Break-even" data-lo="LO4">
-  <div class="kicker">Lab 2.4, from costs.json</div>
-  <h2>Below 2.4 points, each extra visit costs more than SAR 60</h2>
+  <div class="kicker">Finance's test, turned around</div>
+  <h2>How small can the effect get before an extra visit costs more than SAR 60?</h2>
   <div class="cols cols-2">
     <pre class="code" data-file="Lab 2.4 · break-even"><code class="language-python">reminded = 540_000 * mobile_share
 annual = 640_000 + 0.07 * reminded
 # SAR per visit = annual / (effect/100 * reminded)
 breakeven = 100 * annual / (60 * reminded)</code></pre>
     <div class="stack">
-      <div class="stat"><div class="big">2.4</div><div class="lbl">points: the break-even effect</div></div>
-      <div class="stat"><div class="big">2.5</div><div class="lbl">points: the low end of the pilot's interval</div></div>
+      <div class="stat frag"><div class="big">2.4</div><div class="lbl">points: the <dfn data-term="break-even|break-even effect">break-even</dfn>; below it, a visit costs over SAR 60</div></div>
+      <div class="stat frag"><div class="big">2.5</div><div class="lbl">points: the low end of the pilot's interval</div></div>
     </div>
   </div>
-  <aside class="notes"><p>Annual cost SAR 673,302 for about 476,000 reminded appointments (synthetic figures in costs.json). The low end of the interval clears the break-even by 0.1 points: the recommendation passes finance's test across the interval, with almost no margin. That is why monitoring is in the recommendation, not an afterthought. Day 3 Session 2 prices the same option on slots that served a patient, where the margin disappears.</p></aside>
+  <aside class="notes"><p>Remind the room that 4.6 points costs about SAR 31 a visit, and ask for a guess at the heading. Press 1: 2.4 points, about half the pilot's effect. Press 2: the low end of the interval clears it by 0.1 points. Annual cost SAR 673,302 for about 476,000 reminded appointments (synthetic figures in costs.json). The recommendation passes finance's test across the interval, with almost no margin. That is why monitoring is in the recommendation, not an afterthought. Day 3 Session 2 prices the same option on slots that served a patient, where the margin disappears.</p></aside>
 </section>
 
 <section class="slide" id="three-scenarios" data-label="Scenarios" data-lo="LO4">
-  <div class="kicker">Lab 2.4</div>
-  <h2>Three scenarios: two pass finance's test, one fails it</h2>
+  <div class="kicker">After the rollout</div>
+  <h2>Three scenarios: what would each extra visit cost?</h2>
   <table class="t">
     <tr><th>Scenario</th><th class="num">Effect, points</th><th class="num">SAR per extra visit</th></tr>
-    <tr><td>The pilot's effect</td><td class="num">4.6</td><td class="num">31</td></tr>
-    <tr><td>Low end of the interval</td><td class="num">2.5</td><td class="num">56</td></tr>
-    <tr class="hl"><td>Weeks 9 to 12 only</td><td class="num">1.9</td><td class="num">76</td></tr>
+    <tr><td>The pilot's effect</td><td class="num">4.6</td><td class="num"><span class="frag" data-frag="a">31</span></td></tr>
+    <tr><td>Low end of the interval</td><td class="num">2.5</td><td class="num"><span class="frag" data-frag="a">56</span></td></tr>
+    <tr><td>Weeks 9 to 12 only</td><td class="num">1.9</td><td class="num"><span class="frag" data-frag="b">76</span></td></tr>
   </table>
-  <p class="small mt">The ceiling is SAR 60 per extra attended visit.</p>
-  <aside class="notes"><p>Each scenario is computed from pilot.csv with health.pilot_effect() and priced with health.cost_per_visit(). The third scenario may be noise, but it is the one that would reverse the recommendation, so it is priced and named. Scenarios beat a single number because they show what is at stake.</p></aside>
+  <p class="small mt frag">The ceiling is SAR 60 per extra attended visit: two scenarios pass finance's test, one fails it.</p>
+  <aside class="notes"><p>Ask for a guess at the last row, in riyals; the break-even says it will be over 60, not by how much. Press 1: the two that pass. Press 2: SAR 76. Press 3: read against the ceiling. Each scenario is computed from pilot.csv with health.pilot_effect() and priced with health.cost_per_visit(). The third scenario may be noise, but it is the one that would reverse the recommendation, so it is priced and named. Scenarios beat a single number because they show what is at stake.</p></aside>
 </section>
 
 <section class="slide" id="cost-curve" data-label="Curve" data-lo="LO4">
-  <div class="kicker">Lab 2.4 stretch</div>
+  <div class="kicker">Every scenario on one chart</div>
   <h2>The cost per extra visit climbs steeply as the effect shrinks</h2>
   <div class="figure"><img src="../assets/fig-cost-curve.svg" width="1300" alt="Curve of SAR per extra visit against the effect from 1 to 8 points, falling from over 140 to under 20, crossing the dashed SAR 60 ceiling at 2.4 points, with the pilot's interval from 2.5 to 6.6 shaded"/></div>
-  <aside class="notes"><p>Drawn by the stretch of Lab 2.4. The shaded band is the pilot's interval; it starts just to the right of the crossing. Use this chart if the panel asks "what if the effect is half?": at 2.3 points, just under the break-even, each visit would cost a little over SAR 60.</p></aside>
+  <aside class="notes"><p>Drawn by the stretch of Lab 2.4. Show three things: the dashed ceiling, which is a reference line; the point where the curve crosses it; and the shaded band, the pilot's interval, which starts just to the right of the crossing. Use this chart if the panel raises an effect half as large: at 2.3 points, just under the break-even, each visit would cost a little over SAR 60.</p></aside>
 </section>
 
 <section class="slide" id="who-could-be-harmed" data-label="Harm" data-lo="LO4">
   <div class="kicker">Who could be harmed</div>
-  <h2>The patients the pilot could not include are the ones most likely to miss</h2>
+  <h2>A text cannot reach a patient with no mobile: how many are they?</h2>
   <div class="cols cols-3">
-    <div class="stat"><div class="big">11.9%</div><div class="lbl">of 2025 appointments had no registered mobile</div></div>
-    <div class="stat"><div class="big">24.0%</div><div class="lbl">of their appointments were missed</div></div>
-    <div class="stat"><div class="big">31.4%</div><div class="lbl">of appointments for patients aged 60 or over had no mobile</div></div>
+    <div class="stat frag"><div class="big">11.9%</div><div class="lbl">of 2025 appointments had no registered mobile</div></div>
+    <div class="stat frag"><div class="big">31.4%</div><div class="lbl">among patients aged 60 or over</div></div>
+    <div class="stat frag"><div class="big">24.0%</div><div class="lbl">of appointments with no mobile were missed</div></div>
   </div>
-  <aside class="notes"><p>Finding F05, recomputed in Lab 2.4 step 4. Text reminders would widen the gap between patients with and without a mobile unless something else reaches the second group. The catalog asks every memo to state its limits and who could be harmed; SDAIA's AI Ethics Principles make fairness and attention to affected groups a principle for AI systems, and the same reasoning applies to this decision.</p></aside>
+  <p class="lead mt frag">The patients the pilot could not include already miss more than most.</p>
+  <aside class="notes"><p>Ask for a guess at the heading, as a share of all appointments, then for patients aged 60 or over. Press 1: 11.9% of all. Press 2: 31.4% of the older patients. Press 3: how often they miss, against 19.7% overall. Press 4: why it matters. Text reminders would widen the gap between patients with and without a mobile unless something else reaches the second group. Finding F05, recomputed in Lab 2.4 step 4. Every memo in this course states its limits and who could be harmed. SDAIA's AI Ethics Principles make fairness and attention to affected groups a principle for AI systems, and the same reasoning applies to this decision.</p></aside>
 </section>
 
 <section class="slide" id="protection-costs" data-label="Fallback" data-lo="LO4">
   <div class="kicker">Protecting them has a price</div>
-  <h2>A phone call in place of the text adds about SAR 289,000 a year</h2>
+  <h2>What would it add, each year, to phone the patients a text cannot reach?</h2>
   <ul class="bullets">
     <li>Reminders alone: SAR 673,302 a year</li>
-    <li>With a call for every appointment without a mobile: SAR 962,715 a year</li>
-    <li>The pilot cannot say whether calls cut misses: that is a <b>limit to state</b>, not to hide</li>
+    <li class="frag">With the calls: SAR 962,715 a year, about SAR 289,000 more</li>
+    <li class="frag">The pilot cannot say whether calls cut misses: that is a <b>limit to state</b>, not to hide</li>
   </ul>
-  <aside class="notes"><p>The call fallback (SAR 4.50 per call, synthetic) is in the ledger as call_fallback_cost. Whether it is worth it depends on an effect nobody has measured. A good memo says so and proposes how to find out: phase two could randomise the calls.</p></aside>
+  <aside class="notes"><p>Ask for a guess, in riyals a year: 11.9% of 540,000 appointments, at SAR 4.50 a call. Press 1: the total with the calls. Press 2: what nobody has measured. The call price is synthetic, and the total is in the ledger as call_fallback_cost. Whether it is worth it depends on an effect that is still unknown. A good memo says so and proposes how to find out: phase two could randomise the calls.</p></aside>
 </section>
 
 <section class="slide" id="reversal-statement" data-label="Reversal" data-lo="LO4">
   <div class="kicker">The sentence that makes you credible</div>
-  <h2>Say in advance what result would make you change your recommendation</h2>
-  <div class="card c-teal"><p class="small mb0">If, after rollout, reminders cut missed appointments by less than 2.4 points for two months in a row, the cost per extra visit is over SAR 60 and we would return to the committee to narrow reminders to appointments booked over 30 days ahead.</p></div>
-  <ul class="bullets mt small">
-    <li>The measure, the threshold, and what you would do</li>
-    <li>It goes into the memo's "What we will monitor"</li>
-  </ul>
-  <aside class="notes"><p>A decision maker trusts an analyst who says what would prove them wrong. It also answers the finance director's "will it last?" before she asks. The lab checks that the statement names the break-even and an action.</p></aside>
+  <h2>A <dfn>reversal statement</dfn> says in advance what result would change your recommendation</h2>
+  <div class="card c-teal frag"><p class="small mb0">If, after rollout, reminders cut missed appointments by less than 2.4 points for two months in a row, the cost per extra visit is over SAR 60 and we would return to the committee to narrow reminders to appointments booked over 30 days ahead.</p></div>
+  <div class="mt"><ul class="bullets small">
+    <li class="frag" data-frag="b">The measure, the threshold, and what you would do</li>
+    <li class="frag" data-frag="b">It goes into the memo's "What we will monitor"</li>
+  </ul></div>
+  <aside class="notes"><p>Give the room a minute to write one for the reminders. Press 1: the reference statement. Press 2: its three parts, and where it goes. A decision maker trusts an analyst who says what would prove them wrong. It also answers the finance director's worry about lasting before she raises it. The lab checks that the statement names the break-even and an action.</p></aside>
 </section>
 
-<section class="slide" id="mix-shift-total" data-label="Mix shift" data-lo="LO4">
-  <div class="kicker">Recall from DS-203: when the total reverses</div>
-  <h2>The total can rise while every kind of booking is missed less</h2>
+<section class="slide" id="mix-shift-total" data-label="Two quarters" data-lo="LO4">
+  <div class="kicker">After the first quarter of phase one</div>
+  <h2>The total rose from 19.3% to 20.4%. Are the reminders failing?</h2>
   <table class="t small">
     <tr><th>Booked ahead</th><th class="num">Share, Q4 2025</th><th class="num">Missed, Q4 2025</th><th class="num">Share, Q1 2026</th><th class="num">Missed, Q1 2026</th></tr>
-    <tr><td>Under 7 days</td><td class="num">24.7%</td><td class="num">11.9%</td><td class="num">14.0%</td><td class="num">11.0%</td></tr>
-    <tr><td>7 to 14 days</td><td class="num">25.5%</td><td class="num">18.0%</td><td class="num">17.0%</td><td class="num">16.7%</td></tr>
-    <tr><td>15 to 30 days</td><td class="num">27.9%</td><td class="num">21.0%</td><td class="num">24.0%</td><td class="num">19.5%</td></tr>
-    <tr class="hl"><td>Over 30 days</td><td class="num">21.9%</td><td class="num">27.2%</td><td class="num">45.0%</td><td class="num">25.3%</td></tr>
+    <tr class="frag" data-frag="b"><td>Under 7 days</td><td class="num">24.7%</td><td class="num">11.9%</td><td class="num">14.0%</td><td class="num">11.0%</td></tr>
+    <tr class="frag" data-frag="b"><td>7 to 14 days</td><td class="num">25.5%</td><td class="num">18.0%</td><td class="num">17.0%</td><td class="num">16.7%</td></tr>
+    <tr class="frag" data-frag="b"><td>15 to 30 days</td><td class="num">27.9%</td><td class="num">21.0%</td><td class="num">24.0%</td><td class="num">19.5%</td></tr>
+    <tr class="frag" data-frag="b"><td>Over 30 days</td><td class="num">21.9%</td><td class="num">27.2%</td><td class="num">45.0%</td><td class="num">25.3%</td></tr>
     <tr><td><b>All appointments</b></td><td class="num">100%</td><td class="num"><b>19.3%</b></td><td class="num">100%</td><td class="num"><b>20.4%</b></td></tr>
   </table>
-  <p class="small mt">Every band fell by 0.9 to 1.9 points. The total rose 1.1 points, because bookings over 30 days ahead, the ones missed most, went from about a fifth of appointments to almost half.</p>
-  <aside class="notes"><p>A rehearsal with synthetic figures (data/phase_one_bands.csv): the last quarter of 2025 from the appointments table, and a first quarter of phase one in which a new booking rule opened appointments up to 60 days ahead. This is a mix shift, the pattern behind Simpson's paradox, taught with the fixed-mix rate in DS-203 (when the total reverses); this slide only recalls it, and the next one is how to brief it. Ask: what would a committee member say on seeing only the bottom row?</p></aside>
+  <p class="small mt frag">Every band fell by 0.9 to 1.9 points. The total rose 1.1 points, because bookings over 30 days ahead, the ones missed most, went from about a fifth of appointments to almost half: a <dfn>mix shift</dfn>.</p>
+  <aside class="notes"><p>A rehearsal with synthetic figures (data/phase_one_bands.csv): the last quarter of 2025 from the appointments table, and a first quarter of phase one in which a new booking rule opened appointments up to 60 days ahead. Ask what a committee member would say on seeing only the bottom row. Press 1: the four bands. Let the room find that every one of them fell, and ask how the total can still rise. Press 2: the explanation and its name. It is the pattern behind Simpson's paradox; depth on the calculation is in DS-203, and the next slide is how to brief it.</p></aside>
 </section>
 
-<section class="slide" id="mix-shift-brief" data-label="Like for like" data-lo="LO4">
+<section class="slide" id="mix-shift-brief" data-label="The briefing" data-lo="LO4">
   <div class="kicker">How to brief it</div>
-  <h2>Give the like-for-like figure first, then the total and why they differ</h2>
+  <h2>How would you say this to the committee in two sentences?</h2>
   <div class="cols cols-2">
     <div class="stack">
-      <div class="stat"><div class="big">18.0%</div><div class="lbl">Q1 2026 rates at the Q4 2025 mix, against 19.3%</div></div>
-      <div class="stat"><div class="big">20.4%</div><div class="lbl">the total as recorded: more far-ahead bookings</div></div>
+      <div class="stat frag" data-frag="a"><div class="big">18.0%</div><div class="lbl"><dfn data-term="like for like">like for like</dfn>: Q1 2026 rates at the Q4 2025 mix, against 19.3%</div></div>
+      <div class="stat frag" data-frag="b"><div class="big">20.4%</div><div class="lbl">the total as recorded: more far-ahead bookings</div></div>
     </div>
-    <div class="card c-teal"><p class="small mb0">"Every kind of booking was missed less than last quarter. The overall rate rose because far more appointments are now booked over 30 days ahead, the kind missed most. At last quarter's mix, the rate fell from 19.3% to 18.0%."</p></div>
+    <div class="card c-teal frag" data-frag="c"><p class="small mb0">"Every kind of booking was missed less than last quarter. The overall rate rose because far more appointments are now booked over 30 days ahead, the kind missed most. At last quarter's mix, the rate fell from 19.3% to 18.0%."</p></div>
   </div>
-  <ul class="bullets small mt">
-    <li>Compute the like-for-like figure: this quarter's rates weighted by the earlier quarter's shares</li>
-    <li>Show the parts beside the total, and name what moved the mix</li>
-  </ul>
-  <aside class="notes"><p>Fixed-mix rate: 0.247 x 11.0 + 0.255 x 16.7 + 0.279 x 19.5 + 0.219 x 25.3 = 18.0%, from data/reference/mix_shift.json. Neither number is wrong; the briefing must say which question each answers. The mix shift is also a monitoring point for the memo: the threshold should be checked like for like.</p></aside>
+  <div class="mt"><ul class="bullets small">
+    <li class="frag" data-frag="d">Compute the like-for-like figure: this quarter's rates weighted by the earlier quarter's shares</li>
+    <li class="frag" data-frag="d">Show the parts beside the total, and name what moved the mix</li>
+  </ul></div>
+  <aside class="notes"><p>Ask the heading; have two people say their two sentences aloud. Press 1: the like-for-like figure, which says whether the reminders helped. Press 2: then the total. Press 3: the reference wording, in three short sentences; compare it with what the room said. Press 4: how the figure is made. Fixed-mix rate: 0.247 x 11.0 + 0.255 x 16.7 + 0.279 x 19.5 + 0.219 x 25.3 = 18.0%, from data/reference/mix_shift.json. Neither number is wrong; the briefing must say which question each answers. The mix shift is also a monitoring point for the memo: the threshold should be checked like for like.</p></aside>
 </section>
 
 <section class="slide" id="check-reversal" data-lo="LO4">
@@ -488,15 +498,15 @@ breakeven = 100 * annual / (60 * reminded)</code></pre>
   <aside class="notes"><p>The break-even is one line of algebra; participants who struggle can set cost per extra visit equal to 60 and solve for the effect. Watch for scenarios priced with the rounded interval (2.5 gives 57, not 56): the lab computes them from the data. Fallbacks for every step are in data/reference/.</p></aside>
 </section>
 
-<section class="slide" id="wrap-up">
+<section class="slide" id="wrap-up" data-label="Wrap-up">
   <div class="kicker">Day 2 · wrap-up</div>
   <h2>Three things to keep</h2>
   <div class="cols cols-3">
-    <div class="card c-teal"><h4>The title is the finding</h4><p class="small mb0">A reference line the decision uses, a labelled break where the measure changed, one annotation; the same numbers in both languages.</p></div>
-    <div class="card c-coral"><h4>Frequencies, not jargon</h4><p class="small mb0">About 5 fewer in every 100, between 3 and 7. Test it on someone who is not an analyst.</p></div>
-    <div class="card c-purple"><h4>Name the reversal</h4><p class="small mb0">The assumptions, the break-even, the scenarios and who could be harmed; like for like when the mix moves.</p></div>
+    <div class="card c-teal frag"><h4>The title is the finding</h4><p class="small mb0">A reference line the decision uses, a labelled break where the measure changed, one annotation; the same numbers in both languages.</p></div>
+    <div class="card c-coral frag"><h4>Frequencies, not jargon</h4><p class="small mb0">About 5 fewer in every 100, between 3 and 7. Test it on someone who is not an analyst.</p></div>
+    <div class="card c-purple frag"><h4>Name the reversal</h4><p class="small mb0">The assumptions, the break-even, the scenarios and who could be harmed; like for like when the mix moves.</p></div>
   </div>
-  <aside class="notes"><p>Ask one person to state the reversal statement from memory. If they can, the session worked.</p></aside>
+  <aside class="notes"><p>Before each press, ask the room for the one thing they would keep from that part of the day. Press 1: Sessions 1 and 2. Press 2: Session 3. Press 3: Session 4. Then ask one person to say the reversal statement from memory. If they can, the session worked.</p></aside>
 </section>
 
 <section class="slide dark" id="next" data-label="Next">
