@@ -17,7 +17,7 @@
     </div>
     <div class="callout tip why"><b>Why.</b> Like for like answers "did reminders help?"; the total, with its reason, answers "what happened?".</div>
   </div>
-  <aside class="notes"><p>Answer: B. Two minutes. Then ask how the memo's monitoring line should handle a change in the booking mix: check the threshold like for like.</p></aside>
+  <aside class="notes"><p>Answer: B. Two minutes. Then say what it means for the memo: its monitoring line needs the same care, so the threshold is checked like for like.</p></aside>
 </section>
 
 <!-- ======================= SESSION 1 ======================= -->
@@ -35,7 +35,7 @@
     <tr><td>5. What we will monitor</td><td><span class="frag" data-frag="c">The measure, the threshold, who checks</span></td></tr>
     <tr><td>6. Limits and who could be harmed</td><td><span class="frag" data-frag="c">What the analysis cannot say; who could be left behind</span></td></tr>
   </table>
-  <aside class="notes"><p>Ask which of these six sections the memos they read at work usually leave out. Press 1: the recommendation. Press 2: the evidence and how sure we are. Press 3: the three sections that are most often missing. Days 1 and 2 already produced the material for sections 2 to 6. This is labs/data/memo_template.md. The sixth section is there because every memo in this course states its limits and who could be harmed.</p></aside>
+  <aside class="notes"><p>Ask which of these six sections the memos they read at work usually leave out. Press 1: the recommendation. Press 2: the evidence and how sure we are. Press 3: the three sections that are most often missing. Days 1 and 2 already produced the material for sections 2 to 6. This is labs/data/memo_template.md. The sixth section answers the patient experience lead, and it is the one a committee cannot work out from the numbers in the other five.</p></aside>
 </section>
 
 <section class="slide" id="recommendation-leads" data-label="Recommendation" data-lo="LO5">
@@ -138,14 +138,14 @@ U.check(not missing,
 
 <section class="slide" id="breakeven-recall" data-label="The margin" data-lo="LO4">
   <div class="kicker">Before the memo goes out</div>
-  <h2>Even at its low end, the pilot clears yesterday's break-even, by 0.1 points</h2>
+  <h2>Even at its low end, the pilot only just clears yesterday's break-even</h2>
   <div class="cols cols-3">
     <div class="stat"><div class="big">2.4</div><div class="lbl">points: below it, an extra visit costs over SAR 60</div></div>
     <div class="stat"><div class="big">2.5 to 6.6</div><div class="lbl">points fewer missed appointments, the pilot's range</div></div>
     <div class="stat"><div class="big">SAR 31</div><div class="lbl">per extra visit in the Session 1 memo</div></div>
   </div>
   <p class="small mt frag">Two checks: is a clear result a good buy, and was the right thing measured?</p>
-  <aside class="notes"><p>One slide to bring back the break-even from Lab 2.4. Ask the room which number in the memo they would check first if they were the finance director. Most say the SAR 31. Press 1: the two checks of this session.</p></aside>
+  <aside class="notes"><p>One slide to bring back the break-even from Lab 2.4. The margin is about 0.2 points: 2.54 against 2.36 before rounding. Ask the room which number in the memo they would check first if they were the finance director. Most say the SAR 31. Press 1: the two checks of this session.</p></aside>
 </section>
 
 <section class="slide" id="significance-vs-value" data-label="Two questions" data-lo="LO4">
@@ -195,6 +195,7 @@ U.check(not missing,
   <div class="callout recap"><b>Recap.</b> An <dfn>expected value</dfn> is the average result over everything that could happen, weighted by chance.</div>
   <div class="cols cols-2 mt">
     <pre class="code s" data-file="Lab 3.2 · step 4"><code class="language-python">net = 60 * gain / 100 * reminders - annual_cost
+# se: the spread behind the interval
 g = rng.normal(gain, se, 10_000)   # plausible gains
 loss = ((60 * g / 100 * reminders - annual_cost) &lt; 0).mean()</code></pre>
     <ul class="bullets small">
@@ -203,7 +204,7 @@ loss = ((60 * g / 100 * reminders - annual_cost) &lt; 0).mean()</code></pre>
       <li class="frag">On missed appointments: about SAR 630,000 a year; 2 chances in 100 of a loss</li>
     </ul>
   </div>
-  <aside class="notes"><p>Read the recap line; depth is in DS-201. Press 1: the first line of code. Press 2: the last line. Now ask for a guess, with the break-even at 2.4 points and the interval from 2.5 to 6.6: how many chances in 100 of a loss? Press 3: about 2, and what the option is worth. The normal draws stand for the interval: centre at the estimate, spread at the standard error. A bootstrap would do the same job. The point is the pair of numbers the committee can use: what it is worth on average, and how likely it is to lose money.</p></aside>
+  <aside class="notes"><p>Read the recap line; depth is in DS-201. Press 1: the first line of code. Press 2: the last line; se is the standard error, the spread that gives the interval its width. Now ask for a guess, with the break-even at 2.4 points and the interval from 2.5 to 6.6: how many chances in 100 of a loss? Press 3: about 2, and what the option is worth. The normal draws stand for the interval: centre at the estimate, spread at the standard error. A bootstrap would do the same job. The point is the pair of numbers the committee can use: what it is worth on average, and how likely it is to lose money.</p></aside>
 </section>
 
 <section class="slide" id="stated-objective" data-label="Objective" data-lo="LO5">
@@ -240,7 +241,7 @@ loss = ((60 * g / 100 * reminders - annual_cost) &lt; 0).mean()</code></pre>
     <tr><td>Slots that served a patient</td><td class="num">3.2 (1.1 to 5.3)</td><td class="num"><span class="frag" data-frag="r">44</span></td><td class="num"><span class="frag" data-frag="r">about SAR 239,000</span></td><td class="num"><span class="frag" data-frag="r">about 1 in 5</span></td></tr>
   </table>
   <div class="callout tip mt frag"><b>The decision.</b> Still worth buying, but not safe across the interval: phase one is the test.</div>
-  <aside class="notes"><p>Ask for two guesses: the cost per visit, and the chance of a loss. Most expect the risk to rise a little. Press 1: SAR 44, and about 1 in 5. Press 2: the decision. Both rows are significant. Only the second is the committee's measure, and on it the risk of a loss is ten times larger. That is not a reason to stop: a positive expected value with a staged rollout limits the loss. It is a reason to say so plainly in the memo.</p></aside>
+  <aside class="notes"><p>Ask for two guesses: the cost per visit, and the chance of a loss. Most expect the risk to rise a little. Press 1: SAR 44, and about 1 in 5. Press 2: the decision. Both rows are significant. Only the second is the committee's measure, and on it the risk of a loss is more than ten times larger. That is not a reason to stop: a positive expected value with a staged rollout limits the loss. It is a reason to say so plainly in the memo.</p></aside>
 </section>
 
 <section class="slide" id="memo-after-check" data-label="The revision" data-lo="LO5">

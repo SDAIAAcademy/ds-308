@@ -11,6 +11,8 @@ Pacing pass: each term is introduced where the course first needs it, and slides
 - Changed: the summary of day 3 session 2 asks its questions instead of answering them.
 - Changed: README outcomes LO3 to LO5 now match the manifest. One sentence of Lab 2.3 and five sentences of the practice questions are reworded so that no term comes before its introduction; no key changed.
 - Fixed: the closing slide names only courses that are live.
+- Fixed: `who-could-be-harmed` says what the 31.4% counts (appointments for patients aged 60 or over with no mobile); `breakeven-recall` no longer gives the margin over the break-even as 0.1 points (it is about 0.2 before rounding); the honest version in `misleading-emphasis` says by how much five of six clinics improved; the first assumption in `assumptions-under-it` has a threshold (2 points).
+- Changed: the three grounds for a discard are now the last reveal of `context-is-not-discard`, after the cases that show them.
 
 ## 2027.2.0 (2026-12-14)
 
