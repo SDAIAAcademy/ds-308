@@ -1,5 +1,17 @@
 # Changes
 
+## 2027.3.0 (2026-12-20)
+
+Pacing pass: each term is introduced where the course first needs it, and slides reveal their points in the order the trainer speaks them. No topic, dataset, measured number, lab code, checkpoint key or practice-bank key changed.
+
+- Added: day 1 opens with a map of the course (`course-map`) and one line on each idea it assumes (`course-assumes`): the randomised pilot, the control arm, the effect in percentage points, the 95% interval and significance. Recap lines for the bootstrap and the expected value.
+- Changed: a slide that asks the room to predict no longer shows the answer first: its heading is a question or names the topic, and the finding is the last reveal. Kickers name ideas, not lab steps, and the trainer notes follow the presses.
+- Changed: `title-states-finding` keeps one before-and-after pair (the lead-time chart); the July title stays on `series-break-after`.
+- Changed: `natural-frequencies` starts from the percentages and reveals the counts; `mix-shift-total` shows the total before the bands; `proxy-moved-more` and `priced-on-objective` hold back the results on slots served.
+- Changed: the summary of day 3 session 2 asks its questions instead of answering them.
+- Changed: README outcomes LO3 to LO5 now match the manifest. One sentence of Lab 2.3 and five sentences of the practice questions are reworded so that no term comes before its introduction; no key changed.
+- Fixed: the closing slide names only courses that are live.
+
 ## 2027.2.0 (2026-12-14)
 
 Source: alignment of the data-science track, so that this course starts where DS-203 ends and covers the communication topics it owns.

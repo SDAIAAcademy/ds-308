@@ -189,7 +189,7 @@
       "correct": [
         2
       ],
-      "explanation": "With seven groups one will always come first; picking it afterwards is a multiple-comparisons artefact.",
+      "explanation": "With seven groups one will always come first; picking it afterwards reports chance as an effect.",
       "misconceptions": [
         "Reads the best of many unplanned comparisons as a real effect",
         "Keeps a chance result by softening its label",
@@ -213,7 +213,7 @@
         "Nothing, if the numbers are correct",
         "The repliers chose to reply and were likely to come anyway",
         "3% is too small to report",
-        "The comparison should use the relative reduction, which is the fairer measure here"
+        "The comparison should use the reduction in percent, which is the fairer measure here"
       ],
       "correct": [
         1
@@ -886,7 +886,7 @@
       "correct": [
         0
       ],
-      "explanation": "The director stated the objective and its threshold: minutes saved per commuter, at least 4. Punctuality is a proxy: a rise of 84 - 71 = 13 points says nothing about how many minutes a door-to-door journey lost. The frame uses the measure the decision maker will judge by.",
+      "explanation": "The director stated the objective and its threshold: minutes saved per commuter, at least 4. Punctuality is another measure: a rise of 84 - 71 = 13 points says nothing about how many minutes a door-to-door journey lost. The frame uses the measure the decision maker will judge by.",
       "misconceptions": [
         "",
         "Takes the measure the report led with for the objective the director stated",
@@ -976,9 +976,9 @@
       "correct": [
         2
       ],
-      "explanation": "The committee asked about patients seen and cost per patient. A headline that leads with the action and SAR 44 against the SAR 60 limit answers that; 4.6 points is the fall in missed appointments, a proxy that moved more than visits did (3.2 points).",
+      "explanation": "The committee asked about patients seen and cost per patient. A headline that leads with the action and SAR 44 against the SAR 60 limit answers that; 4.6 points is the fall in missed appointments, which moved more than visits did (3.2 points).",
       "misconceptions": [
-        "Leads with the proxy, not the measure the committee asked about",
+        "Leads with another measure, not the one the committee asked about",
         "Opens with the method instead of the answer",
         "",
         "Hedges with no action and no number a reader can repeat"

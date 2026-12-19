@@ -20,9 +20,9 @@ Participants turn a completed analysis into a recommendation a decision maker ca
 |---|---|---|---|
 | LO1 | Analyse a decision context to name the decision maker, options, criteria and the evidence that would change the choice, given a stakeholder request and the completed analysis | Applied | a one-page decision frame accepted by a reviewer |
 | LO2 | Draft an answer-first storyline that groups and orders the supporting reasons and discards weak findings, given fourteen findings of mixed relevance | Applied | a headline, three supporting points and a list of discarded findings with reasons |
-| LO3 | Prepare explanatory charts whose titles state the finding, annotated for one message in Arabic and English, given three exploratory charts from the analysis | Applied | before-and-after versions with a note on each change |
-| LO4 | Draft plain-language statements of uncertainty, assumptions and risks using ranges, natural frequencies and scenarios, given pilot estimates with intervals | Applied | a paragraph that a non-specialist reader restates correctly in a timed test |
-| LO5 | Deliver a decision memo stating recommendation, evidence, uncertainty, alternatives and what to monitor, given a two-page limit | Performance | a memo scored on a published rubric |
+| LO3 | Prepare explanatory charts whose titles state the finding, with the reference lines the decision uses and a labelled break where a measure changed, annotated for one message in Arabic and English, given exploratory charts and a monthly report from the analysis | Applied | before-and-after versions with a note on each change |
+| LO4 | Draft plain-language statements of uncertainty, value and risk using ranges, natural frequencies, scenarios, expected value and like-for-like comparisons, given pilot estimates with intervals and costs | Applied | a paragraph that a non-specialist reader restates correctly in a timed test |
+| LO5 | Deliver a decision memo stating recommendation, evidence on the stated objective, uncertainty, alternatives and what to monitor, given a two-page limit | Performance | a memo scored on a published rubric |
 | LO6 | Defend a recommendation in a live briefing under questioning, given a ten-minute slot and a panel with unseen challenges | Performance | a recorded briefing scored by two assessors |
 
 <!-- academy:units -->

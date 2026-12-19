@@ -82,7 +82,7 @@ U.check((round(e["lo"], 1), round(e["hi"], 1)) == (R["effect_lo"], R["effect_hi"
 # ## 2 · Where the interval comes from: a bootstrap (4')
 #
 # Resample each arm with replacement, recompute the difference, many times; the middle 95% of those differences is
-# a second estimate of the interval (DS-201 taught this). Run it and compare.
+# a second estimate of the interval. Run it and compare.
 
 # %%
 reps = U.pick(4000, 400)
