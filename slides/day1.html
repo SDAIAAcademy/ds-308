@@ -4,8 +4,25 @@
 
 <section class="slide" id="agenda" data-auto="agenda"></section>
 
+<section class="slide" id="course-map" data-auto="map">
+  <aside class="notes"><p>The course map, drawn by the engine from the course plan: three days of four sessions, then the capstone. Walk it one day at a time, in plain words. Day 1: find the decision behind a request, and the few findings that carry it. Day 2: make the charts and the uncertainty clear to someone who is not an analyst. Day 3: write the memo, check that it is worth its cost, and defend it out loud. Every section slide repeats this map in small, with "You are here".</p></aside>
+</section>
+
 <!-- ======================= SESSION 1 ======================= -->
 <section class="slide section" id="s1" data-auto="section" data-session="1"></section>
+
+<section class="slide" id="course-assumes" data-label="What this course assumes" data-lo="LO1">
+  <div class="kicker">Refresher</div>
+  <h2>What this course assumes you know</h2>
+  <ul class="bullets">
+    <li class="frag">In a <dfn data-term="randomised pilot|randomised|randomisation">randomised pilot</dfn>, chance decides who gets the new service. Those who do not are the <dfn data-term="control arm|arm">control arm</dfn>.</li>
+    <li class="frag">The <dfn>effect</dfn> is the gap between the two groups. A gap between two percentages is counted in <dfn data-term="percentage point">percentage points</dfn>, or points.</li>
+    <li class="frag">A <dfn data-term="95% interval|confidence interval|interval|CI">95% interval</dfn> (confidence interval, CI) is the range of true effects that fit the data.</li>
+    <li class="frag">A result is <dfn data-term="statistically significant|significant|significance">statistically significant</dfn> when chance alone would rarely produce it; its interval then excludes zero.</li>
+  </ul>
+  <p class="xsmall muted mt-s">More depth: DS-201.</p>
+  <aside class="notes"><p>Two minutes: a refresher, not a lesson. Before each press, name the idea and let someone say it in their own words; then show the line. Press 1: a randomised pilot and its control arm. Press 2: the effect, and points. Press 3: a 95% interval. Press 4: statistically significant. These lines are all the room needs; depth is in DS-201. Other assumed ideas get their one line on the slide that first needs them.</p></aside>
+</section>
 
 <section class="slide" id="the-case" data-label="The case" data-lo="LO1">
   <div class="kicker">A regional public health cluster</div>
@@ -13,98 +30,99 @@
   <div class="cols cols-2">
     <ul class="bullets">
       <li><b>The problem:</b> missed outpatient appointments in six clinics</li>
-      <li><b>The pilot:</b> 12 weeks, 5,012 appointments randomised to a text reminder or none</li>
-      <li><b>The analysts</b> left fourteen findings, three exploratory charts and a number ledger</li>
-      <li><b>The ask:</b> two pages and ten minutes on the executive committee's agenda</li>
+      <li class="frag" data-frag="p"><b>The pilot:</b> 12 weeks, 5,012 appointments randomised to a text reminder or none</li>
+      <li class="frag" data-frag="a"><b>The analysts</b> left fourteen findings, three charts and a list of approved numbers</li>
+      <li class="frag" data-frag="a"><b>The ask:</b> two pages and ten minutes on the executive committee's agenda</li>
     </ul>
-    <div class="card c-teal"><h4>The people</h4><p class="small mb0">The chief executive decides. The operations director runs outpatient operations, the finance director holds the budget, the patient experience lead speaks for patients. The analyst is you, for three days.</p></div>
+    <div class="card c-teal frag" data-frag="w"><h4>The people</h4><p class="small mb0">The chief executive decides. The operations director runs outpatient operations, the finance director holds the budget, the patient experience lead speaks for patients. The analyst is you, for three days.</p></div>
   </div>
-  <aside class="notes"><p>Set the scene in one minute. Everything participants need is in labs/data: the request, the 2025 appointments, the pilot rows, the findings, the ledger. Stress that the data is synthetic and generated with a fixed seed, so every participant gets the same numbers as the slides.</p></aside>
+  <aside class="notes"><p>Set the scene in two minutes. Press 1: the pilot. Press 2: what the analysts left, and what is asked of you. Press 3: the people; all four return in Session 2. Everything participants need is in labs/data: the request, the 2025 appointments, the pilot rows, the findings, the ledger. Stress that the data is synthetic and generated with a fixed seed, so every participant gets the same numbers as the slides.</p></aside>
 </section>
 
 <section class="slide" id="request-is-not-decision" data-label="Request" data-lo="LO1">
   <div class="kicker">Read the request twice</div>
-  <h2>"Did the pilot work?" asks about the past; the decision is about next year</h2>
+  <h2>What must the chief executive decide?</h2>
   <div class="cols cols-2">
-    <div class="card c-coral flat"><h4>What was asked</h4><p class="small mb0">"Did the pilot work? I need something I can decide on, not the whole analysis. Two pages at most, and ten minutes on the agenda."</p></div>
-    <div class="card c-teal flat"><h4>What must be decided</h4><p class="small mb0">Should the cluster buy the text-reminder platform for every outpatient clinic this year?</p></div>
+    <div class="card c-navy flat"><h4>What was asked</h4><p class="small mb0">"Did the pilot work? I need something I can decide on, not the whole analysis. Two pages at most, and ten minutes on the agenda."</p></div>
+    <div class="card c-teal flat frag"><h4>What must be decided</h4><p class="small mb0">Should the cluster buy the text-reminder platform for every outpatient clinic this year?</p></div>
   </div>
-  <div class="callout warn mt"><b>What goes wrong.</b> Answering the literal question: "yes, it worked" leaves the chief executive to do the deciding alone.</div>
-  <aside class="notes"><p>Read the request aloud (labs/data/request.md). Ask: which words name a choice someone must make? "Buy the platform for every clinic", "not in this year's budget unless it pays for itself", "concerns about older patients". The pilot's result is evidence for a choice; it is not the choice. DS-310 (requests are not questions) frames a question before any analysis; here the analysis is finished, and the frame decides what the memo must show.</p></aside>
+  <div class="callout warn mt frag"><b>What goes wrong.</b> Answering the literal question, which is about the past: "yes, it worked" leaves the chief executive to do the deciding alone.</div>
+  <aside class="notes"><p>Read the words on the slide aloud. Ask the heading, and have two people phrase the decision as "Should we ...?". Press 1: the decision; compare it with their versions. Press 2: what goes wrong. The full request (labs/data/request.md) names the choice: buy the platform for every clinic, or not, when the money is not in this year's budget. The pilot's result is evidence for that choice; it is not the choice. Here the analysis is already finished, and the frame decides what the memo must show; depth on framing a question before any analysis is in DS-310.</p></aside>
 </section>
 
-<section class="slide" id="four-parts-of-a-frame" data-label="The frame" data-lo="LO1">
-  <div class="kicker">A decision frame</div>
-  <h2>Four parts turn a request into a decision someone can make</h2>
+<section class="slide" id="four-parts-of-a-frame" data-label="Four parts" data-lo="LO1">
+  <div class="kicker">From request to decision</div>
+  <h2>A <dfn>decision frame</dfn> is one page that turns a request into a choice someone can make</h2>
   <div class="cols cols-4">
-    <div class="card c-navy"><h4>Who decides</h4><p class="small mb0">One person or one committee, named</p></div>
-    <div class="card c-teal"><h4>Options</h4><p class="small mb0">Three or more, and "do nothing" is one</p></div>
-    <div class="card c-cyan"><h4>Criteria</h4><p class="small mb0">The tests each option is judged by, each measurable</p></div>
-    <div class="card c-coral"><h4>What would change it</h4><p class="small mb0">The result that would make you recommend another option</p></div>
+    <div class="card c-navy frag"><h4>Who decides</h4><p class="small mb0">One person or one committee, named</p></div>
+    <div class="card c-teal frag"><h4>Options</h4><p class="small mb0">At least three courses of action</p></div>
+    <div class="card c-cyan frag"><h4><dfn data-term="criterion|criteria">Criteria</dfn></h4><p class="small mb0">The tests each option is judged by</p></div>
+    <div class="card c-coral frag"><h4>What would change it</h4><p class="small mb0">The result that would make you recommend another option</p></div>
   </div>
-  <p class="lead mt">The frame fits on one page. A reviewer accepts it when they can say who decides, between what, and by which test.</p>
-  <aside class="notes"><p>This is LO1 and the evidence the catalog asks for: a one-page decision frame accepted by a reviewer. Lab 1.1 builds exactly this page. The fourth part is the one analysts skip; it is also the one that predicts the hardest question on Day 3.</p></aside>
+  <p class="lead mt frag">A reviewer accepts it when they can say who decides, between what, and by which test.</p>
+  <aside class="notes"><p>Lab 1.1 builds exactly this page, and a reviewer accepts or rejects it. Press 1: who decides. Press 2: the options. Press 3: the criteria. Press 4: what would change it. Now ask which of the four analysts leave out most often. It is the fourth, and it is also the one that predicts the hardest question on Day 3. Press 5: the reviewer's test.</p></aside>
 </section>
 
-<section class="slide" id="do-nothing-is-an-option" data-label="Do nothing" data-lo="LO1">
-  <div class="kicker">The baseline option</div>
-  <h2>"Do nothing" stays on the list: every other option is measured against it</h2>
+<section class="slide" id="do-nothing-is-an-option" data-label="Options" data-lo="LO1">
+  <div class="kicker">The options at the cluster</div>
+  <h2>Which option is missing from this list?</h2>
   <table class="t">
     <tr><th>Option</th><th>What it costs or risks</th></tr>
     <tr><td>Roll out reminders to every clinic, in two phases</td><td>Platform fee and messages; patients without a mobile</td></tr>
     <tr><td>Remind only appointments booked over 30 days ahead</td><td>Same fee, fewer messages, misses some</td></tr>
     <tr><td>Extend the pilot for another 12 weeks</td><td>Three more months of misses while waiting</td></tr>
-    <tr class="hl"><td>Do nothing: keep the current process</td><td>The missed slots continue</td></tr>
+    <tr class="frag"><td><b>Do nothing: keep the current process</b></td><td>The missed slots continue</td></tr>
   </table>
-  <aside class="notes"><p>These are the four options of the reference frame (labs/data/reference/frame.json). Ask the room for a fifth. Then make the point: doing nothing has a cost too, and its cost is the next slide. A frame without "do nothing" quietly assumes the answer is yes.</p></aside>
+  <p class="lead mt frag">"Do nothing" stays on the list: every other option is measured against it.</p>
+  <aside class="notes"><p>These are the options of the reference frame (labs/data/reference/frame.json). Ask the heading; take two or three proposals, and keep any real fifth option for the lab. Press 1: do nothing. Press 2: why it stays. Doing nothing has a cost too, and that cost is the next slide. A frame without "do nothing" quietly assumes the answer is yes.</p></aside>
 </section>
 
 <section class="slide" id="size-the-problem" data-label="Size" data-lo="LO1">
-  <div class="kicker">Lab 1.1, recomputed from the 2025 appointments</div>
-  <h2>One appointment in five is missed: 5,901 slots in a year</h2>
+  <div class="kicker">The size of the problem</div>
+  <h2>How many appointments were missed in 2025?</h2>
   <div class="cols cols-3">
     <div class="stat"><div class="big">30,000</div><div class="lbl">appointments in six clinics, 2025</div></div>
-    <div class="stat"><div class="big">5,901</div><div class="lbl">missed (no-show)</div></div>
-    <div class="stat"><div class="big">19.7%</div><div class="lbl">miss rate</div></div>
+    <div class="stat frag" data-frag="m"><div class="big">5,901</div><div class="lbl">missed (no-show)</div></div>
+    <div class="stat frag" data-frag="m"><div class="big">19.7%</div><div class="lbl">miss rate: about one in five</div></div>
   </div>
-  <p class="small mt">Booked under 7 days ahead: 11.4% missed. Booked over 30 days ahead: 27.4% missed.</p>
-  <aside class="notes"><p>These are the numbers participants recompute in Lab 1.1 step 2, and they match finding F11 and F04. Point out that they size the problem; they do not decide anything. The lead-time gap matters later: it makes "remind only the long-lead appointments" a real alternative.</p></aside>
+  <p class="small mt frag">Booked under 7 days ahead: 11.4% missed. Booked over 30 days ahead: 27.4% missed.</p>
+  <aside class="notes"><p>Ask for a guess, as a number out of 30,000. Press 1: 5,901, one in five; a slot lost each time. Press 2: the gap by how far ahead the appointment was booked. Participants recompute these numbers in Lab 1.1, step 2; they match findings F11 and F04. Point out that they size the problem; they do not decide anything. The gap by booking time matters later: it makes "remind only the far-ahead appointments" a real alternative.</p></aside>
 </section>
 
 <section class="slide" id="criteria-are-measurable" data-label="Criteria" data-lo="LO1">
   <div class="kicker">Criteria</div>
-  <h2>A criterion is a test with a threshold, owned by someone in the room</h2>
+  <h2>What do these criteria still need before they can judge an option?</h2>
   <table class="t">
-    <tr><th>Criterion</th><th>Owner</th><th>Threshold</th></tr>
-    <tr><td>Cost per extra attended visit</td><td>Finance</td><td>under SAR 60</td></tr>
-    <tr><td>Fall in the miss rate</td><td>Operations</td><td>at least 2 points</td></tr>
-    <tr><td>No group of patients worse served</td><td>Patient experience</td><td>yes or no</td></tr>
+    <tr><th>Criterion</th><th>Owner</th><th><span class="frag" data-frag="t">Threshold</span></th></tr>
+    <tr><td>Cost per extra attended visit</td><td>Finance</td><td><span class="frag" data-frag="t">under SAR 60</span></td></tr>
+    <tr><td>Fall in the miss rate</td><td>Operations</td><td><span class="frag" data-frag="t">at least 2 points</span></td></tr>
+    <tr><td>No group of patients worse served</td><td>Patient experience</td><td><span class="frag" data-frag="t">yes or no</span></td></tr>
   </table>
-  <div class="callout tip mt"><b>Test.</b> If you cannot say what number would fail it, it is a wish, not a criterion.</div>
-  <aside class="notes"><p>The SAR 60 ceiling comes from labs/data/costs.json (synthetic, agreed with the cluster's finance department for the exercise). The lab's check accepts a criterion that has a number or a clear yes/no. Common weak criteria: "good value", "patient-friendly". Ask: what result would fail them?</p></aside>
+  <div class="callout tip mt frag"><b>Test.</b> If you cannot say what result would fail it, it is a wish, not a criterion.</div>
+  <aside class="notes"><p>Ask the heading. Press 1: a threshold for each, and a yes or no counts as one. Press 2: the test. Then try it on two weak criteria, "good value" and "patient-friendly": what result would fail them? Nobody can say. The SAR 60 ceiling comes from labs/data/costs.json (synthetic, agreed with the cluster's finance department for the exercise). The lab's check accepts a criterion that has a number or a clear yes or no.</p></aside>
 </section>
 
 <section class="slide" id="what-would-change-the-choice" data-label="Would change" data-lo="LO1">
   <div class="kicker">The fourth part</div>
   <h2>Write down the result that would make you recommend something else</h2>
   <ul class="bullets">
-    <li>An effect too small to keep the cost per extra visit under the ceiling</li>
-    <li>Evidence that patients without a mobile end up worse off</li>
-    <li>A national platform available within the year at no cost to the cluster</li>
+    <li class="frag" data-frag="c">An effect too small to keep the cost per extra visit under the ceiling</li>
+    <li class="frag" data-frag="c">Evidence that patients without a mobile end up worse off</li>
+    <li class="frag">A national platform available within the year at no cost to the cluster</li>
   </ul>
-  <div class="callout note mt"><b>Why now.</b> Written before the memo, this list tells you which numbers the memo must show and which question the panel will ask.</div>
-  <aside class="notes"><p>Day 2 Session 4 turns the first line into a number: the break-even effect. For now it is enough that it is written. Participants who cannot name anything that would change their mind have not framed a decision; they have framed a conclusion.</p></aside>
+  <div class="callout note mt frag"><b>Why now.</b> Written before the memo, this list tells you which numbers the memo must show and which question the panel will ask.</div>
+  <aside class="notes"><p>Press 1: two results that come straight from the criteria: each is a test that fails. Now ask: what could change the choice although all three criteria pass? Press 2: a free national platform; the board will ask the chief executive about it. Press 3: why write it now. Day 2 Session 4 turns the first line into a number. For now it is enough that it is written. Participants who cannot name anything that would change their mind have not framed a decision; they have framed a conclusion.</p></aside>
 </section>
 
 <section class="slide" id="framing-is-ai-off" data-label="AI-off" data-lo="LO1">
-  <div class="kicker">AI policy for this lab</div>
+  <div class="kicker">AI policy in the labs</div>
   <h2>Framing is judgement: the first lab is done without an assistant</h2>
   <div class="cols cols-3">
     <div class="card c-coral"><h4>AI-off</h4><p class="small mb0">Lab 1.1 and the supervised rewrite of the assessment</p></div>
-    <div class="card c-teal"><h4>AI-tutor</h4><p class="small mb0">Feedback on your drafts in the other labs; you write, it comments</p></div>
-    <div class="card c-purple"><h4>AI-full</h4><p class="small mb0">Polishing the capstone memo, with every number checked and logged</p></div>
+    <div class="card c-teal frag"><h4>AI-tutor</h4><p class="small mb0">Feedback on your drafts in the other labs; you write, it comments</p></div>
+    <div class="card c-purple frag"><h4>AI-full</h4><p class="small mb0">Polishing the capstone memo, with every number checked and logged</p></div>
   </div>
-  <aside class="notes"><p>This is the course's AI policy, from the catalog entry. Explain why framing comes first and unaided: an assistant will happily frame "did the pilot work?" as the question, because that is what it was asked. The briefing and its answers on the capstone day are also unaided.</p></aside>
+  <aside class="notes"><p>The course has three levels of AI help. Explain why framing comes first and unaided: an assistant will happily take "did the pilot work" as the question, because that is what it was given. Press 1: the tutor, in the other labs. Press 2: full help, for polishing the capstone memo only. The briefing and its answers on the capstone day are also unaided.</p></aside>
 </section>
 
 <section class="slide" id="check-frame" data-lo="LO1">
@@ -132,88 +150,90 @@
 
 <section class="slide" id="four-readers" data-label="Four readers" data-lo="LO1">
   <div class="kicker">One decision, four readers</div>
-  <h2>Each reader arrives knowing something different and fearing something different</h2>
+  <h2>Each reader arrives knowing something different and needing something different</h2>
   <table class="t small">
     <tr><th>Reader</th><th>Knows</th><th>Needs</th></tr>
-    <tr><td>Chief executive</td><td>Misses are a problem; not the pilot numbers</td><td>A yes or no she can defend, with the cost</td></tr>
-    <tr><td>Operations director</td><td>The clinics and the pilot from inside</td><td>A rollout the clerks can carry</td></tr>
-    <tr><td>Finance director</td><td>The budget and the SAR 60 ceiling</td><td>Cost per extra visit, and how sure we are</td></tr>
-    <tr><td>Patient experience lead</td><td>Complaints from older patients</td><td>Assurance nobody is left worse off</td></tr>
+    <tr><td>Chief executive</td><td><span class="frag" data-frag="k">Misses are a problem; not the pilot numbers</span></td><td><span class="frag" data-frag="n">A yes or no she can defend, with the cost</span></td></tr>
+    <tr><td>Operations director</td><td><span class="frag" data-frag="k">The clinics and the pilot from inside</span></td><td><span class="frag" data-frag="n">A rollout the clerks can carry</span></td></tr>
+    <tr><td>Finance director</td><td><span class="frag" data-frag="k">The budget and the SAR 60 ceiling</span></td><td><span class="frag" data-frag="n">Cost per extra visit, and how sure we are</span></td></tr>
+    <tr><td>Patient experience lead</td><td><span class="frag" data-frag="k">Complaints from older patients</span></td><td><span class="frag" data-frag="n">Assurance nobody is left worse off</span></td></tr>
   </table>
-  <aside class="notes"><p>From labs/data/stakeholders.json; the reference map is data/reference/stakeholder_map.json. Ask the room who in their own organisation plays each role. The point: one memo serves all four, so it must answer each of them somewhere.</p></aside>
+  <aside class="notes"><p>Ask who plays each of these four roles in the participants' own organisation. Press 1: what each already knows. Press 2: what each needs from you. The point: one memo serves all four, so it must answer each of them somewhere. From labs/data/stakeholders.json; the reference map is data/reference/stakeholder_map.json.</p></aside>
 </section>
 
 <section class="slide" id="know-need-challenge" data-label="Map" data-lo="LO1">
-  <div class="kicker">A stakeholder map</div>
-  <h2>Three questions per reader: what they know, what they need, what they will challenge</h2>
+  <div class="kicker">Preparing for the readers</div>
+  <h2>A <dfn>stakeholder map</dfn> answers three questions about each reader</h2>
   <div class="flow">
-    <div class="step c-navy"><b>Knows</b>sets what you can skip and what you must explain</div>
-    <div class="arrow">→</div>
-    <div class="step c-teal"><b>Needs</b>sets what the memo must contain for them</div>
-    <div class="arrow">→</div>
-    <div class="step c-coral"><b>Will challenge</b>sets the number you prepare in advance</div>
+    <div class="step c-navy frag" data-frag="k"><b>Knows</b>sets what you can skip and what you must explain</div>
+    <div class="arrow frag" data-frag="n">→</div>
+    <div class="step c-teal frag" data-frag="n"><b>Needs</b>sets what the memo must contain for them</div>
+    <div class="arrow frag" data-frag="c">→</div>
+    <div class="step c-coral frag" data-frag="c"><b>Will challenge</b>sets the number you prepare in advance</div>
   </div>
-  <div class="callout tip mt"><b>Write the challenge as a question</b> in their words. You will hear it on Day 3.</div>
-  <aside class="notes"><p>The catalog's topic is "what the audience knows, needs and worries about". The challenge is the worry, said out loud in a meeting. Writing it as a question makes it testable: do you have the number that answers it?</p></aside>
+  <div class="callout tip mt frag"><b>Write the challenge as a question</b> in their words. You will hear it on Day 3.</div>
+  <aside class="notes"><p>Press 1: what they know. Press 2: what they need. Press 3: what they will challenge; a challenge is a worry, said out loud in a meeting. Now ask: how would you write a worry down so that you can check whether you are ready for it? Press 4: as a question, in their words. A question is testable: either you have the number that answers it, or you do not.</p></aside>
 </section>
 
 <section class="slide" id="challenge-needs-a-number" data-label="Numbers" data-lo="LO1">
-  <div class="kicker">Lab 1.2, computed from the pilot</div>
+  <div class="kicker">Before the meeting</div>
   <h2>Every challenge you can predict deserves a number you have already checked</h2>
   <table class="t small">
     <tr><th>Challenge</th><th>Who</th><th>The number that answers it</th></tr>
-    <tr><td>Will the effect last after the first months?</td><td>The finance director</td><td>6.2, 5.7, 1.9 points in weeks 1-4, 5-8, 9-12</td></tr>
-    <tr><td>What happens to slots freed at short notice?</td><td>The operations director</td><td>62% of slots cancelled ahead were refilled</td></tr>
-    <tr><td>What about patients without a mobile?</td><td>The patient experience lead</td><td>They missed 24.0% of appointments in 2025</td></tr>
+    <tr><td>What happens to slots freed at short notice?</td><td>The operations director</td><td><span class="frag">62% of slots cancelled ahead were refilled</span></td></tr>
+    <tr><td>What about patients without a mobile?</td><td>The patient experience lead</td><td><span class="frag">They missed 24.0% of appointments in 2025</span></td></tr>
+    <tr><td>Will the effect last after the first months?</td><td>The finance director</td><td><span class="frag">The effect in each four-week block of the pilot</span></td></tr>
   </table>
-  <aside class="notes"><p>Numbers from the Lab 1.2 solution run, step 3. Notice the first answer is uncomfortable: the effect fell in the last four weeks. A briefing that hides that will meet it anyway, from the finance director. Day 2 Session 3 shows how to say it with its uncertainty.</p></aside>
+  <aside class="notes"><p>Before each press, ask which number from the data would answer that challenge. Press 1: the share of freed slots that were refilled. Press 2: how often patients without a mobile miss. Press 3: the effect block by block; its values are the next slide, so do not give them yet. Numbers from the Lab 1.2 solution run, step 3.</p></aside>
 </section>
 
 <section class="slide" id="effect-by-block" data-label="By block" data-lo="LO1">
-  <div class="kicker">The finance director's question, answered honestly</div>
-  <h2>The effect was smaller in the last four weeks of the pilot</h2>
+  <div class="kicker">The finance director's question</div>
+  <h2>Did the effect last for all twelve weeks?</h2>
   <div class="bars">
     <div class="row"><span>Weeks 1-4</span><div class="bar c-teal" style="--w:93%"></div><span class="val">6.2 points</span></div>
-    <div class="row"><span>Weeks 5-8</span><div class="bar c-teal" style="--w:85%"></div><span class="val">5.7 points</span></div>
-    <div class="row"><span>Weeks 9-12</span><div class="bar c-coral" style="--w:28%"></div><span class="val">1.9 points</span></div>
+    <div class="row frag"><span>Weeks 5-8</span><div class="bar c-teal" style="--w:85%"></div><span class="val">5.7 points</span></div>
+    <div class="row frag" data-frag="z"><span>Weeks 9-12</span><div class="bar c-coral" style="--w:28%"></div><span class="val">1.9 points</span></div>
   </div>
-  <p class="small mt">Fewer missed appointments with a reminder than without, per four-week block (Lab 1.2).</p>
-  <aside class="notes"><p>Do not over-read this. Each block has about 1,670 appointments, so each block's interval is wide; the last block's interval runs from -1.7 to 5.5 points (finding F10). It may be novelty fading or noise. What it changes is the monitoring plan, not the recommendation: that argument comes on Day 2.</p></aside>
+  <p class="small mt">Fewer missed appointments with a reminder than without, per four-week block.</p>
+  <p class="lead frag" data-frag="z">The effect was smaller in the last four weeks. Say so before someone asks.</p>
+  <aside class="notes"><p>Ask the heading: what do you expect in weeks 5 to 8, and in weeks 9 to 12? Press 1: 5.7, almost the same. Press 2: 1.9. The answer is uncomfortable, and a briefing that hides it will meet it anyway, from the finance director. Do not over-read it: each block has about 1,670 appointments, so each block's interval is wide; the last one runs from -1.7 to 5.5 points (finding F10). It may be novelty fading or noise. What it changes is the monitoring plan, not the recommendation: that argument comes on Day 2.</p></aside>
 </section>
 
 <section class="slide" id="order-for-the-decider" data-label="Order" data-lo="LO1">
   <div class="kicker">Ordering a briefing</div>
-  <h2>Order the briefing around the decision maker, then the test that can stop it</h2>
+  <h2>The chief executive comes first. Whose question comes second?</h2>
   <ol class="bullets">
     <li><b>The chief executive:</b> the decision and the recommendation</li>
-    <li><b>The finance director:</b> the cost criterion, which can stop it</li>
-    <li><b>The patient experience lead:</b> the risk to patients, and what protects them</li>
-    <li><b>The operations director:</b> how it is delivered</li>
+    <li class="frag" data-frag="f"><b>The finance director:</b> the cost criterion, which can stop it</li>
+    <li class="frag" data-frag="o"><b>The patient experience lead:</b> the risk to patients, and what protects them</li>
+    <li class="frag" data-frag="o"><b>The operations director:</b> how it is delivered</li>
   </ol>
-  <div class="callout warn mt"><b>What goes wrong.</b> Ordering by who is most enthusiastic. The operations director wants it most; his question matters least to whether it happens.</div>
-  <aside class="notes"><p>The reference order is in data/reference/briefing_order.json. Other orders are defensible if participants can say why. The rule: the decision maker's question first, then whatever could stop the decision.</p></aside>
+  <div class="callout tip mt frag"><b>Rule.</b> The decision maker, then the test that can stop it. Not the most enthusiastic reader: the operations director wants it most, and that matters least to whether it happens.</div>
+  <aside class="notes"><p>Ask the heading, and ask for the reason. Press 1: the finance director. Press 2: the other two. Press 3: the rule, and the usual mistake. The reference order is in data/reference/briefing_order.json. Other orders are defensible if participants can say why.</p></aside>
 </section>
 
-<section class="slide" id="curse-of-knowledge" data-label="Their words" data-lo="LO1">
-  <div class="kicker">The analyst's blind spot</div>
-  <h2>You know the analysis too well to see what a reader does not know</h2>
+<section class="slide" id="curse-of-knowledge" data-label="One sentence" data-lo="LO1">
+  <div class="kicker">Writing for a reader</div>
+  <h2>Which of the four readers could repeat the analyst's sentence?</h2>
   <div class="cols cols-2">
-    <div class="card c-coral flat"><h4>The analyst writes</h4><p class="small mb0">"The ITT effect was 4.6 pp (95% CI 2.5 to 6.6), significant at p &lt; 0.001."</p></div>
-    <div class="card c-teal flat"><h4>The chief executive needs</h4><p class="small mb0">"With a reminder, about 5 fewer appointments in every 100 were missed; the true figure could be as low as 3 or as high as 7."</p></div>
+    <div class="card c-navy flat"><h4>The analyst writes</h4><p class="small mb0">"The effect was 4.6 percentage points (95% CI 2.5 to 6.6), statistically significant."</p></div>
+    <div class="card c-teal flat frag"><h4>The chief executive needs</h4><p class="small mb0">"With a reminder, about 5 fewer appointments in every 100 were missed; the true figure could be as low as 3 or as high as 7."</p></div>
   </div>
-  <aside class="notes"><p>Ask which of the four readers could restate the left card. Probably none. Day 2 Session 3 is entirely about the right card, including why it gives two numbers for the range and not a word such as "likely". For now, the habit: write in the reader's words, and test on someone who is not an analyst.</p></aside>
+  <p class="lead mt frag">You know the analysis too well to see what a reader does not know.</p>
+  <aside class="notes"><p>Ask the heading, and which words would stop each reader. Probably none of the four could repeat it. Press 1: the same result for the chief executive. Press 2: the analyst's blind spot. Day 2 Session 3 is entirely about the right card, including why it gives two numbers for the range. For now, the habit: write in the reader's words, and test on someone who is not an analyst.</p></aside>
 </section>
 
-<section class="slide" id="phone-numbers-are-personal-data" data-label="Personal data" data-lo="LO1">
+<section class="slide" id="phone-numbers-are-personal-data" data-label="Phone numbers" data-lo="LO1">
   <div class="kicker">The patient experience lead's other worry</div>
-  <h2>Using patients' phone numbers for reminders is a new use of personal data</h2>
+  <h2>May the cluster text reminders to the phone numbers it already holds?</h2>
   <ul class="bullets">
-    <li>A phone number collected to reach a patient is personal data under the <b>Personal Data Protection Law</b></li>
-    <li>The law ties processing to the purpose the data was collected for, with listed exceptions such as the person's consent</li>
-    <li>That question belongs to the data protection officer; the memo names it and who answers it</li>
+    <li class="frag">A phone number is <dfn>personal data</dfn>: it can identify a person, so the <b>Personal Data Protection Law</b> covers it</li>
+    <li class="frag">The law ties processing to the purpose the data was collected for, with listed exceptions such as the person's consent</li>
+    <li class="frag">The question belongs to the data protection officer; the memo names it and who answers it</li>
   </ul>
-  <div class="callout note mt"><b>For the frame.</b> This is a criterion with a yes or no: is the use approved?</div>
-  <aside class="notes"><p>Read from the law's text (Article 10 of the English edition): processing is limited to the purposes of collection, and the law lists the situations in which another purpose is allowed, among them consent and certain needs of a public entity. Which one applies here is not the analyst's call. The point for an analyst is to recognise the question and route it, not to rule on it. Sources: Personal Data Protection Law and its implementing regulations, sdaia.gov.sa (listed in the course sources).</p></aside>
+  <div class="callout note mt frag"><b>For the frame.</b> This is a criterion with a yes or no: is the use approved?</div>
+  <aside class="notes"><p>Ask the heading: yes, no, or not for us to say? Press 1: what a phone number is in law. Press 2: the purpose; a reminder is a new use. Press 3: whose question it is. Press 4: what goes into the frame. Read from the law's text (Article 10 of the English edition): processing is limited to the purposes of collection, and the law lists the situations in which another purpose is allowed, among them consent and certain needs of a public entity. Which one applies here is not the analyst's call. The point for an analyst is to recognise the question and route it, not to rule on it. Sources: Personal Data Protection Law and its implementing regulations, sdaia.gov.sa (listed in the course sources).</p></aside>
 </section>
 
 <section class="slide" id="check-audience" data-lo="LO1">
@@ -239,98 +259,102 @@
 <!-- ======================= SESSION 3 ======================= -->
 <section class="slide section" id="s3" data-auto="section" data-session="3"></section>
 
-<section class="slide" id="finding-claim-recommendation" data-label="Three things" data-lo="LO2">
-  <div class="kicker">Three words analysts mix up</div>
-  <h2>A finding is what the data shows; a claim is why it matters; a recommendation is what to do</h2>
+<section class="slide" id="finding-claim-recommendation" data-label="Three sentences" data-lo="LO2">
+  <div class="kicker">What analysts mix up</div>
+  <h2>Three sentences from one analysis. What job does each one do?</h2>
   <div class="cols cols-3">
-    <div class="card c-navy"><h4>Finding</h4><p class="small mb0">Misses fell from 18.6% to 14.0% with a reminder (F01).</p></div>
-    <div class="card c-teal"><h4>Claim</h4><p class="small mb0">Reminders work: a randomised test of the option on the table.</p></div>
-    <div class="card c-coral"><h4>Recommendation</h4><p class="small mb0">Send a reminder before every outpatient appointment.</p></div>
+    <div class="card c-navy"><p class="small">Misses fell from 18.6% to 14.0% with a reminder (F01).</p><p class="small mb0 frag"><b>Finding:</b> what the data shows.</p></div>
+    <div class="card c-navy"><p class="small">Reminders work: a randomised test of the option on the table.</p><p class="small mb0 frag"><b><dfn>Claim</dfn>:</b> why the finding matters to the decision.</p></div>
+    <div class="card c-navy"><p class="small">Send a reminder before every outpatient appointment.</p><p class="small mb0 frag"><b>Recommendation:</b> what to do.</p></div>
   </div>
-  <aside class="notes"><p>A memo needs all three, but in reverse order of how the analysis produced them. Ask the room for a finding from their own work and push them to state its claim: why does it bear on the decision?</p></aside>
+  <aside class="notes"><p>Ask the heading, one card at a time. Press 1: a finding. Press 2: a claim. Press 3: a recommendation. A memo needs all three, but in reverse order of how the analysis produced them. Then ask for a finding from someone's own work and push them to state its claim: why does it bear on the decision?</p></aside>
 </section>
 
 <section class="slide" id="three-buckets" data-label="Sort" data-lo="LO2">
   <div class="kicker">Sorting fourteen findings</div>
   <h2>Every finding goes into one of three buckets, with a reason</h2>
   <div class="cols cols-3">
-    <div class="card c-teal"><h4>Claim</h4><p class="small mb0">Carries the recommendation. Sound, relevant, on the decision.</p></div>
-    <div class="card c-cyan"><h4>Context</h4><p class="small mb0">True and useful, but too weak or too narrow to carry weight.</p></div>
-    <div class="card c-coral"><h4>Discard</h4><p class="small mb0">Off the decision, unsound, or unsafe to publish. Kept in a list with its reason.</p></div>
+    <div class="card c-teal frag"><h4>Claim</h4><p class="small mb0">Carries the recommendation. Sound, relevant, on the decision.</p></div>
+    <div class="card c-cyan frag"><h4>Context</h4><p class="small mb0">True and useful, but too weak or too narrow to carry weight.</p></div>
+    <div class="card c-coral frag"><h4>Discard</h4><p class="small mb0">Must not reach the memo. Kept in a list, each with its reason.</p></div>
   </div>
-  <p class="lead mt">The reference sort: 5 claims, 4 context, 5 discards.</p>
-  <aside class="notes"><p>LO2's evidence includes "a list of discarded findings with reasons". The reason is the skill: anyone can delete a finding; the panel asks why it was left out. The reference key is data/reference/sort_key.json; participants compare with it only after a peer.</p></aside>
+  <p class="lead mt frag">The reference sort: 5 claims, 4 context, 5 discards.</p>
+  <aside class="notes"><p>Press 1: claims. Press 2: context. Press 3: discards. Now ask how many of the fourteen findings will turn out to be claims. Press 4: five. The reason is the skill: anyone can delete a finding; the panel asks why it was left out. The reference key is data/reference/sort_key.json; participants compare with it only after a peer.</p></aside>
 </section>
 
-<section class="slide" id="relevance-test" data-label="Relevance" data-lo="LO2">
-  <div class="kicker">The first test</div>
-  <h2>True is not enough: a finding must bear on this decision</h2>
+<section class="slide" id="relevance-test" data-label="Two findings" data-lo="LO2">
+  <div class="kicker">Sorting</div>
+  <h2>Where do these two findings go?</h2>
   <div class="cols cols-2">
-    <div class="card c-coral flat"><h4>F08 · lobby wait</h4><p class="small mb0">The average wait in the clinic lobby was 34 minutes. True, important, and about another decision.</p></div>
-    <div class="card c-coral flat"><h4>F14 · a prediction model</h4><p class="small mb0">An intern's model predicts who will miss (area under the curve 0.71). Not tested, not one of the options.</p></div>
+    <div class="card c-navy flat"><h4>F08 · lobby wait</h4><p class="small">The average wait in the clinic lobby was 34 minutes.</p><p class="small mb0 frag"><b>Discard:</b> true, important, and about another decision.</p></div>
+    <div class="card c-navy flat"><h4>F14 · a prediction model</h4><p class="small">An intern's model predicts who will miss an appointment.</p><p class="small mb0 frag"><b>Discard:</b> not tested, and not one of the options.</p></div>
   </div>
-  <div class="callout tip mt"><b>Ask:</b> if this finding were the opposite, would the recommendation change? If not, it is not a claim.</div>
-  <aside class="notes"><p>The flip test is quick and works in the room. Both of these are good material for another memo. Discarding them here is not a judgement on their value.</p></aside>
+  <div class="callout tip mt frag"><b>True is not enough.</b> If this finding were the opposite, would the recommendation change? If not, it is not a claim.</div>
+  <aside class="notes"><p>Ask the heading for each card: claim, context or discard? Press 1: the lobby wait is out. Press 2: so is the model. Press 3: the flip test, which is quick and works in the room. Both findings are good material for another memo; discarding them here is not a judgement on their value. The finding also quotes the model's area under the curve, 0.71: a score for how well it ranks patients, where 0.5 is guessing and 1 is perfect.</p></aside>
 </section>
 
-<section class="slide" id="fished-weekday" data-label="Fished" data-lo="LO2">
-  <div class="kicker">Lab 1.3 · trap 1</div>
-  <h2>The "best weekday" is the best of seven, picked after the fact</h2>
+<section class="slide" id="fished-weekday" data-label="Weekdays" data-lo="LO2">
+  <div class="kicker">Finding F06</div>
+  <h2>Reminders sent on a Thursday cut misses by 5.9 points. Send them all on Thursday?</h2>
   <div class="bars">
-    <div class="row"><span>Saturday</span><div class="bar c-cyan" style="--w:32%"></div><span class="val">1.9</span></div>
-    <div class="row"><span>Friday</span><div class="bar c-cyan" style="--w:69%"></div><span class="val">4.1</span></div>
-    <div class="row"><span>Monday</span><div class="bar c-cyan" style="--w:81%"></div><span class="val">4.8</span></div>
-    <div class="row"><span>Wednesday</span><div class="bar c-cyan" style="--w:83%"></div><span class="val">4.9</span></div>
-    <div class="row"><span>Tuesday</span><div class="bar c-cyan" style="--w:86%"></div><span class="val">5.1</span></div>
-    <div class="row"><span>Sunday</span><div class="bar c-cyan" style="--w:93%"></div><span class="val">5.5</span></div>
-    <div class="row"><span>Thursday</span><div class="bar c-coral" style="--w:100%"></div><span class="val">5.9</span></div>
+    <div class="row frag" data-frag="d"><span>Saturday</span><div class="bar c-cyan" style="--w:32%"></div><span class="val">1.9</span></div>
+    <div class="row frag" data-frag="d"><span>Friday</span><div class="bar c-cyan" style="--w:69%"></div><span class="val">4.1</span></div>
+    <div class="row frag" data-frag="d"><span>Monday</span><div class="bar c-cyan" style="--w:81%"></div><span class="val">4.8</span></div>
+    <div class="row frag" data-frag="d"><span>Wednesday</span><div class="bar c-cyan" style="--w:83%"></div><span class="val">4.9</span></div>
+    <div class="row frag" data-frag="d"><span>Tuesday</span><div class="bar c-cyan" style="--w:86%"></div><span class="val">5.1</span></div>
+    <div class="row frag" data-frag="d"><span>Sunday</span><div class="bar c-cyan" style="--w:93%"></div><span class="val">5.5</span></div>
+    <div class="row"><span>Thursday</span><div class="bar c-cyan" style="--w:100%"></div><span class="val">5.9</span></div>
   </div>
-  <p class="small mt">Points fewer missed than the control arm, by the weekday the reminder was sent (Lab 1.3). About 320 to 370 appointments each.</p>
-  <aside class="notes"><p>Finding F06 says "reminders sent on a Thursday cut misses by 5.9 points". The pilot did not plan a weekday comparison. Seven groups of about 350 will always have a best one; the spread here (4.0 points) is what chance alone produces at that size. Reporting the winner is selective reporting.</p></aside>
+  <p class="small mt">Points fewer missed than the control arm, by the weekday the reminder was sent. About 320 to 370 appointments each.</p>
+  <p class="small frag"><b>Picked after the fact.</b> The pilot planned no weekday comparison, and one of seven always comes first. Chance alone gives a spread like this.</p>
+  <aside class="notes"><p>Ask what the room would want to see before moving every reminder to Thursday. Press 1: the other six days. Press 2: why the best day means nothing. Seven groups of about 350 will always have a best one; the spread here (4.0 points) is what chance alone produces at that size. Reporting the winner without the other six misleads. Lab 1.3 recomputes the seven bars.</p></aside>
 </section>
 
 <section class="slide" id="self-selection" data-label="Repliers" data-lo="LO2">
-  <div class="kicker">Lab 1.3 · trap 2</div>
-  <h2>People who replied "confirm" missed 3.0%: they were coming anyway</h2>
+  <div class="kicker">Finding F07</div>
+  <h2>Why did patients who replied "confirm" miss so few appointments?</h2>
   <div class="cols cols-2">
-    <div class="stat"><div class="big">3.0%</div><div class="lbl">missed among repliers (F07)</div></div>
+    <div class="stat"><div class="big">3.0%</div><div class="lbl">missed among repliers</div></div>
     <div class="stat"><div class="big">18.6%</div><div class="lbl">missed in the control arm</div></div>
   </div>
-  <div class="callout warn mt"><b>Self-selection.</b> Replying is a choice the patient makes. The randomised comparison is reminder against no reminder, never repliers against everyone else.</div>
-  <aside class="notes"><p>This is the most tempting wrong claim in the set: a 15-point gap. In the generator, replies come mostly from patients who were going to attend. Ask: what would happen if we forced everyone to reply? Nothing good; the reply is a sign, not a cause.</p></aside>
+  <div class="callout warn mt frag"><b>They were coming anyway.</b> Replying is a choice the patient makes, so repliers differ from the rest: <dfn>self-selection</dfn>.</div>
+  <div class="callout tip mt frag"><b>The fair comparison.</b> Reminder against no reminder, never repliers against everyone else.</div>
+  <aside class="notes"><p>This is the most tempting wrong claim in the set: a 15-point gap. Ask the heading. Press 1: they were coming anyway. In the generator, replies come mostly from patients who were going to attend. Then ask: what would happen if we forced everyone to reply? Nothing good; the reply is a sign, not a cause. Press 2: the comparison that chance made fair.</p></aside>
 </section>
 
-<section class="slide" id="small-cells" data-label="Small cells" data-lo="LO2">
-  <div class="kicker">Trap 3</div>
-  <h2>"2 of 7 in district D-08" is too small to mean anything, and small enough to identify someone</h2>
+<section class="slide" id="small-cells" data-label="District D-08" data-lo="LO2">
+  <div class="kicker">Finding F09 · a small village</div>
+  <h2>"In district D-08, 2 of 7 appointments were missed." Two reasons to leave it out?</h2>
   <ul class="bullets">
-    <li><b>Statistically:</b> seven appointments say nothing about a village</li>
-    <li><b>Privately:</b> in a small place, a count that small can point to a person</li>
-    <li>Suppress small cells in anything that leaves the analysis team, under the data classification rules</li>
+    <li class="frag"><b>It means nothing:</b> seven appointments say nothing about a village</li>
+    <li class="frag"><b>It can point to a person:</b> in a small place, a count that small may identify a patient</li>
+    <li class="frag">A count of so few people is a <dfn>small cell</dfn>: suppress it in anything that leaves the analysis team, under the data classification rules</li>
   </ul>
-  <aside class="notes"><p>Finding F09. The NDMO Data Classification Policy and the Personal Data Protection Law are the national references here; name them, and say the organisation sets the threshold for suppression. Do not invent a threshold on the slide. Only aggregated figures reach the memo.</p></aside>
+  <aside class="notes"><p>Ask for the two reasons; the room usually finds one. Press 1: the statistical one. Press 2: the private one. Press 3: the name, and what to do. The NDMO Data Classification Policy and the Personal Data Protection Law are the national references here; name them, and say the organisation sets the threshold for suppression. Do not invent a threshold. Only aggregated figures reach the memo.</p></aside>
 </section>
 
 <section class="slide" id="misleading-emphasis" data-label="Emphasis" data-lo="LO2">
-  <div class="kicker">Selective reporting</div>
-  <h2>Every number can be true and the story still mislead</h2>
+  <div class="kicker">Emphasis</div>
+  <h2>Every number here is true. What does each first version leave out?</h2>
   <table class="t small">
-    <tr><th>Choice</th><th>Misleading version</th><th>Honest version</th></tr>
-    <tr><td>Which weeks</td><td>"6.2 points fewer misses" (weeks 1-4)</td><td>4.6 points over 12 weeks, smaller at the end</td></tr>
-    <tr><td>Which clinics</td><td>"Every clinic benefited"</td><td>Five of six; Dermatology 0.3, interval -8.1 to 8.8</td></tr>
-    <tr><td>Which unit</td><td>"A 25% reduction"</td><td>4.6 points, from 18.6% to 14.0%</td></tr>
+    <tr><th>Choice</th><th>First version</th><th>Honest version</th></tr>
+    <tr><td><span class="frag" data-frag="w">Which weeks</span></td><td>"6.2 points fewer misses"</td><td><span class="frag" data-frag="w">4.6 points over 12 weeks, smaller at the end</span></td></tr>
+    <tr><td><span class="frag" data-frag="c">Which clinics</span></td><td>"Every clinic benefited"</td><td><span class="frag" data-frag="c">Five of six; Dermatology 0.3, interval -8.1 to 8.8</span></td></tr>
+    <tr><td><span class="frag" data-frag="u">Which unit</span></td><td>"A 25% reduction"</td><td><span class="frag" data-frag="u">4.6 points, from 18.6% to 14.0%</span></td></tr>
   </table>
-  <aside class="notes"><p>The relative reduction is 25% (4.6 of 18.6) and it is not false; it just sounds bigger than the absolute change, and readers rarely know which one they got. Say both, absolute first. Day 3 Session 2 meets the same trap one level up: a measure that moves more than the objective it stands for.</p></aside>
+  <div class="callout warn mt frag"><b><dfn>Selective reporting</dfn></b> is choosing the true numbers that flatter the story.</div>
+  <aside class="notes"><p>Ask the heading, row by row. Press 1: 6.2 is weeks 1 to 4 only. Press 2: one clinic of the six shows almost nothing, with a very wide interval. Press 3: the starting point. A 25% reduction (4.6 of 18.6) is not false; it just sounds bigger than 4.6 points, and readers rarely know which one they got. Say both, points first. Press 4: the name for all three. Day 3 Session 2 meets the same trap one level up: a measure that moves more than the thing it stands for.</p></aside>
 </section>
 
-<section class="slide" id="context-is-not-discard" data-label="Context" data-lo="LO2">
-  <div class="kicker">The middle bucket</div>
-  <h2>Context findings stay in the memo, with their weakness stated</h2>
+<section class="slide" id="context-is-not-discard" data-label="Two more" data-lo="LO2">
+  <div class="kicker">Sorting</div>
+  <h2>Two more findings: which bucket?</h2>
   <div class="cols cols-2">
-    <div class="card c-cyan flat"><h4>F03 · Dermatology</h4><p class="small mb0">0.3 points on 301 appointments, a wide interval. Say it; do not build an exclusion on it.</p></div>
-    <div class="card c-cyan flat"><h4>F12 · the survey</h4><p class="small mb0">81% want reminders, but only 9% answered. Mention at most; never as evidence of effect.</p></div>
+    <div class="card c-navy flat"><h4>F03 · Dermatology</h4><p class="small">0.3 points on 301 appointments, a wide interval.</p><p class="small mb0 frag"><b>Context:</b> say it; do not build an exclusion on it.</p></div>
+    <div class="card c-navy flat"><h4>F12 · the survey</h4><p class="small">81% want reminders, but only 9% answered.</p><p class="small mb0 frag"><b>Context at most:</b> never as evidence of effect.</p></div>
   </div>
-  <aside class="notes"><p>Participants often discard everything uncomfortable. Dermatology is uncomfortable for the recommendation and still belongs in the memo as context: the panel will ask about it (it is practice challenge C4 on Day 3).</p></aside>
+  <p class="lead mt frag">Context stays in the memo, with its weakness stated.</p>
+  <aside class="notes"><p>Ask the heading for each card, with a reason. Press 1: Dermatology is context. Press 2: so is the survey, at most. Press 3: what context means for the memo. Participants often discard everything uncomfortable. Dermatology is uncomfortable for the recommendation and still belongs in the memo: the panel will ask about it (it is practice challenge C4 on Day 3).</p></aside>
 </section>
 
 <section class="slide" id="check-findings" data-lo="LO2">
@@ -357,56 +381,57 @@
 <section class="slide section" id="s4" data-auto="section" data-session="4"></section>
 
 <section class="slide" id="two-orders" data-label="Two orders" data-lo="LO2">
-  <div class="kicker">Answer first</div>
-  <h2>An analysis ends with the answer; a briefing starts with it</h2>
+  <div class="kicker">The order of a briefing</div>
+  <h2>An analysis ends with the answer; a briefing is <dfn>answer first</dfn></h2>
   <div class="cols cols-2">
     <div class="flow v">
       <div class="step c-navy"><b>How you found it</b>data, methods, results</div>
       <div class="arrow">↓</div>
       <div class="step c-navy"><b>The answer</b>on the last page</div>
     </div>
-    <div class="flow v">
+    <div class="flow v frag">
       <div class="step c-teal"><b>The answer</b>in the first sentence</div>
       <div class="arrow">↓</div>
       <div class="step c-teal"><b>Why to believe it</b>three points, then the detail</div>
     </div>
   </div>
-  <aside class="notes"><p>The reader's time is the constraint: they decide from the answer and read the reasons only as far as they need to trust it. One origin of the answer-first, grouped structure is Barbara Minto's pyramid principle. Sources: barbaraminto.com.</p></aside>
+  <aside class="notes"><p>Ask for a show of hands: who has stopped reading a report before its last page? Press 1: the order that survives that. The reader's time is the constraint: they decide from the answer and read the reasons only as far as they need to trust it. One origin of the answer-first, grouped structure is Barbara Minto's pyramid principle. Sources: barbaraminto.com.</p></aside>
 </section>
 
 <section class="slide" id="scqa" data-label="SCQA" data-lo="LO2">
-  <div class="kicker">Situation, complication, question, answer</div>
+  <div class="kicker">Situation, complication, question, answer (<dfn>SCQA</dfn>)</div>
   <h2>Four sentences take the reader from what they accept to what you recommend</h2>
   <table class="t small">
     <tr><th>Part</th><th>At the cluster</th></tr>
-    <tr><td>Situation</td><td>One outpatient appointment in five is missed across the cluster's clinics.</td></tr>
-    <tr><td>Complication</td><td>A 12-week randomised pilot of text reminders has ended, and the platform must be bought or dropped.</td></tr>
-    <tr><td>Question</td><td>Should the cluster send text reminders for every outpatient appointment?</td></tr>
-    <tr class="hl"><td>Answer</td><td>Yes: roll them out in two phases, with a phone call for patients without a mobile.</td></tr>
+    <tr><td>Situation</td><td><span class="frag">One outpatient appointment in five is missed across the cluster's clinics.</span></td></tr>
+    <tr><td>Complication</td><td><span class="frag">A 12-week randomised pilot of text reminders has ended, and the platform must be bought or dropped.</span></td></tr>
+    <tr><td>Question</td><td><span class="frag">Should the cluster send text reminders for every outpatient appointment?</span></td></tr>
+    <tr><td>Answer</td><td><span class="frag">Yes: roll them out in two phases, with a phone call for patients without a mobile.</span></td></tr>
   </table>
-  <aside class="notes"><p>The situation must be something nobody in the room disputes. The complication is what changed. The question is the one the reader now asks, and it should match the decision in the frame from Lab 1.1. The answer is the recommendation.</p></aside>
+  <aside class="notes"><p>Before each press, ask the room for the cluster's sentence. Press 1: the situation, something nobody in the room disputes. Press 2: the complication, what changed. Press 3: the question the reader now asks; it should match the decision in the frame from Lab 1.1. Press 4: the answer, which is the recommendation.</p></aside>
 </section>
 
 <section class="slide" id="the-headline" data-label="Headline" data-lo="LO2">
   <div class="kicker">The headline test</div>
-  <h2>A headline a reader could act on alone: the action and the one number</h2>
-  <div class="card c-teal"><p class="mb0">Send a text reminder before every outpatient appointment: in the pilot it cut missed appointments by 4.6 points, at about SAR 31 per extra visit.</p></div>
+  <h2>A reader should be able to act on the headline alone</h2>
+  <div class="card c-teal frag"><p class="mb0">Send a text reminder before every outpatient appointment: in the pilot it cut missed appointments by 4.6 points, at about SAR 31 per extra visit.</p></div>
   <ul class="bullets mt">
-    <li>25 words, under the 30-word limit of Lab 1.4</li>
-    <li>Every number in it is in the ledger</li>
+    <li class="frag" data-frag="b">25 words, under the 30-word limit of Lab 1.4</li>
+    <li class="frag" data-frag="b">Every number in it is in the <dfn data-term="number ledger|ledger">number ledger</dfn>, the list of approved figures with their sources</li>
   </ul>
-  <aside class="notes"><p>This is the reference headline from the Lab 1.4 solution. The lab checks length, that it carries a number with a unit, and that every number traces to the ledger. Ask what a reader who stops here would do: buy the platform. That is the test.</p></aside>
+  <aside class="notes"><p>Ask: beside the action, which number would you put in the headline? Press 1: the reference headline from the Lab 1.4 solution; it carries the effect and the cost against finance's test. A reader who stops here would buy the platform: that is the test. Press 2: the two checks. The lab checks the length, that the headline carries a number with a unit, and that every number traces to the ledger.</p></aside>
 </section>
 
 <section class="slide" id="three-points" data-label="Three points" data-lo="LO2">
   <div class="kicker">Group the reasons</div>
   <h2>Three points answer "why should I believe the headline?"</h2>
   <ol class="bullets">
-    <li><b>The problem is large and steady:</b> 5,901 missed slots in 2025 in six clinics <span class="muted">(F11, F04)</span></li>
-    <li><b>Reminders work and pay for themselves:</b> 4.6 points fewer misses, SAR 31 per extra visit against a SAR 60 ceiling <span class="muted">(F01, F02, F13)</span></li>
-    <li><b>Two risks have a plan:</b> a phone call for patients without a mobile, and a monthly check of the effect <span class="muted">(F05, F10)</span></li>
+    <li class="frag"><b>The problem is large and steady:</b> 5,901 missed slots in 2025 in six clinics <span class="muted">(F11, F04)</span></li>
+    <li class="frag"><b>Reminders work and pay for themselves:</b> 4.6 points fewer misses, SAR 31 per extra visit against a SAR 60 ceiling <span class="muted">(F01, F02, F13)</span></li>
+    <li class="frag"><b>Two risks have a plan:</b> a phone call for patients without a mobile, and a monthly check of the effect <span class="muted">(F05, F10)</span></li>
   </ol>
-  <aside class="notes"><p>Each point is itself a claim, and each groups findings. Notice that the third point is where uncomfortable findings live: they become a plan instead of a caveat at the end. The reference storyline is data/reference/storyline.json.</p></aside>
+  <p class="small mt frag">The headline and its three points are the <dfn>storyline</dfn>.</p>
+  <aside class="notes"><p>Each point is itself a claim, and each groups findings. Press 1: the problem. Press 2: the option works and pays. Now ask: where do the uncomfortable findings go, the fading effect and the patients without a mobile? Press 3: into a point of their own, as a plan instead of a caveat at the end. Press 4: the name. The reference storyline is data/reference/storyline.json.</p></aside>
 </section>
 
 <section class="slide" id="mece" data-label="Grouping" data-lo="LO2">
@@ -414,28 +439,28 @@
   <h2>Points that do not overlap and together leave nothing out</h2>
   <div class="cols cols-2">
     <ul class="bullets">
-      <li>No finding sits under two points</li>
-      <li>Every claim supports some point</li>
-      <li>No discarded finding comes back</li>
-      <li>Points ordered the way the decision maker will ask</li>
+      <li class="frag" data-frag="a">No finding sits under two points</li>
+      <li class="frag" data-frag="b">Every claim supports some point</li>
+      <li class="frag" data-frag="b">No discarded finding comes back</li>
+      <li class="frag" data-frag="c">Points ordered the way the decision maker will ask</li>
     </ul>
-    <div class="callout note"><b>The name for it.</b> Mutually exclusive, collectively exhaustive (MECE). Use the idea, not the jargon, with your readers.</div>
+    <div class="callout note frag" data-frag="d"><b>The name for it.</b> Mutually exclusive, collectively exhaustive (<dfn>MECE</dfn>). Use the idea, not the jargon, with your readers.</div>
   </div>
-  <aside class="notes"><p>These four rules are exactly the checks in Lab 1.4 step 3. Participants hit the first one most: F02 (cost) under both "it works" and "it pays". Ask them to choose.</p></aside>
+  <aside class="notes"><p>These four rules are exactly the checks in Lab 1.4 step 3. Press 1: no overlap; participants break this one most, with F02 (cost) under both "it works" and "it pays". Make them choose. Press 2: nothing left out, and nothing discarded comes back. Press 3: the order. Press 4: the name.</p></aside>
 </section>
 
 <section class="slide" id="peer-test" data-label="Peer test" data-lo="LO2">
   <div class="kicker">Testing a storyline</div>
   <h2>If a peer cannot repeat it after one reading, it is not finished</h2>
   <div class="flow">
-    <div class="step c-teal"><b>30 seconds</b>the peer reads the headline and points</div>
-    <div class="arrow">→</div>
-    <div class="step c-cyan"><b>Hide it</b>they say back what to do and why</div>
-    <div class="arrow">→</div>
-    <div class="step c-coral"><b>Compare</b>was the action kept? a number?</div>
+    <div class="step c-teal frag" data-frag="a"><b>30 seconds</b>the peer reads the headline and points</div>
+    <div class="arrow frag" data-frag="b">→</div>
+    <div class="step c-cyan frag" data-frag="b"><b>Hide it</b>they say back what to do and why</div>
+    <div class="arrow frag" data-frag="c">→</div>
+    <div class="step c-coral frag" data-frag="c"><b>Compare</b>was the action kept? a number?</div>
   </div>
-  <div class="callout tip mt"><b>Usual result.</b> The action survives; the numbers do not. Keep one number in the headline, rounded, with its unit.</div>
-  <aside class="notes"><p>Run it once in front of the room with a volunteer before the lab. The lab records what the peer said and checks that the action and a ledger number survived.</p></aside>
+  <div class="callout tip mt frag"><b>Usual result.</b> The action survives; the numbers do not. Keep one number in the headline, rounded, with its unit.</div>
+  <aside class="notes"><p>Press 1: read. Press 2: hide and repeat. Press 3: compare. Run it once in front of the room with a volunteer. Then ask what will usually survive one reading and what will be lost. Press 4: the usual result. The lab records what the peer said and checks that the action and a ledger number survived.</p></aside>
 </section>
 
 <section class="slide" id="tutor-feedback" data-label="Tutor" data-lo="LO2">
@@ -448,12 +473,12 @@
       <span class="seg c-purple">Never add a number that is not in the draft.</span>
     </div>
     <ul class="bullets small">
-      <li>Runs on a free hosted model when a key is set</li>
-      <li>Without one, a rule-based stand-in checks length, units and jargon, and says it is a stand-in</li>
-      <li>You decide what to change</li>
+      <li class="frag" data-frag="a">Runs on a free hosted model when a key is set</li>
+      <li class="frag" data-frag="a">Without one, a rule-based stand-in checks length, units and jargon, and says it is a stand-in</li>
+      <li class="frag" data-frag="b">You decide what to change</li>
     </ul>
   </div>
-  <aside class="notes"><p>This is the system prompt in health.py. Free models change every few weeks: the helper names a default and fallbacks, and TUTOR_MODEL overrides them. If the room's free model is busy, the stand-in answers so the lab never stops. Treat both as advice.</p></aside>
+  <aside class="notes"><p>Read the three lines of the prompt: a role, a limit, and a rule about numbers. This is the system prompt in health.py. Press 1: who answers. Press 2: who decides; treat both as advice. Free models change every few weeks: the helper names a default and fallbacks, and TUTOR_MODEL overrides them. If the room's free model is busy, the stand-in answers so the lab never stops.</p></aside>
 </section>
 
 <section class="slide" id="check-answer-first" data-lo="LO2">
@@ -476,15 +501,15 @@
   <aside class="notes"><p>The lab starts from the reference sort, so nobody depends on Lab 1.3. Common failures: a headline over 30 words, a number that is not in the ledger (often a rounded "5 points"), the same finding under two points. At minute 17, pair people for the peer test.</p></aside>
 </section>
 
-<section class="slide" id="wrap-up">
+<section class="slide" id="wrap-up" data-label="Wrap-up">
   <div class="kicker">Day 1 · wrap-up</div>
   <h2>Three things to keep</h2>
   <div class="cols cols-3">
-    <div class="card c-teal"><h4>Frame first</h4><p class="small mb0">Who decides, between which options, by which test, and what would change your mind.</p></div>
-    <div class="card c-coral"><h4>Sort with reasons</h4><p class="small mb0">Claims carry the recommendation; every discard has its reason written down.</p></div>
-    <div class="card c-purple"><h4>Answer first</h4><p class="small mb0">A headline a reader could act on alone, then three points they can repeat.</p></div>
+    <div class="card c-teal frag"><h4>Frame first</h4><p class="small mb0">Who decides, between which options, by which test, and what would change your mind.</p></div>
+    <div class="card c-coral frag"><h4>Sort with reasons</h4><p class="small mb0">Claims carry the recommendation; every discard has its reason written down.</p></div>
+    <div class="card c-purple frag"><h4>Answer first</h4><p class="small mb0">A headline a reader could act on alone, then three points they can repeat.</p></div>
   </div>
-  <aside class="notes"><p>Ask two or three people to read their headline aloud. Pick one that is not answer first and fix it with the room.</p></aside>
+  <aside class="notes"><p>Before each press, ask the room for the one thing they would keep from that part of the day. Press 1: Sessions 1 and 2. Press 2: Session 3. Press 3: Session 4. Then have two or three people read their headline aloud. Pick one that is not answer first and fix it with the room.</p></aside>
 </section>
 
 <section class="slide dark" id="next" data-label="Next">
