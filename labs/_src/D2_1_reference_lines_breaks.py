@@ -9,8 +9,8 @@
 # Day 2 · Session 1 (Titles, reference lines and breaks) · 25 min.
 #
 # The analysts left two exploratory charts. One is correct but leaves the reader to judge what "high" means. The
-# other is the cluster's monthly report, and it shows a jump in July that never happened to patients: the booking
-# system changed what it counts as missed. You give each chart a title that states the finding, the reference line
+# other is the cluster's monthly report, and it shows a jump in July that is only partly about patients: the
+# booking system changed what it counts as missed. You give each chart a title that states the finding, the reference line
 # the decision needs, and, where the definition changed, a break in the series with a label. You keep the before and
 # the after, with a note on each change.
 #
@@ -208,7 +208,7 @@ after_lead
 # - draws the two definitions as **separate segments** (no line from June to July),
 # - labels each segment with its definition, directly on the chart,
 # - marks July with a vertical rule labelled with what changed,
-# - has a title that says the jump is a change of definition, with the size of the change in the subtitle.
+# - has a title that says how much of the jump is a change of definition, with the points it adds in the subtitle.
 #
 # Hint: `detail="definition:N"` on the line draws one line per definition without adding a colour or a legend.
 
@@ -228,7 +228,7 @@ def report_chart(pub: pd.DataFrame) -> alt.LayerChart:
     note = alt.Chart(pd.DataFrame({"month_name": ["Jul"], "y": [4], "text": ["New booking system from July"]})
                      ).mark_text(align="left", dx=6, color=REF).encode(x=x, y="y:Q", text="text:N")
     return (line + seg_label + rule + note).properties(
-        title=alt.Title("The July jump is a new definition of missed, not more patients missing",
+        title=alt.Title("About half of the July jump is a new definition of missed",
                         subtitle=f"From July late cancellations count as missed: about {F['bridge_gap']} points more in "
                                  "the three months counted both ways. Six clinics, 2025"),
         width=420, height=240,
@@ -279,7 +279,7 @@ def change_notes() -> dict:
                  "the line labelled where it ends, so no legend", "axis titles in words"],
         "report": ["the line broken in July, where the definition of missed changed",
                    "each segment labelled with its definition", "a labelled rule at the month of the change",
-                   "title says the jump is a change of definition, not of patients", "the axis from zero"],
+                   "title says how much of the jump is a change of definition", "the axis from zero"],
     }
     # END SOLUTION
 

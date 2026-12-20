@@ -1,5 +1,16 @@
 # Changes
 
+## 2027.4.0 (2026-12-20)
+
+Corrections after a check of every figure and statement against the full run of the labs. No measured number, lab computation, data table, checkpoint key or practice-bank key changed.
+
+- Corrected: the title of the rebuilt monthly report (`series-break-after`, Lab 2.1) now says that about half of the July jump is a new definition of missed. It said that the jump was not more patients missing, but 2.0 of the 4.3 points are a rise on the old definition. The task, the solution and the change notes of Lab 2.1 say the same.
+- Corrected: two model answers in the solution of Lab 3.4. U2 says that most of the gain is refilled slots; U5 says that the case is a bet with a positive expected value and about a 1 in 5 chance of falling short.
+- Corrected: word counts. The reference memo has 571 words (`two-pages`, `not-the-memo-aloud`, the answer key, checkpoint 1 of Lab 3.3); the script in the solution of Lab 3.3 has 331 words, 2.9 minutes.
+- Corrected, trainer notes: `say-what-is-not-known` no longer says that its passage is in the reference script; `mix-shift-total` no longer says that the new booking rule opened appointments up to 60 days ahead, since bookings already ran to 75 days.
+- Corrected, capstone: the 3.0 minutes on rural re-routed routes is the change against unchanged rural routes (finding K02, the answer key, the notes of `what-the-panel-looks-for`).
+- Changed: one weak option in each of `check-series-break`, `check-reversal` and the practice question `uncertainty-restate-test`, so that only the key fits. Keys and positions unchanged.
+
 ## 2027.3.0 (2026-12-20)
 
 Pacing pass: each term is introduced where the course first needs it, and slides reveal their points in the order the trainer speaks them. No topic, dataset, measured number, lab code, checkpoint key or practice-bank key changed.

@@ -172,10 +172,10 @@ def unseen_log() -> list:
     # BEGIN SOLUTION
     return [
         {"challenge": "U1", "answer": "Yes at the pilot's effect, with less margin; not at the low end of the range", "evidence": True, "limit": True},
-        {"challenge": "U2", "answer": "The case rests on fewer misses, not on refilled slots", "evidence": True, "limit": True},
+        {"challenge": "U2", "answer": "It matters: most of the gain is refilled slots, so we monitor the refill rate (62% in the pilot)", "evidence": True, "limit": True},
         {"challenge": "U3", "answer": "We do not know; the pilot did not record language", "evidence": False, "limit": True},
         {"challenge": "U4", "answer": "Waiting costs about 5,901 missed appointments a year", "evidence": True, "limit": True},
-        {"challenge": "U5", "answer": "Not a coin flip: all of the range passes", "evidence": True, "limit": True},
+        {"challenge": "U5", "answer": "A bet with a positive expected value: about SAR 239,000 a year, with about a 1 in 5 chance of falling short; phase one limits the loss", "evidence": True, "limit": True},
     ]
     # END SOLUTION
 

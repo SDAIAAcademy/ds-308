@@ -180,7 +180,7 @@ except NotImplementedError:
 # %% [markdown]
 # ## Checkpoint
 #
-# 1. The memo has about 500 words and you have three minutes. Why not read the memo faster?
+# 1. The memo has about 570 words and you have three minutes. Why not read the memo faster?
 #    <details><summary>Answer</summary>A listener cannot go back. Spoken numbers must be fewer, rounder and
 #    repeated; signposts replace headings.</details>
 # 2. Why say "we do not know yet" out loud?

@@ -79,7 +79,7 @@ reference answers the safety-net cells load are in `labs/data/reference/`.
 ## Day 3
 
 - **Lab 3.1.** Reference sections: `reference/memo_sections.json` (the Session 1 draft, SAR 31 per
-  extra visit on missed appointments); the full reference memo, `data/reference_memo.md` (578 words,
+  extra visit on missed appointments); the full reference memo, `data/reference_memo.md` (571 words,
   every number in the ledger), is the memo after the Lab 3.2 revision. The checks: the
   recommendation leads with the action and fits 90 words; three evidence points each name a
   finding; every number traces to the ledger.
@@ -92,7 +92,7 @@ reference answers the safety-net cells load are in `labs/data/reference/`.
   normal draws (seed 4) fall below the break-even (the ledger's 22% is the exact normal
   probability). On missed appointments the same chance is about 2%. Stretch: at 90% refilled, 4.2
   points and SAR 34. The revised lines are in `reference/value_objective.json`.
-- **Lab 3.3.** Reference script 321 words: 2.8 minutes at 116 words a minute (a 58-word paragraph
+- **Lab 3.3.** The solution's script has 331 words: 2.9 minutes at 116 words a minute (a 58-word paragraph
   read in 30 seconds). The answer and a number fall in the first 30 seconds.
 - **Lab 3.4.** Practice types are in `reference/challenge_types.json`; C5 (emergency admissions)
   cannot be answered from the evidence. The five unseen challenges and what a strong answer holds
@@ -105,7 +105,7 @@ Data in `labs/capstone/data/`, from the same generator (seed 570). Planted:
 | Finding | What it is | Where it belongs |
 |---|---|---|
 | K01 | Re-routed rides changed by -7.8 minutes against unchanged routes (interval -9.3 to -6.4) | The main claim |
-| K02, K03 | Rural re-routed routes: only -3.0 minutes, and students riding over 60 minutes rose from 53 to 61 | Who could be harmed; the directorate's rule on the longest ride |
+| K02, K03 | Rural re-routed routes: only -3.0 minutes against unchanged rural routes, and students riding over 60 minutes rose from 53 to 61 | Who could be harmed; the directorate's rule on the longest ride |
 | K04 | On-time arrival up 5.1 points | Supporting claim |
 | K05, K06 | SAR 372,150 saved over the term on 36 routes, against a SAR 210,000 licence a term | The finance test; scaling to 110 routes is an assumption to state |
 | K07 | Driver aged over 50, 11 minutes: one of eight groups compared | Discard: picked after the fact |

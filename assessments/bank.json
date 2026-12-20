@@ -532,7 +532,7 @@
       "options": [
         "The paragraph works: the main number came through intact",
         "The reader was not paying attention during the test",
-        "Add the confidence interval in brackets after the number",
+        "Add the words 'confidence interval' in brackets after the number",
         "The range did not come through: put it in the same sentence"
       ],
       "correct": [
