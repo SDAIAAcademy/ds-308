@@ -13,7 +13,7 @@
 # one-page decision frame: who decides, what the options are, by which criteria, and what evidence would change the
 # choice. A peer reviews it.
 #
-# **AI policy: AI-off.** Do this lab without an assistant. The supervised rewrite of the assessment is AI-off too.
+# **AI policy: AI-off.** Do this lab without an assistant.
 #
 # **Reference state.** `data/request.md` (the request), `data/appointments_2025.csv` (30,000 appointments of 2025),
 # `data/stakeholders.json`, `data/costs.json`. Nothing from another lab.

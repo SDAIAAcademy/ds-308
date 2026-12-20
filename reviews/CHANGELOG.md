@@ -1,5 +1,14 @@
 # Changes
 
+## 2027.5.0 (2026-12-20)
+
+The course now promises only what it holds.
+
+- Assessment: the supervised rewrite is no longer promised, because the course holds no findings list or marking guide for it. Its 20% is shared between the other two parts: the decision memo counts for 45% and the live briefing with its questions for 55%. Passing stays at 70% overall and at least 60% on the live briefing. Changed in the README, on `agenda`, `rubric` (notes) and `course-result` (capstone day), and in the notes of day 3.
+- Capstone day: the 45 minutes of the rewrite go to the briefings and the panel's review.
+- AI policy: AI stays off in Lab 1.1, and the briefing and its answers stay unaided.
+- No slide id, checkpoint key, outcome, practice question, data file or lab code changed.
+
 ## 2027.4.0 (2026-12-20)
 
 Corrections after a check of every figure and statement against the full run of the labs. No measured number, lab computation, data table, checkpoint key or practice-bank key changed.

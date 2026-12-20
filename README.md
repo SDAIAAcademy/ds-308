@@ -54,7 +54,7 @@ Day 1, and choosing a completed analysis of the participant's own to bring; the 
 The tracked follow-up task is to brief one real decision at work with a two-page memo and its number ledger,
 and to share it with the trainer.
 
-**AI policy.** AI-off for the first framing lab and for the supervised rewrite. AI-tutor for feedback on drafts in
+**AI policy.** AI-off for the first framing lab (Lab 1.1). AI-tutor for feedback on drafts in
 the other labs: a free hosted model when a key is set, a rule-based stand-in otherwise. AI-full for polishing the
 capstone memo, provided every number is traced to the ledger. The briefing and its answers are unaided.
 
@@ -89,7 +89,7 @@ A two-page decision memo and a ten-minute live briefing on a second synthetic ca
 
 **Submission:** a link to a public GitHub repository holding the two-page memo, the source charts, the number ledger and the memo's drafting history. The capstone is individual: each participant writes a memo and gives the briefing; the briefing and its answers are unaided. Data and the request are in `labs/capstone/`.
 
-**Assessment.** A supervised rewrite without AI assistance (a findings list turned into a one-page answer-first summary in 45 minutes, 20%), the decision memo on a published rubric (35%) and the live briefing and questions scored by two assessors (45%). Passing: 70% overall and at least 60% on the live briefing.
+**Assessment.** The decision memo on a published rubric (45%) and the live briefing and questions scored by two assessors (55%). Passing: 70% overall and at least 60% on the live briefing.
 
 ## Prerequisites
 
