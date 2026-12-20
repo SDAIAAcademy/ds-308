@@ -1,7 +1,7 @@
 ---
 course: "Data Storytelling and Decision Briefings"
 code: "DS-308"
-version: "2027.2.0"
+version: "2027.3.0"
 scope: "course"
 language: "en"
 view: "trainee"
@@ -48,6 +48,10 @@ Data Science Track · 3 teaching days + capstone day · 4 sessions · 4 labs · 
 - **Session 3 · From findings to claims**: Sort findings into claims that carry the recommendation, context and discards, and see where selective reporting starts
 - **Session 4 · Answer first**: Lead with the answer, then group the reasons under three points a reader can repeat
 
+#### [day1#course-map] The course at a glance
+
+*Data Storytelling and Decision Briefings*
+
 ### Session 1: Analyses serve decisions
 
 #### [day1#s1] Analyses serve decisions
@@ -60,59 +64,72 @@ Data Science Track · 3 teaching days + capstone day · 4 sessions · 4 labs · 
 
 Course map: Day 1 of 3, session 1 of 4
 
+#### [day1#course-assumes] What this course assumes you know
+
+*Refresher*
+
+- In a randomised pilot, chance decides who gets the new service. Those who do not are the control arm.
+- The effect is the gap between the two groups. A gap between two percentages is counted in percentage points, or points.
+- A 95% interval (confidence interval, CI) is the range of true effects that fit the data.
+- A result is statistically significant when chance alone would rarely produce it; its interval then excludes zero.
+
+More depth: DS-201.
+
 #### [day1#the-case] An analysis is finished; a decision is three weeks away
 
 *A regional public health cluster*
 
 - **The problem:** missed outpatient appointments in six clinics
 - **The pilot:** 12 weeks, 5,012 appointments randomised to a text reminder or none
-- **The analysts** left fourteen findings, three exploratory charts and a number ledger
+- **The analysts** left fourteen findings, three charts and a list of approved numbers
 - **The ask:** two pages and ten minutes on the executive committee's agenda
 
 - **The people.** The chief executive decides. The operations director runs outpatient operations, the finance director holds the budget, the patient experience lead speaks for patients. The analyst is you, for three days.
 
-#### [day1#request-is-not-decision] "Did the pilot work?" asks about the past; the decision is about next year
+#### [day1#request-is-not-decision] What must the chief executive decide?
 
 *Read the request twice*
 
 - **What was asked.** "Did the pilot work? I need something I can decide on, not the whole analysis. Two pages at most, and ten minutes on the agenda."
 - **What must be decided.** Should the cluster buy the text-reminder platform for every outpatient clinic this year?
 
-> **What goes wrong.** Answering the literal question: "yes, it worked" leaves the chief executive to do the deciding alone.
+> **What goes wrong.** Answering the literal question, which is about the past: "yes, it worked" leaves the chief executive to do the deciding alone.
 
-#### [day1#four-parts-of-a-frame] Four parts turn a request into a decision someone can make
+#### [day1#four-parts-of-a-frame] A decision frame is one page that turns a request into a choice someone can make
 
-*A decision frame*
+*From request to decision*
 
 - **Who decides.** One person or one committee, named
-- **Options.** Three or more, and "do nothing" is one
-- **Criteria.** The tests each option is judged by, each measurable
+- **Options.** At least three courses of action
+- **Criteria.** The tests each option is judged by
 - **What would change it.** The result that would make you recommend another option
 
-The frame fits on one page. A reviewer accepts it when they can say who decides, between what, and by which test.
+A reviewer accepts it when they can say who decides, between what, and by which test.
 
-#### [day1#do-nothing-is-an-option] "Do nothing" stays on the list: every other option is measured against it
+#### [day1#do-nothing-is-an-option] Which option is missing from this list?
 
-*The baseline option*
+*The options at the cluster*
 
 | Option | What it costs or risks |
 | --- | --- |
 | Roll out reminders to every clinic, in two phases | Platform fee and messages; patients without a mobile |
 | Remind only appointments booked over 30 days ahead | Same fee, fewer messages, misses some |
 | Extend the pilot for another 12 weeks | Three more months of misses while waiting |
-| Do nothing: keep the current process | The missed slots continue |
+| **Do nothing: keep the current process** | The missed slots continue |
 
-#### [day1#size-the-problem] One appointment in five is missed: 5,901 slots in a year
+"Do nothing" stays on the list: every other option is measured against it.
 
-*Lab 1.1, recomputed from the 2025 appointments*
+#### [day1#size-the-problem] How many appointments were missed in 2025?
+
+*The size of the problem*
 
 - **30,000** appointments in six clinics, 2025
 - **5,901** missed (no-show)
-- **19.7%** miss rate
+- **19.7%** miss rate: about one in five
 
 Booked under 7 days ahead: 11.4% missed. Booked over 30 days ahead: 27.4% missed.
 
-#### [day1#criteria-are-measurable] A criterion is a test with a threshold, owned by someone in the room
+#### [day1#criteria-are-measurable] What do these criteria still need before they can judge an option?
 
 *Criteria*
 
@@ -122,7 +139,7 @@ Booked under 7 days ahead: 11.4% missed. Booked over 30 days ahead: 27.4% missed
 | Fall in the miss rate | Operations | at least 2 points |
 | No group of patients worse served | Patient experience | yes or no |
 
-> **Test.** If you cannot say what number would fail it, it is a wish, not a criterion.
+> **Test.** If you cannot say what result would fail it, it is a wish, not a criterion.
 
 #### [day1#what-would-change-the-choice] Write down the result that would make you recommend something else
 
@@ -136,7 +153,7 @@ Booked under 7 days ahead: 11.4% missed. Booked over 30 days ahead: 27.4% missed
 
 #### [day1#framing-is-ai-off] Framing is judgement: the first lab is done without an assistant
 
-*AI policy for this lab*
+*AI policy in the labs*
 
 - **AI-off.** Lab 1.1 and the supervised rewrite of the assessment
 - **AI-tutor.** Feedback on your drafts in the other labs; you write, it comments
@@ -180,7 +197,7 @@ Recompute the size of the problem from the 2025 appointments and write a one-pag
 
 Course map: Day 1 of 3, session 2 of 4
 
-#### [day1#four-readers] Each reader arrives knowing something different and fearing something different
+#### [day1#four-readers] Each reader arrives knowing something different and needing something different
 
 *One decision, four readers*
 
@@ -191,9 +208,9 @@ Course map: Day 1 of 3, session 2 of 4
 | Finance director | The budget and the SAR 60 ceiling | Cost per extra visit, and how sure we are |
 | Patient experience lead | Complaints from older patients | Assurance nobody is left worse off |
 
-#### [day1#know-need-challenge] Three questions per reader: what they know, what they need, what they will challenge
+#### [day1#know-need-challenge] A stakeholder map answers three questions about each reader
 
-*A stakeholder map*
+*Preparing for the readers*
 
 1. **Knows** sets what you can skip and what you must explain
 2. **Needs** sets what the memo must contain for them
@@ -203,17 +220,17 @@ Course map: Day 1 of 3, session 2 of 4
 
 #### [day1#challenge-needs-a-number] Every challenge you can predict deserves a number you have already checked
 
-*Lab 1.2, computed from the pilot*
+*Before the meeting*
 
 | Challenge | Who | The number that answers it |
 | --- | --- | --- |
-| Will the effect last after the first months? | The finance director | 6.2, 5.7, 1.9 points in weeks 1-4, 5-8, 9-12 |
 | What happens to slots freed at short notice? | The operations director | 62% of slots cancelled ahead were refilled |
 | What about patients without a mobile? | The patient experience lead | They missed 24.0% of appointments in 2025 |
+| Will the effect last after the first months? | The finance director | The effect in each four-week block of the pilot |
 
-#### [day1#effect-by-block] The effect was smaller in the last four weeks of the pilot
+#### [day1#effect-by-block] Did the effect last for all twelve weeks?
 
-*The finance director's question, answered honestly*
+*The effect over time*
 
 | Item | Value |
 | --- | --- |
@@ -221,9 +238,11 @@ Course map: Day 1 of 3, session 2 of 4
 | Weeks 5-8 | 5.7 points |
 | Weeks 9-12 | 1.9 points |
 
-Fewer missed appointments with a reminder than without, per four-week block (Lab 1.2).
+Fewer missed appointments with a reminder than without, per four-week block.
 
-#### [day1#order-for-the-decider] Order the briefing around the decision maker, then the test that can stop it
+The effect was smaller in the last four weeks. Say so before someone asks.
+
+#### [day1#order-for-the-decider] The chief executive comes first. Whose question comes second?
 
 *Ordering a briefing*
 
@@ -232,22 +251,24 @@ Fewer missed appointments with a reminder than without, per four-week block (Lab
 3. **The patient experience lead:** the risk to patients, and what protects them
 4. **The operations director:** how it is delivered
 
-> **What goes wrong.** Ordering by who is most enthusiastic. The operations director wants it most; his question matters least to whether it happens.
+> **Rule.** The decision maker, then the test that can stop it. Not the most enthusiastic reader: the operations director wants it most, and that matters least to whether it happens.
 
-#### [day1#curse-of-knowledge] You know the analysis too well to see what a reader does not know
+#### [day1#curse-of-knowledge] Which of the four readers could repeat the analyst's sentence?
 
-*The analyst's blind spot*
+*Writing for a reader*
 
-- **The analyst writes.** "The ITT effect was 4.6 pp (95% CI 2.5 to 6.6), significant at p < 0.001."
+- **The analyst writes.** "The effect was 4.6 percentage points (95% CI 2.5 to 6.6), statistically significant."
 - **The chief executive needs.** "With a reminder, about 5 fewer appointments in every 100 were missed; the true figure could be as low as 3 or as high as 7."
 
-#### [day1#phone-numbers-are-personal-data] Using patients' phone numbers for reminders is a new use of personal data
+You know the analysis too well to see what a reader does not know.
+
+#### [day1#phone-numbers-are-personal-data] May the cluster text reminders to the phone numbers it already holds?
 
 *The patient experience lead's other worry*
 
-- A phone number collected to reach a patient is personal data under the **Personal Data Protection Law**
+- A phone number is personal data: it can identify a person, so the **Personal Data Protection Law** covers it
 - The law ties processing to the purpose the data was collected for, with listed exceptions such as the person's consent
-- That question belongs to the data protection officer; the memo names it and who answers it
+- The question belongs to the data protection officer; the memo names it and who answers it
 
 > **For the frame.** This is a criterion with a yes or no: is the use approved?
 
@@ -289,13 +310,13 @@ Map the chief executive, operations, finance and patient experience by what they
 
 Course map: Day 1 of 3, session 3 of 4
 
-#### [day1#finding-claim-recommendation] A finding is what the data shows; a claim is why it matters; a recommendation is what to do
+#### [day1#finding-claim-recommendation] Three sentences from one analysis. What job does each one do?
 
-*Three words analysts mix up*
+*What analysts mix up*
 
-- **Finding.** Misses fell from 18.6% to 14.0% with a reminder (F01).
-- **Claim.** Reminders work: a randomised test of the option on the table.
-- **Recommendation.** Send a reminder before every outpatient appointment.
+- Misses fell from 18.6% to 14.0% with a reminder (F01). **Finding:** what the data shows.
+- Reminders work: a randomised test of the option on the table. **Claim:** why the finding matters to the decision.
+- Send a reminder before every outpatient appointment. **Recommendation:** what to do.
 
 #### [day1#three-buckets] Every finding goes into one of three buckets, with a reason
 
@@ -303,22 +324,22 @@ Course map: Day 1 of 3, session 3 of 4
 
 - **Claim.** Carries the recommendation. Sound, relevant, on the decision.
 - **Context.** True and useful, but too weak or too narrow to carry weight.
-- **Discard.** Off the decision, unsound, or unsafe to publish. Kept in a list with its reason.
+- **Discard.** Must not reach the memo. Kept in a list, each with its reason.
 
 The reference sort: 5 claims, 4 context, 5 discards.
 
-#### [day1#relevance-test] True is not enough: a finding must bear on this decision
+#### [day1#relevance-test] Where do these two findings go?
 
-*The first test*
+*Sorting*
 
-- **F08 · lobby wait.** The average wait in the clinic lobby was 34 minutes. True, important, and about another decision.
-- **F14 · a prediction model.** An intern's model predicts who will miss (area under the curve 0.71). Not tested, not one of the options.
+- **F08 · lobby wait.** The average wait in the clinic lobby was 34 minutes. **Discard:** true, important, and about another decision.
+- **F14 · a prediction model.** An intern's model predicts who will miss an appointment. **Discard:** not tested, and not one of the options.
 
-> **Ask:** if this finding were the opposite, would the recommendation change? If not, it is not a claim.
+> **True is not enough.** If this finding were the opposite, would the recommendation change? If not, it is not a claim.
 
-#### [day1#fished-weekday] The "best weekday" is the best of seven, picked after the fact
+#### [day1#fished-weekday] Reminders sent on a Thursday cut misses by 5.9 points. Send them all on Thursday?
 
-*Lab 1.3 · trap 1*
+*Finding F06*
 
 | Item | Value |
 | --- | --- |
@@ -330,41 +351,49 @@ The reference sort: 5 claims, 4 context, 5 discards.
 | Sunday | 5.5 |
 | Thursday | 5.9 |
 
-Points fewer missed than the control arm, by the weekday the reminder was sent (Lab 1.3). About 320 to 370 appointments each.
+Points fewer missed than the control arm, by the weekday of the reminder. About 320 to 370 appointments each.
 
-#### [day1#self-selection] People who replied "confirm" missed 3.0%: they were coming anyway
+**Picked after the fact.** The pilot planned no weekday comparison, and one of seven always comes first. Chance alone gives a spread like this.
 
-*Lab 1.3 · trap 2*
+#### [day1#self-selection] Why did patients who replied "confirm" miss so few appointments?
 
-- **3.0%** missed among repliers (F07)
+*Finding F07*
+
+- **3.0%** missed among repliers
 - **18.6%** missed in the control arm
 
-> **Self-selection.** Replying is a choice the patient makes. The randomised comparison is reminder against no reminder, never repliers against everyone else.
+> **They were coming anyway.** Replying is a choice the patient makes, so repliers differ from the rest: self-selection.
 
-#### [day1#small-cells] "2 of 7 in district D-08" is too small to mean anything, and small enough to identify someone
+> **The fair comparison.** Reminder against no reminder, never repliers against everyone else.
 
-*Trap 3*
+#### [day1#small-cells] "In district D-08, 2 of 7 appointments were missed." Two reasons to leave it out?
 
-- **Statistically:** seven appointments say nothing about a village
-- **Privately:** in a small place, a count that small can point to a person
-- Suppress small cells in anything that leaves the analysis team, under the data classification rules
+*Finding F09*
 
-#### [day1#misleading-emphasis] Every number can be true and the story still mislead
+- **It means nothing:** seven appointments are too few to judge a district
+- **It can point to a person:** D-08 is a small village, where such a count may identify a patient
+- A count of so few people is a small cell: suppress it in anything that leaves the analysis team, under the data classification rules
 
-*Selective reporting*
+#### [day1#misleading-emphasis] Every number here is true. What does each first version leave out?
 
-| Choice | Misleading version | Honest version |
+*Emphasis*
+
+| Choice | First version | Honest version |
 | --- | --- | --- |
-| Which weeks | "6.2 points fewer misses" (weeks 1-4) | 4.6 points over 12 weeks, smaller at the end |
-| Which clinics | "Every clinic benefited" | Five of six; Dermatology 0.3, interval -8.1 to 8.8 |
+| Which weeks | "6.2 points fewer misses" | 4.6 points over 12 weeks, smaller at the end |
+| Which clinics | "Every clinic benefited" | Five of six by 3 points or more; Dermatology 0.3, interval -8.1 to 8.8 |
 | Which unit | "A 25% reduction" | 4.6 points, from 18.6% to 14.0% |
 
-#### [day1#context-is-not-discard] Context findings stay in the memo, with their weakness stated
+> **Selective reporting** is choosing the true numbers that flatter the story.
 
-*The middle bucket*
+#### [day1#context-is-not-discard] Two more findings: which bucket?
 
-- **F03 · Dermatology.** 0.3 points on 301 appointments, a wide interval. Say it; do not build an exclusion on it.
-- **F12 · the survey.** 81% want reminders, but only 9% answered. Mention at most; never as evidence of effect.
+*Sorting*
+
+- **F03 · Dermatology.** 0.3 points on 301 appointments, a wide interval. **Context:** say it; do not build an exclusion on it.
+- **F12 · the survey.** 81% want reminders, but only 9% answered. **Context at most:** never as evidence of effect.
+
+Context stays, with its weakness stated. A discard is off the decision, unsound, or unsafe to publish.
 
 #### [day1#check-findings] What do you do with the repliers' 3.0%?
 
@@ -404,9 +433,9 @@ Sort the analysts' fourteen findings into claims, context and discards with a re
 
 Course map: Day 1 of 3, session 4 of 4
 
-#### [day1#two-orders] An analysis ends with the answer; a briefing starts with it
+#### [day1#two-orders] An analysis ends with the answer; a briefing is answer first
 
-*Answer first*
+*The order of a briefing*
 
 1. **How you found it** data, methods, results
 2. **The answer** on the last page
@@ -416,7 +445,7 @@ Course map: Day 1 of 3, session 4 of 4
 
 #### [day1#scqa] Four sentences take the reader from what they accept to what you recommend
 
-*Situation, complication, question, answer*
+*Situation, complication, question, answer (SCQA)*
 
 | Part | At the cluster |
 | --- | --- |
@@ -425,14 +454,14 @@ Course map: Day 1 of 3, session 4 of 4
 | Question | Should the cluster send text reminders for every outpatient appointment? |
 | Answer | Yes: roll them out in two phases, with a phone call for patients without a mobile. |
 
-#### [day1#the-headline] A headline a reader could act on alone: the action and the one number
+#### [day1#the-headline] A reader should be able to act on the headline alone
 
 *The headline test*
 
 - Send a text reminder before every outpatient appointment: in the pilot it cut missed appointments by 4.6 points, at about SAR 31 per extra visit.
 
 - 25 words, under the 30-word limit of Lab 1.4
-- Every number in it is in the ledger
+- Every number in it is in the number ledger, the list of approved figures with their sources
 
 #### [day1#three-points] Three points answer "why should I believe the headline?"
 
@@ -441,6 +470,8 @@ Course map: Day 1 of 3, session 4 of 4
 1. **The problem is large and steady:** 5,901 missed slots in 2025 in six clinics (F11, F04)
 2. **Reminders work and pay for themselves:** 4.6 points fewer misses, SAR 31 per extra visit against a SAR 60 ceiling (F01, F02, F13)
 3. **Two risks have a plan:** a phone call for patients without a mobile, and a monthly check of the effect (F05, F10)
+
+The headline and its three points are the storyline.
 
 #### [day1#mece] Points that do not overlap and together leave nothing out
 
@@ -572,15 +603,19 @@ Course map: Day 2 of 3, session 1 of 4
 
 > **What goes wrong.** Pasting the exploratory chart into the memo because it is correct. Correct is not the same as clear.
 
-#### [day2#recap-marks-encodings] You chose and built the chart in DS-203; here it has to carry a decision
+#### [day2#recap-marks-encodings] A correct chart needs up to three additions before it can carry a decision
 
-*Recall from DS-203*
+*From correct to ready*
 
-- Chart type, order, baseline and colour are DS-203 choices: Lab 2.1 gives you those parts ready made
-- This session adds what a decision maker needs on top: a **title that states the finding**, a **reference line** the decision uses, and a **labelled break** where the measure changed
-- The labs use Vega-Altair; ggplot2 or a business intelligence tool work the same way
+> **Recap.** Building a chart means choosing its type, order, zero line and colours. Lab 2.1 gives you those ready made.
 
-#### [day2#lead-chart-before] The analysts' lead-time chart is correct, and still leaves the reader two questions
+- A **title** that states the finding
+- A **line** at the value the decision compares against
+- A **gap** in the series where the measure itself changed
+
+The labs use Vega-Altair; ggplot2 or a business intelligence tool work the same way.
+
+#### [day2#lead-chart-before] This chart is correct. Which of the three additions does it need?
 
 *The analysts' chart*
 
@@ -593,12 +628,11 @@ Figure: Bar chart titled no_show_rate by lead_band: four bars, each a different 
 
 *The single biggest change*
 
-| Before: names variables | After: states the finding |
-| --- | --- |
-| `no_show_rate by lead_band` | Appointments booked over 30 days ahead were missed 27.4% of the time, well above the 19.7% average |
-| `missed_rate by month` | The July jump is a new definition of missed, not more patients missing |
+- **Before: names variables.** `no_show_rate by lead_band`
+- **After: states the finding.** Appointments booked over 30 days ahead were missed 27.4% of the time, well above the 19.7% average
 
-The subtitle says what is measured: the comparison, the population, the year. Compute first, then title: a title that states what the chart does not show is contradicted in front of the committee.
+- The subtitle says what is measured: the comparison, the population, the year
+- Compute first, then title: the committee will check the title against the chart
 
 #### [day2#reference-lines] A reference line puts on the chart the value the decision compares against
 
@@ -607,8 +641,8 @@ The subtitle says what is measured: the comparison, the population, the year. Co
 | Kind | In this case | What it lets the reader say |
 | --- | --- | --- |
 | Average or baseline | The cluster's 2025 rate, 19.7% | Which groups are above normal |
-| Target or threshold | Finance's SAR 60 ceiling; the 2.4-point break-even | Whether the option passes |
-| Event | The month the booking system changed | Why the series moves there |
+| Target or threshold | Finance's SAR 60 ceiling | Whether the option passes |
+| Event | The week the reminders start | Why the series moves there |
 
 - Thin and dashed, in grey: it is context, not data
 - Labelled on the chart with what it is and its value, never in a legend
@@ -616,18 +650,18 @@ The subtitle says what is measured: the comparison, the population, the year. Co
 
 #### [day2#lead-chart-after] Same bars: a finding title and the average the reader compares against
 
-*Lab 2.1, the lead-time chart*
+*The booking chart, rebuilt*
 
 Figure: Bar chart titled: appointments booked over 30 days ahead were missed 27.4% of the time, well above the 19.7% average. Grey bars in order of days with a dashed line at 19.7% labelled 2025 average
 
-#### [day2#series-break-before] The monthly report says missed appointments jumped in July
+#### [day2#series-break-before] What will the committee conclude from this report?
 
 *The cluster's monthly report*
 
 Figure: Line chart titled missed_rate by month: one joined line from January to December 2025 that jumps from 20.0% in June to 24.3% in July, on an axis that starts near 18%
 
 - 20.0% in June, 24.3% in July: a rise of 4.3 points
-- One line, so it reads as one measure
+- One joined line, so it reads as one measure: more patients are missing appointments
 - Nothing on the chart says what happened in July
 
 #### [day2#series-break-why] From July the booking system counts a late cancellation as missed
@@ -642,9 +676,9 @@ Figure: Line chart titled missed_rate by month: one joined line from January to 
 
 Three months were counted both ways while the systems overlapped: the new definition adds 2.3 to 2.7 points, about 2.5. In July it is 2.3 of the 4.3 points; on the old definition, July rose 2.0 points from June.
 
-#### [day2#series-break-after] Break the line where the measure changed, and label the break
+#### [day2#series-break-after] A series break is a labelled gap in the line where the measure changed
 
-*Lab 2.1, the report rebuilt*
+*The report, rebuilt*
 
 Figure: Line chart titled: the July jump is a new definition of missed, not more patients missing. Two separate segments, January to June labelled no-shows only and July to December labelled no-shows and late cancellations, with a dashed rule at July labelled new booking system
 
@@ -695,9 +729,9 @@ Course map: Day 2 of 3, session 2 of 4
 - At most 20 words, with a number: it becomes the title
 - Everything else on the chart either supports that sentence or goes
 
-#### [day2#pilot-by-block] The gap between the arms was 6.2, 5.7 and then 1.9 points
+#### [day2#pilot-by-block] Why did the gap narrow: which of the two arms moved?
 
-*Lab 2.2, computed from the pilot*
+*The pilot in numbers*
 
 | Block | No reminder | With a reminder | Gap |
 | --- | --- | --- | --- |
@@ -705,26 +739,28 @@ Course map: Day 2 of 3, session 2 of 4
 | Weeks 5-8 | 19.1% | 13.4% | 5.7 |
 | Weeks 9-12 | 17.9% | 16.0% | 1.9 |
 
-#### [day2#direct-labels] Label the lines where they end, and drop the legend
+Both moved: with a reminder 2.6 points up, without one 1.2 points down.
 
-*Legends make readers look away*
+#### [day2#direct-labels] A direct label names each line where it ends, so the legend can go
+
+*Labels*
 
 1. **With a legend** eye on the line, then the legend, then back to the line
 2. **Direct labels** the name and the last value sit at the end of each line
 
 > **Bonus.** Direct labels do not depend on telling colours apart.
 
-#### [day2#one-colour] The reminder line in colour, the comparison in grey
+#### [day2#one-colour] Three roles on the chart, three treatments
 
 *Colour is emphasis*
 
-- **The subject.** The line the message is about: a strong colour, thicker
-- **The comparison.** Grey: present, readable, quiet
-- **The annotation.** One accent, at the point that matters
+- **The subject.** The reminder line, the one the message is about: a strong colour, thicker
+- **The comparison.** The line without a reminder, in grey: present, readable, quiet
+- **The annotation.** A short note on the chart: one accent, at the point that matters
 
 #### [day2#pilot-chart-annotated] One annotation, at the moment the message is about
 
-*Lab 2.2, the English version*
+*The pilot chart in English*
 
 Figure: Line chart of missed appointments by four-week block: the reminder line in blue at 12.5%, 13.4% and 16.0%, the no-reminder line in grey at 18.7%, 19.1% and 17.9%, labelled at their ends, with one note at weeks 9 to 12: gap 1.9 points, check monthly after rollout
 
@@ -741,7 +777,7 @@ Figure: Line chart of missed appointments by four-week block: the reminder line 
 
 #### [day2#pilot-chart-arabic] The same chart for an Arabic reader, with the same numbers
 
-*Lab 2.2, the Arabic version*
+*The pilot chart in Arabic*
 
 Figure: The same line chart with Arabic title, labels and annotation, the title aligned to the right, and the same values in Western digits: 12.5%, 13.4%, 16.0% with a reminder and 18.7%, 19.1%, 17.9% without
 
@@ -784,7 +820,7 @@ Annotate the pilot chart for one message, with direct labels and one annotation,
 
 Course map: Day 2 of 3, session 3 of 4
 
-#### [day2#interval-answers-how-sure] 4.6 points fewer misses, and the interval says how sure: 2.5 to 6.6
+#### [day2#interval-answers-how-sure] The pilot found 4.6 points fewer misses. Could the true effect be 3? Could it be 1?
 
 *What the analysis gives you*
 
@@ -792,30 +828,36 @@ Course map: Day 2 of 3, session 3 of 4
 - **14.0%** missed with a reminder
 - **2.5 to 6.6** points fewer, 95% interval
 
-#### [day2#two-methods-agree] A bootstrap gives the same range: the method is not the message
+An effect of 3 points fits the data; 1 point does not.
+
+#### [day2#two-methods-agree] Does a second method give the same range?
 
 *Where the interval comes from*
 
+> **Recap.** A bootstrap draws new samples from the data itself, with replacement, many times, and keeps the middle 95% of the results.
+
 | Method | Interval, points |
 | --- | --- |
-| Normal approximation | 2.5 to 6.6 |
+| Formula (normal approximation) | 2.5 to 6.6 |
 | Bootstrap, 4,000 resamples | 2.6 to 6.5 |
 
-Resampling each arm with replacement, the middle 95% of the differences (DS-201).
+The method is not the message.
 
-#### [day2#natural-frequencies] Say it as people out of a group: about 5 fewer missed in every 100
+#### [day2#natural-frequencies] How would you say this result without a percentage?
 
-*Natural frequencies*
+*For a reader who is not an analyst*
+
+18.6% missed without a reminder, 14.0% with one; 4.6 points fewer (2.5 to 6.6).
 
 - **19 in 100** missed without a reminder
 - **14 in 100** missed with a reminder
-- **3 to 7** fewer in every 100, the range
+- **3 to 7** fewer in every 100, the range around 5
 
-Per 1,000 appointments: 186 and 140 missed, 46 fewer (between 25 and 66).
+A count of cases out of a stated group is a natural frequency. Per 1,000 appointments: 186 and 140 missed, 46 fewer (between 25 and 66).
 
-#### [day2#verbal-probability] "Likely" meant anything from 40% to 90% to the same 46 readers
+#### [day2#verbal-probability] What percentage does "likely" mean to you?
 
-*Words readers misread*
+*Words for chance*
 
 | Phrase | Median answer | Middle 80% of answers |
 | --- | --- | --- |
@@ -825,18 +867,20 @@ Per 1,000 appointments: 186 and 140 missed, 46 fewer (between 25 and 66).
 | We doubt | 25% | 9% to 43% |
 | Unlikely | 20% | 9% to 35% |
 
+The full range for "likely", from 46 readers: 40% to 90%. Give the number, not the word.
+
 #### [day2#absolute-before-relative] "A 25% reduction" and "4.6 points fewer" are the same result; lead with the one people can picture
 
-*Absolute and relative*
+*Two ways to state one change*
 
-- **Relative.** 25% fewer missed appointments. Sounds large; hides that the start was 18.6%.
-- **Absolute.** From about 19 to about 14 in every 100. The reader sees the start and the end.
+- **Relative.** The fall as a share of the start: 25% fewer missed. Sounds large; hides that the start was 18.6%.
+- **Absolute.** The fall itself: from about 19 to about 14 in every 100. The reader sees the start and the end.
 
 > **Rule.** Absolute first, in natural frequencies. Add the relative figure only if someone asks for it.
 
 #### [day2#the-paragraph] 58 words a chief executive can restate after one reading
 
-*Lab 2.3, the reference paragraph*
+*The reference paragraph*
 
 - Without a reminder, about 19 in every 100 appointments were missed; with a text reminder, about 14. So reminders saved about 5 appointments in every 100. The true saving could be as low as 3 or as high as 7 in every 100. Even at the low end, the cost per extra visit stays under the finance ceiling.
 
@@ -845,7 +889,7 @@ Per 1,000 appointments: 186 and 140 missed, 46 fewer (between 25 and 66).
 
 #### [day2#timed-restatement] The test is whether a non-specialist restates it correctly, against a timer
 
-*The evidence for this outcome*
+*Does the paragraph work?*
 
 1. **Read once** 30 seconds, then hide the paragraph
 2. **Restate** in their own words, timed
@@ -890,20 +934,20 @@ Recompute the pilot's interval, check it with a bootstrap, rewrite it as natural
 
 Course map: Day 2 of 3, session 4 of 4
 
-#### [day2#assumptions-under-it] Every recommendation rests on assumptions; list them with the sign that one has failed
+#### [day2#assumptions-under-it] List each assumption with the sign that it has failed
 
 *What the recommendation rests on*
 
 | Assumption | You would see, if it were wrong |
 | --- | --- |
-| The pilot's effect holds in every clinic | The miss rate falls by less than the break-even |
+| The pilot's effect holds in every clinic | The miss rate falls by less than 2 points |
 | The effect stops fading | The monthly gap keeps shrinking |
 | Fee and message price stay as quoted | Cost per visit over the ceiling at the same effect |
 | Patients without a mobile can be reached | Their miss rate rises |
 
-#### [day2#break-even] Below 2.4 points, each extra visit costs more than SAR 60
+#### [day2#break-even] How small can the effect get before an extra visit costs more than SAR 60?
 
-*Lab 2.4, from costs.json*
+*Finance's test, turned around*
 
 ```python
 # file: Lab 2.4 · break-even
@@ -913,12 +957,12 @@ annual = 640_000 + 0.07 * reminded
 breakeven = 100 * annual / (60 * reminded)
 ```
 
-- **2.4** points: the break-even effect
+- **2.4** points: the break-even; below it, a visit costs over SAR 60
 - **2.5** points: the low end of the pilot's interval
 
-#### [day2#three-scenarios] Three scenarios: two pass finance's test, one fails it
+#### [day2#three-scenarios] Three scenarios: what would each extra visit cost?
 
-*Lab 2.4*
+*After the rollout*
 
 | Scenario | Effect, points | SAR per extra visit |
 | --- | --- | --- |
@@ -926,31 +970,33 @@ breakeven = 100 * annual / (60 * reminded)
 | Low end of the interval | 2.5 | 56 |
 | Weeks 9 to 12 only | 1.9 | 76 |
 
-The ceiling is SAR 60 per extra attended visit.
+The ceiling is SAR 60 per extra attended visit: two scenarios pass finance's test, one fails it.
 
 #### [day2#cost-curve] The cost per extra visit climbs steeply as the effect shrinks
 
-*Lab 2.4 stretch*
+*Every scenario on one chart*
 
 Figure: Curve of SAR per extra visit against the effect from 1 to 8 points, falling from over 140 to under 20, crossing the dashed SAR 60 ceiling at 2.4 points, with the pilot's interval from 2.5 to 6.6 shaded
 
-#### [day2#who-could-be-harmed] The patients the pilot could not include are the ones most likely to miss
+#### [day2#who-could-be-harmed] A text cannot reach a patient with no mobile: how many are they?
 
 *Who could be harmed*
 
 - **11.9%** of 2025 appointments had no registered mobile
-- **24.0%** of their appointments were missed
 - **31.4%** of appointments for patients aged 60 or over had no mobile
+- **24.0%** of appointments with no mobile were missed
 
-#### [day2#protection-costs] A phone call in place of the text adds about SAR 289,000 a year
+The patients the pilot could not include already miss more than most.
+
+#### [day2#protection-costs] What would it add, each year, to phone the patients a text cannot reach?
 
 *Protecting them has a price*
 
 - Reminders alone: SAR 673,302 a year
-- With a call for every appointment without a mobile: SAR 962,715 a year
+- With the calls: SAR 962,715 a year, about SAR 289,000 more
 - The pilot cannot say whether calls cut misses: that is a **limit to state**, not to hide
 
-#### [day2#reversal-statement] Say in advance what result would make you change your recommendation
+#### [day2#reversal-statement] A reversal statement says in advance what result would change your recommendation
 
 *The sentence that makes you credible*
 
@@ -959,9 +1005,9 @@ Figure: Curve of SAR per extra visit against the effect from 1 to 8 points, fall
 - The measure, the threshold, and what you would do
 - It goes into the memo's "What we will monitor"
 
-#### [day2#mix-shift-total] The total can rise while every kind of booking is missed less
+#### [day2#mix-shift-total] The total rose from 19.3% to 20.4%. Are the reminders failing?
 
-*Recall from DS-203: when the total reverses*
+*After the first quarter of phase one*
 
 | Booked ahead | Share, Q4 2025 | Missed, Q4 2025 | Share, Q1 2026 | Missed, Q1 2026 |
 | --- | --- | --- | --- | --- |
@@ -971,13 +1017,13 @@ Figure: Curve of SAR per extra visit against the effect from 1 to 8 points, fall
 | Over 30 days | 21.9% | 27.2% | 45.0% | 25.3% |
 | **All appointments** | 100% | **19.3%** | 100% | **20.4%** |
 
-Every band fell by 0.9 to 1.9 points. The total rose 1.1 points, because bookings over 30 days ahead, the ones missed most, went from about a fifth of appointments to almost half.
+Every band fell by 0.9 to 1.9 points. The total rose 1.1 points, because bookings over 30 days ahead, the ones missed most, went from about a fifth of appointments to almost half: a mix shift.
 
-#### [day2#mix-shift-brief] Give the like-for-like figure first, then the total and why they differ
+#### [day2#mix-shift-brief] How would you say this to the committee in two sentences?
 
 *How to brief it*
 
-- **18.0%** Q1 2026 rates at the Q4 2025 mix, against 19.3%
+- **18.0%** like for like: Q1 2026 rates at the Q4 2025 mix, against 19.3%
 - **20.4%** the total as recorded: more far-ahead bookings
 
 - "Every kind of booking was missed less than last quarter. The overall rate rose because far more appointments are now booked over 30 days ahead, the kind missed most. At last quarter's mix, the rate fell from 19.3% to 18.0%."
@@ -1042,7 +1088,7 @@ Data Science Track · 3 teaching days + capstone day · 4 sessions · 4 labs · 
 *Today*
 
 - **Session 1 · The two-page memo**: A memo the decision maker can act on: recommendation, evidence, uncertainty, alternatives, what to monitor, limits
-- **Session 2 · Significance, value and the stated objective**: A clear effect can be worth less than it costs and an unclear one can be a good bet; decide on expected value, measured on what the decision maker asked for
+- **Session 2 · Significance, value and the stated objective**: Is a clear effect worth its cost, and did the pilot measure what the decision maker asked for? Decide on expected value
 - **Session 3 · Spoken briefings**: A briefing is not the memo read aloud: answer first, signposts, timing, and saying what is not known
 - **Session 4 · Handling hard questions**: Answer, evidence, limit; and when the evidence cannot answer, say so and say how you would find out
 
@@ -1088,7 +1134,7 @@ Course map: Day 3 of 3, session 1 of 4
 
 - Buy the text-reminder platform and send a reminder before every outpatient appointment, in two phases, with a phone call for patients who have no registered mobile. In the pilot, reminders cut missed appointments by 4.6 points, at about SAR 31 per extra attended visit, under finance's ceiling of SAR 60. We will check the effect every month and return to the committee if it falls below 2.4 points.
 
-- The action first; then the one number, the cost against the test, the protection, the condition
+- Action first; then one number, the cost against the test, the protection, the condition
 
 #### [day3#evidence-points] Each evidence point: one claim, its number, its source
 
@@ -1100,7 +1146,7 @@ Course map: Day 3 of 3, session 1 of 4
 
 > **The source in brackets** lets a reviewer audit a claim in seconds.
 
-#### [day3#number-ledger] Every number in the memo comes from one list, with its unit and its source
+#### [day3#number-ledger] Every number in the memo comes from one list, with unit and source
 
 *The number ledger*
 
@@ -1113,9 +1159,9 @@ Course map: Day 3 of 3, session 1 of 4
 
 Four of the 52 rows of `labs/data/ledger.csv`.
 
-#### [day3#trace-every-number] Trace every number before anyone else reads the draft
+#### [day3#trace-every-number] Trace every number in the draft to the ledger
 
-*Lab 3.1, step 4*
+*Before anyone else reads the draft*
 
 ```python
 # file: Lab 3.1
@@ -1126,17 +1172,17 @@ U.check(not missing,
 ```
 
 - Lists each number with the ledger entry it matches
-- A number with no match is a typo, a rounding the ledger lacks, or a number nobody approved
-- Fix it, or add it to the ledger with its source: never leave it untraced
+- No match: a typo, a rounding the ledger lacks, or a number nobody approved
+- Fix it, or add it to the ledger with its source
 
-#### [day3#monitor-and-limits] What you will monitor, and who could be harmed, are part of the recommendation
+#### [day3#monitor-and-limits] What you will monitor and who could be harmed belong in the recommendation
 
 *Sections 5 and 6*
 
 - **Monitor.** The monthly gap between clinics with and without reminders in phase one; review below 2.4 points two months running. The miss rate of patients without a mobile (24.0% in 2025) must not rise.
-- **Limits and harm.** 11.9% of appointments had no mobile; the pilot could not include them. Calls cost about SAR 289,413 a year and are untested. Dermatology: too few to decide.
+- **Limits and harm.** 11.9% of appointments had no mobile; the pilot could not include them. Calls cost SAR 289,413 a year and are untested. Dermatology: too few to decide.
 
-#### [day3#two-pages] Two pages forces the choices a decision maker would otherwise make for you
+#### [day3#two-pages] Two pages force the choices a decision maker would otherwise make
 
 *The limit is the point*
 
@@ -1144,7 +1190,7 @@ U.check(not missing,
 - **6** sections
 - **0** numbers outside the ledger
 
-> **What goes wrong.** Filling two pages because they are there. The limit is a ceiling, not a target.
+> **What goes wrong.** Filling two pages because they are there.
 
 #### [day3#check-memo] A number in your draft is not in the ledger. What do you do?
 
@@ -1184,9 +1230,9 @@ Draft the memo's recommendation and evidence sections from the two-page template
 
 Course map: Day 3 of 3, session 2 of 4
 
-#### [day3#breakeven-recall] The memo's cost line clears yesterday's break-even by 0.1 points
+#### [day3#breakeven-recall] Even at its low end, the pilot only just clears yesterday's break-even
 
-*Recall from Day 2*
+*Before the memo goes out*
 
 - **2.4** points: below it, an extra visit costs over SAR 60
 - **2.5 to 6.6** points fewer missed appointments, the pilot's range
@@ -1196,41 +1242,46 @@ Two checks: is a clear result a good buy, and was the right thing measured?
 
 #### [day3#significance-vs-value] Significance asks "is it zero?"; value asks "is it worth what it costs?"
 
-*Builds on DS-201: practical significance*
+*Two questions about one result*
 
-- **Significance.** Whether the interval excludes zero. "p < 0.05" is a convention about chance, not about price or size.
+- **Significance.** The interval excludes zero. The p-value says how rare data like this would be if there were no effect; p < 0.05 is a convention about chance, not price or size.
 - **Value.** The gain times what one unit is worth, minus the cost, across the whole interval.
 
-> **Rule.** Decide on expected value, with the interval beside it, not on p < 0.05.
+> **Rule.** Decide on value, with the interval beside it, not on p < 0.05.
 
-#### [day3#clear-not-worth-it] Clear but not worth it: reminders for far-ahead bookings only
+#### [day3#clear-not-worth-it] Remind only the bookings made over 30 days ahead. Would you buy it?
 
-*Lab 3.2, step 1*
+*One of the alternatives*
 
-- **5.8** points fewer missed (0.9 to 10.8): clearly above zero
+- **5.8** points fewer missed (0.9 to 10.8)
 - **22.0%** of appointments are booked over 30 days ahead
 - **SAR 106** per extra visit, against a ceiling of SAR 60
 
-A fixed fee over a fifth of the reminders: almost twice the ceiling per visit.
+**Clear, but not worth it.** The fixed fee falls on a fifth of the reminders: almost twice the ceiling per visit.
 
-#### [day3#unclear-worth-it] Unclear but worth it: the next message in Dermatology
+#### [day3#unclear-worth-it] What would leaving Dermatology out of the rollout save?
 
-*Lab 3.2, step 2*
+*A clinic with an unclear result*
 
 - Dermatology alone: 0.3 points, between −8.1 and 8.8. Not significant
 - With the platform bought, one more message costs SAR 0.07
-- It pays above 0.07 / 60 = **0.12 points**
+- It pays above 100 × 0.07 / 60 = **0.12 points**
 
 - **SAR 70** of messages per 1,000 appointments
 - **SAR 2,760** of visits per 1,000, if it behaves like the cluster
 
-#### [day3#expected-value] Expected value and the chance of a loss use the whole interval
+**Unclear, but worth it.**
 
-*Builds on DS-201: expected value*
+#### [day3#expected-value] How much is the option worth on average, and how often would it lose money?
+
+*The whole interval, priced*
+
+> **Recap.** An expected value is the average result over everything that could happen, weighted by chance.
 
 ```python
 # file: Lab 3.2 · step 4
 net = 60 * gain / 100 * reminders - annual_cost
+# se: the spread behind the interval
 g = rng.normal(gain, se, 10_000)   # plausible gains
 loss = ((60 * g / 100 * reminders - annual_cost) < 0).mean()
 ```
@@ -1239,29 +1290,29 @@ loss = ((60 * g / 100 * reminders - annual_cost) < 0).mean()
 - Chance of a loss: the share of plausible gains below the break-even
 - On missed appointments: about SAR 630,000 a year; 2 chances in 100 of a loss
 
-#### [day3#stated-objective] The committee asked for visits; the pilot reported missed appointments
+#### [day3#stated-objective] Did the pilot report what the committee asked for?
 
-*Measure what was asked*
+*Back to the request*
 
-- **The proxy.** The missed-appointment rate: easy to count, and the pilot's headline.
-- **The stated objective.** Slots that served a patient: the booked patient came, or the slot went to someone else. Finance pays per visit.
+- **The proxy.** A measure that stands in for the real one. Here the miss rate: easy to count, and the pilot's headline.
+- **The stated objective.** What the decision maker asked for. Here slots that served a patient: the booked patient came, or the slot went to someone else.
 
 > **What goes wrong.** A reminder turns a miss into a cancellation; if nobody takes the slot, no extra patient is seen.
 
-#### [day3#proxy-moved-more] Missed appointments fell 4.6 points; slots that served a patient rose 3.2
+#### [day3#proxy-moved-more] Missed appointments fell 4.6 points. How much did slots that served a patient rise?
 
-*Lab 3.2, step 3*
+*The pilot, counted again*
 
 | In the pilot | Without a reminder | With a reminder |
 | --- | --- | --- |
 | Missed | 18.6% | 14.0% |
 | Cancelled ahead | 2.1% | 6.1% |
 | The booked patient came | 79.3% | 79.9% |
-| Slot served a patient | 80.6% | 83.8% |
+| **Slot served a patient** | **80.6%** | **83.8%** |
 
-Most of the drop became cancellations, and 62% of cancelled slots were refilled. Gain: 3.2 points (1.1 to 5.3).
+The gain is 3.2 points (1.1 to 5.3): most of the drop became cancellations, and 62% of cancelled slots were refilled.
 
-#### [day3#priced-on-objective] On slots served: SAR 44 per extra visit, and about a 1 in 5 chance of falling short
+#### [day3#priced-on-objective] With a gain of 3.2 points, what does a visit cost, and how likely is a loss?
 
 *The same option, priced on what was asked*
 
@@ -1274,7 +1325,7 @@ Most of the drop became cancellations, and 62% of cancelled slots were refilled.
 
 #### [day3#memo-after-check] What changes in the memo before it goes out
 
-*Lab 3.2, step 5*
+*The memo, revised*
 
 | Section | Session 1 draft | After the check |
 | --- | --- | --- |
@@ -1328,17 +1379,17 @@ Course map: Day 3 of 3, session 3 of 4
 *Speaking is a different text*
 
 - **The memo.** 578 words, six headings, about fifty numbers. The reader skims, rereads, checks a figure.
-- **The three-minute briefing.** 321 words, five signposts, a handful of round numbers, each said in words a listener can hold.
+- **The three-minute briefing.** 321 words, a handful of round numbers, and five signposts: spoken words such as "first" or "now the condition" that tell the listener where you are.
 
 #### [day3#speaking-rate] Measure your own speaking rate before you write a timed script
 
-*Lab 3.3, step 1*
+*Timing*
 
 - **58** words in the test paragraph
 - **30 s** to read it at meeting pace
 - **116** words a minute: 348 words in three minutes
 
-#### [day3#spoken-structure] Answer, three reasons, one condition, the answer again
+#### [day3#spoken-structure] One structure carries any short briefing
 
 *A spoken structure*
 
@@ -1347,13 +1398,13 @@ Course map: Day 3 of 3, session 3 of 4
 3. **The condition** what you do not know, and how you will find out
 4. **Close** the answer again, then questions
 
-#### [day3#first-thirty-seconds] In 30 seconds the committee knows what you recommend and why it is affordable
+#### [day3#first-thirty-seconds] The committee hears the recommendation and its price first
 
 *The opening of the reference script*
 
 - "Chief Executive, my recommendation is to buy the text-reminder platform and send a reminder before every outpatient appointment, in two phases. In our pilot, reminders cut missed appointments by about 5 in every 100. Counting only the slots that served a patient, each extra visit cost about SAR 44, under finance's limit of SAR 60."
 
-#### [day3#say-what-is-not-known] Name the gap before the panel finds it, and say how you will close it
+#### [day3#say-what-is-not-known] Name the gap before the panel finds it, and how you will close it
 
 *Saying what is not known*
 
@@ -1363,7 +1414,7 @@ Course map: Day 3 of 3, session 3 of 4
 
 #### [day3#timed-feedback] Two peers, a timer and three questions after the briefing
 
-*Lab 3.3, steps 4 and 5*
+*Rehearse with listeners*
 
 1. What was the recommendation?
 2. Which number do you remember?
@@ -1419,16 +1470,16 @@ Course map: Day 3 of 3, session 4 of 4
 
 #### [day3#question-types] Knowing what a question tests tells you which evidence to reach for
 
-*What a challenge tests*
+*What lies behind a question*
 
-| Type | Example from the practice set |
+| Question from the practice set | What it tests |
 | --- | --- |
-| Evidence | How sure are you the effect is not just luck? |
-| Cost | What if the effect is half what the pilot showed? |
-| Scope | What happens to the patients who have no mobile? |
-| Durability | Will the effect last after the first months? |
-| Alternative | Why not remind only appointments booked far ahead? |
-| Unanswerable | Will this reduce emergency admissions? |
+| How sure are you the effect is not just luck? | Evidence |
+| What if the effect is half what the pilot showed? | Cost |
+| What happens to the patients who have no mobile? | Scope |
+| Will the effect last after the first months? | Durability |
+| Why not remind only appointments booked far ahead? | Alternative |
+| Will this reduce emergency admissions? | Unanswerable |
 
 #### [day3#answer-evidence-limit] A direct answer, the evidence, and its limit
 
@@ -1439,15 +1490,15 @@ Course map: Day 3 of 3, session 4 of 4
 - evidence: The cost passes SAR 60 below 2.4 points; half of 3.2 is 1.6, about SAR 88 per visit.
 - limit: That is why phase one is checked every month before phase two.
 
-#### [day3#evidence-question] "Is it just luck?" is answered by the design, then the range
+#### [day3#evidence-question] "How sure are you the effect is not just luck?"
 
-*Practice question C1*
+*A question about the evidence*
 
 - **Answer.** It is very unlikely to be luck.
 - **Evidence.** Patients were randomised; the effect runs from 2.5 to 6.6 points, all above zero.
 - **Limit.** That rules out chance as the whole story, not a smaller effect after rollout.
 
-#### [day3#cannot-be-answered] "We do not know, and here is how we would find out"
+#### [day3#cannot-be-answered] "Will this reduce emergency admissions?"
 
 *The question the evidence cannot answer*
 
@@ -1459,7 +1510,7 @@ Course map: Day 3 of 3, session 4 of 4
 
 *When the tone is hard*
 
-- Repeat the question in neutral words if it helps you and the room
+- Repeat the question in neutral words if it helps
 - Give the direct answer in the first sentence, even if it is "no"
 - Do not defend the analysis; show the evidence and its limit
 - Bridge back to the recommendation in one sentence, then stop
@@ -1469,10 +1520,10 @@ Course map: Day 3 of 3, session 4 of 4
 *The capstone case*
 
 - The tool ran on 36 of 110 bus routes last term
-- One person wants it everywhere, one asks if it pays for its licence, one hears that village rides got longer
+- One wants it everywhere, one asks if it pays, one hears that village rides got longer
 - Twelve findings of mixed value, a routes file, costs and a rule on the longest ride
 
-- **You submit.** A public GitHub repository with the two-page memo, the source charts, the number ledger and the memo's drafting history. Then a ten-minute briefing and five minutes of questions.
+- **You submit.** A public GitHub repository with the memo, charts, number ledger and drafting history. Then a ten-minute briefing and five minutes of questions.
 
 #### [day3#check-hard-questions] How do you answer a question the evidence cannot answer?
 
@@ -1638,7 +1689,7 @@ Rehearse once against a timer, open your charts on this screen, check your repos
 
 - **The follow-up task:** brief one real decision at work with a two-page memo and its number ledger, and share it with your trainer
 - **Your memo and charts stay yours:** keep the repository as a portfolio piece
-- **Next Academy courses:** DS-310 Problem Framing and Analytical Review, and the DS-390 Data Science Practicum
+- **Next Academy course:** DS-310 Problem Framing and Analytical Review
 
 #### [capstone#thanks] Thank you
 

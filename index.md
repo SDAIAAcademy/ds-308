@@ -1,7 +1,7 @@
 ---
 course: "Data Storytelling and Decision Briefings"
 code: "DS-308"
-version: "2027.2.0"
+version: "2027.3.0"
 language: "en"
 view: "trainee"
 source: "https://sdaiaacademy.github.io/ds-308/index.html"
@@ -177,4 +177,4 @@ A two-page decision memo and a ten-minute live briefing on a second synthetic ca
 
 SDAIA Academy · Data Science Track · Data Storytelling and Decision Briefings
 
-Course version 2027.2.0 · engine 1.1.1 · built 2026-12-15 · commit ccd28a6
+Course version 2027.3.0 · engine 1.1.1 · built 2026-12-20 · commit bb87211

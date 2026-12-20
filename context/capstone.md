@@ -1,7 +1,7 @@
 ---
 course: "Data Storytelling and Decision Briefings"
 code: "DS-308"
-version: "2027.2.0"
+version: "2027.3.0"
 deck: "capstone"
 day: 4
 language: "en"
@@ -135,7 +135,7 @@ Rehearse once against a timer, open your charts on this screen, check your repos
 
 - **The follow-up task:** brief one real decision at work with a two-page memo and its number ledger, and share it with your trainer
 - **Your memo and charts stay yours:** keep the repository as a portfolio piece
-- **Next Academy courses:** DS-310 Problem Framing and Analytical Review, and the DS-390 Data Science Practicum
+- **Next Academy course:** DS-310 Problem Framing and Analytical Review
 
 #### [capstone#thanks] Thank you
 

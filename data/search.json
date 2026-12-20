@@ -2,9 +2,9 @@
   "v": 1,
   "engine": "1.1.1",
   "build": {
-    "at": "2026-12-15T07:32:32Z",
-    "version": "2027.2.0",
-    "commit": "ccd28a6"
+    "at": "2026-12-20T00:04:08Z",
+    "version": "2027.3.0",
+    "commit": "bb87211"
   },
   "lang": "en",
   "dir": "ltr",
@@ -29,8 +29,17 @@
     },
     {
       "deck": "day1",
-      "id": "s1",
+      "id": "course-map",
       "n": 3,
+      "session": 0,
+      "title": "The course at a glance",
+      "text": "Data Storytelling and Decision Briefings The course at a glance Day 1 You are here Find the decision Analyses serve decisions Lab 1.1 Know the audience Lab 1.2 From findings to claims Lab 1.3 Answer first Lab 1.4 Day 2 Make it clear Titles, reference lines and breaks Lab 2.1 Annotation and emphasis Lab 2.2 Uncertainty people can use Lab 2.3 What would change our mind Lab 2.4 Day 3 Brief and defend The two-page memo Lab 3.1 Significance, value and the stated objective Lab 3.2 Spoken briefings Lab 3.3 Handling hard questions Lab 3.4 Capstone Project presentations",
+      "href": "../slides/day1.html#course-map"
+    },
+    {
+      "deck": "day1",
+      "id": "s1",
+      "n": 4,
       "session": 1,
       "title": "Analyses serve decisions",
       "text": "Session 1 Analyses serve decisions Tell a request about the past from the decision behind it Name the decision maker, the options and the criteria State the evidence that would change the choice 01 Day 1 Find the decision You are here Day 2 Make it clear Day 3 Brief and defend Capstone",
@@ -38,62 +47,71 @@
     },
     {
       "deck": "day1",
+      "id": "course-assumes",
+      "n": 5,
+      "session": 1,
+      "title": "What this course assumes you know",
+      "text": "Refresher What this course assumes you know In a randomised pilot, chance decides who gets the new service. Those who do not are the control arm. The effect is the gap between the two groups. A gap between two percentages is counted in percentage points, or points. A 95% interval (confidence interval, CI) is the range of true effects that fit the data. A result is statistically significant when chance alone would rarely produce it; its interval then excludes zero. More depth: DS-201.",
+      "href": "../slides/day1.html#course-assumes"
+    },
+    {
+      "deck": "day1",
       "id": "the-case",
-      "n": 4,
+      "n": 6,
       "session": 1,
       "title": "An analysis is finished; a decision is three weeks away",
-      "text": "A regional public health cluster An analysis is finished; a decision is three weeks away The problem: missed outpatient appointments in six clinics The pilot: 12 weeks, 5,012 appointments randomised to a text reminder or none The analysts left fourteen findings, three exploratory charts and a number ledger The ask: two pages and ten minutes on the executive committee's agenda The people The chief executive decides. The operations director runs outpatient operations, the finance director holds the budget, the patient experience lead speaks for patients. The analyst is you, for three days.",
+      "text": "A regional public health cluster An analysis is finished; a decision is three weeks away The problem: missed outpatient appointments in six clinics The pilot: 12 weeks, 5,012 appointments randomised to a text reminder or none The analysts left fourteen findings, three charts and a list of approved numbers The ask: two pages and ten minutes on the executive committee's agenda The people The chief executive decides. The operations director runs outpatient operations, the finance director holds the budget, the patient experience lead speaks for patients. The analyst is you, for three days.",
       "href": "../slides/day1.html#the-case"
     },
     {
       "deck": "day1",
       "id": "request-is-not-decision",
-      "n": 5,
+      "n": 7,
       "session": 1,
-      "title": "\"Did the pilot work?\" asks about the past; the decision is about next year",
-      "text": "Read the request twice \"Did the pilot work?\" asks about the past; the decision is about next year What was asked \"Did the pilot work? I need something I can decide on, not the whole analysis. Two pages at most, and ten minutes on the agenda.\" What must be decided Should the cluster buy the text-reminder platform for every outpatient clinic this year? What goes wrong. Answering the literal question: \"yes, it worked\" leaves the chief executive to do the deciding alone.",
+      "title": "What must the chief executive decide?",
+      "text": "Read the request twice What must the chief executive decide? What was asked \"Did the pilot work? I need something I can decide on, not the whole analysis. Two pages at most, and ten minutes on the agenda.\" What must be decided Should the cluster buy the text-reminder platform for every outpatient clinic this year? What goes wrong. Answering the literal question, which is about the past: \"yes, it worked\" leaves the chief executive to do the deciding alone.",
       "href": "../slides/day1.html#request-is-not-decision"
     },
     {
       "deck": "day1",
       "id": "four-parts-of-a-frame",
-      "n": 6,
+      "n": 8,
       "session": 1,
-      "title": "Four parts turn a request into a decision someone can make",
-      "text": "A decision frame Four parts turn a request into a decision someone can make Who decides One person or one committee, named Options Three or more, and \"do nothing\" is one Criteria The tests each option is judged by, each measurable What would change it The result that would make you recommend another option The frame fits on one page. A reviewer accepts it when they can say who decides, between what, and by which test.",
+      "title": "A decision frame is one page that turns a request into a choice someone can make",
+      "text": "From request to decision A decision frame is one page that turns a request into a choice someone can make Who decides One person or one committee, named Options At least three courses of action Criteria The tests each option is judged by What would change it The result that would make you recommend another option A reviewer accepts it when they can say who decides, between what, and by which test.",
       "href": "../slides/day1.html#four-parts-of-a-frame"
     },
     {
       "deck": "day1",
       "id": "do-nothing-is-an-option",
-      "n": 7,
+      "n": 9,
       "session": 1,
-      "title": "\"Do nothing\" stays on the list: every other option is measured against it",
-      "text": "The baseline option \"Do nothing\" stays on the list: every other option is measured against it Option What it costs or risks Roll out reminders to every clinic, in two phases Platform fee and messages; patients without a mobile Remind only appointments booked over 30 days ahead Same fee, fewer messages, misses some Extend the pilot for another 12 weeks Three more months of misses while waiting Do nothing: keep the current process The missed slots continue",
+      "title": "Which option is missing from this list?",
+      "text": "The options at the cluster Which option is missing from this list? Option What it costs or risks Roll out reminders to every clinic, in two phases Platform fee and messages; patients without a mobile Remind only appointments booked over 30 days ahead Same fee, fewer messages, misses some Extend the pilot for another 12 weeks Three more months of misses while waiting Do nothing: keep the current process The missed slots continue \"Do nothing\" stays on the list: every other option is measured against it.",
       "href": "../slides/day1.html#do-nothing-is-an-option"
     },
     {
       "deck": "day1",
       "id": "size-the-problem",
-      "n": 8,
+      "n": 10,
       "session": 1,
-      "title": "One appointment in five is missed: 5,901 slots in a year",
-      "text": "Lab 1.1, recomputed from the 2025 appointments One appointment in five is missed: 5,901 slots in a year 30,000 appointments in six clinics, 2025 5,901 missed (no-show) 19.7% miss rate Booked under 7 days ahead: 11.4% missed. Booked over 30 days ahead: 27.4% missed.",
+      "title": "How many appointments were missed in 2025?",
+      "text": "The size of the problem How many appointments were missed in 2025? 30,000 appointments in six clinics, 2025 5,901 missed (no-show) 19.7% miss rate: about one in five Booked under 7 days ahead: 11.4% missed. Booked over 30 days ahead: 27.4% missed.",
       "href": "../slides/day1.html#size-the-problem"
     },
     {
       "deck": "day1",
       "id": "criteria-are-measurable",
-      "n": 9,
+      "n": 11,
       "session": 1,
-      "title": "A criterion is a test with a threshold, owned by someone in the room",
-      "text": "Criteria A criterion is a test with a threshold, owned by someone in the room Criterion Owner Threshold Cost per extra attended visit Finance under SAR 60 Fall in the miss rate Operations at least 2 points No group of patients worse served Patient experience yes or no Test. If you cannot say what number would fail it, it is a wish, not a criterion.",
+      "title": "What do these criteria still need before they can judge an option?",
+      "text": "Criteria What do these criteria still need before they can judge an option? Criterion Owner Threshold Cost per extra attended visit Finance under SAR 60 Fall in the miss rate Operations at least 2 points No group of patients worse served Patient experience yes or no Test. If you cannot say what result would fail it, it is a wish, not a criterion.",
       "href": "../slides/day1.html#criteria-are-measurable"
     },
     {
       "deck": "day1",
       "id": "what-would-change-the-choice",
-      "n": 10,
+      "n": 12,
       "session": 1,
       "title": "Write down the result that would make you recommend something else",
       "text": "The fourth part Write down the result that would make you recommend something else An effect too small to keep the cost per extra visit under the ceiling Evidence that patients without a mobile end up worse off A national platform available within the year at no cost to the cluster Why now. Written before the memo, this list tells you which numbers the memo must show and which question the panel will ask.",
@@ -102,16 +120,16 @@
     {
       "deck": "day1",
       "id": "framing-is-ai-off",
-      "n": 11,
+      "n": 13,
       "session": 1,
       "title": "Framing is judgement: the first lab is done without an assistant",
-      "text": "AI policy for this lab Framing is judgement: the first lab is done without an assistant AI-off Lab 1.1 and the supervised rewrite of the assessment AI-tutor Feedback on your drafts in the other labs; you write, it comments AI-full Polishing the capstone memo, with every number checked and logged",
+      "text": "AI policy in the labs Framing is judgement: the first lab is done without an assistant AI-off Lab 1.1 and the supervised rewrite of the assessment AI-tutor Feedback on your drafts in the other labs; you write, it comments AI-full Polishing the capstone memo, with every number checked and logged",
       "href": "../slides/day1.html#framing-is-ai-off"
     },
     {
       "deck": "day1",
       "id": "check-frame",
-      "n": 12,
+      "n": 14,
       "session": 1,
       "title": "Which line belongs in the decision frame?",
       "text": "Checkpoint Which line belongs in the decision frame? You are framing the chief executive's request. Which of these is a decision, written the way the frame needs it? Did the text-reminder pilot work? Should the cluster buy the reminder platform for every clinic this year? The pilot cut missed appointments by 4.6 points Is the cost per extra visit under SAR 60?",
@@ -120,7 +138,7 @@
     {
       "deck": "day1",
       "id": "lab-1-1",
-      "n": 13,
+      "n": 15,
       "session": 1,
       "title": "Decision frame (AI-off)",
       "text": "Lab 1.1 · 25 min Decision frame (AI-off) Recompute the size of the problem from the 2025 appointments and write a one-page decision frame for the chief executive's request, without AI, for a peer to accept. Open in Colab Read the request and name what is really asked 4 min Recompute the baseline numbers from the data 7 min Decision maker, decision and options 6 min Criteria and the evidence that would change the choice 6 min Save one page and swap it with a reviewer 2 min ✱ Stretch: Frame the same request as the finance director would",
@@ -129,7 +147,7 @@
     {
       "deck": "day1",
       "id": "s2",
-      "n": 14,
+      "n": 16,
       "session": 2,
       "title": "Know the audience",
       "text": "Session 2 Know the audience Map stakeholders by what they know, need and will challenge Prepare the number each challenge needs Order a briefing around the decision maker 02 Day 1 Find the decision You are here Day 2 Make it clear Day 3 Brief and defend Capstone",
@@ -138,70 +156,70 @@
     {
       "deck": "day1",
       "id": "four-readers",
-      "n": 15,
+      "n": 17,
       "session": 2,
-      "title": "Each reader arrives knowing something different and fearing something different",
-      "text": "One decision, four readers Each reader arrives knowing something different and fearing something different Reader Knows Needs Chief executive Misses are a problem; not the pilot numbers A yes or no she can defend, with the cost Operations director The clinics and the pilot from inside A rollout the clerks can carry Finance director The budget and the SAR 60 ceiling Cost per extra visit, and how sure we are Patient experience lead Complaints from older patients Assurance nobody is left worse off",
+      "title": "Each reader arrives knowing something different and needing something different",
+      "text": "One decision, four readers Each reader arrives knowing something different and needing something different Reader Knows Needs Chief executive Misses are a problem; not the pilot numbers A yes or no she can defend, with the cost Operations director The clinics and the pilot from inside A rollout the clerks can carry Finance director The budget and the SAR 60 ceiling Cost per extra visit, and how sure we are Patient experience lead Complaints from older patients Assurance nobody is left worse off",
       "href": "../slides/day1.html#four-readers"
     },
     {
       "deck": "day1",
       "id": "know-need-challenge",
-      "n": 16,
+      "n": 18,
       "session": 2,
-      "title": "Three questions per reader: what they know, what they need, what they will challenge",
-      "text": "A stakeholder map Three questions per reader: what they know, what they need, what they will challenge Knows sets what you can skip and what you must explain → Needs sets what the memo must contain for them → Will challenge sets the number you prepare in advance Write the challenge as a question in their words. You will hear it on Day 3.",
+      "title": "A stakeholder map answers three questions about each reader",
+      "text": "Preparing for the readers A stakeholder map answers three questions about each reader Knows sets what you can skip and what you must explain → Needs sets what the memo must contain for them → Will challenge sets the number you prepare in advance Write the challenge as a question in their words. You will hear it on Day 3.",
       "href": "../slides/day1.html#know-need-challenge"
     },
     {
       "deck": "day1",
       "id": "challenge-needs-a-number",
-      "n": 17,
+      "n": 19,
       "session": 2,
       "title": "Every challenge you can predict deserves a number you have already checked",
-      "text": "Lab 1.2, computed from the pilot Every challenge you can predict deserves a number you have already checked Challenge Who The number that answers it Will the effect last after the first months? The finance director 6.2, 5.7, 1.9 points in weeks 1-4, 5-8, 9-12 What happens to slots freed at short notice? The operations director 62% of slots cancelled ahead were refilled What about patients without a mobile? The patient experience lead They missed 24.0% of appointments in 2025",
+      "text": "Before the meeting Every challenge you can predict deserves a number you have already checked Challenge Who The number that answers it What happens to slots freed at short notice? The operations director 62% of slots cancelled ahead were refilled What about patients without a mobile? The patient experience lead They missed 24.0% of appointments in 2025 Will the effect last after the first months? The finance director The effect in each four-week block of the pilot",
       "href": "../slides/day1.html#challenge-needs-a-number"
     },
     {
       "deck": "day1",
       "id": "effect-by-block",
-      "n": 18,
+      "n": 20,
       "session": 2,
-      "title": "The effect was smaller in the last four weeks of the pilot",
-      "text": "The finance director's question, answered honestly The effect was smaller in the last four weeks of the pilot Weeks 1-4 6.2 points Weeks 5-8 5.7 points Weeks 9-12 1.9 points Fewer missed appointments with a reminder than without, per four-week block (Lab 1.2).",
+      "title": "Did the effect last for all twelve weeks?",
+      "text": "The effect over time Did the effect last for all twelve weeks? Weeks 1-4 6.2 points Weeks 5-8 5.7 points Weeks 9-12 1.9 points Fewer missed appointments with a reminder than without, per four-week block. The effect was smaller in the last four weeks. Say so before someone asks.",
       "href": "../slides/day1.html#effect-by-block"
     },
     {
       "deck": "day1",
       "id": "order-for-the-decider",
-      "n": 19,
+      "n": 21,
       "session": 2,
-      "title": "Order the briefing around the decision maker, then the test that can stop it",
-      "text": "Ordering a briefing Order the briefing around the decision maker, then the test that can stop it The chief executive: the decision and the recommendation The finance director: the cost criterion, which can stop it The patient experience lead: the risk to patients, and what protects them The operations director: how it is delivered What goes wrong. Ordering by who is most enthusiastic. The operations director wants it most; his question matters least to whether it happens.",
+      "title": "The chief executive comes first. Whose question comes second?",
+      "text": "Ordering a briefing The chief executive comes first. Whose question comes second? The chief executive: the decision and the recommendation The finance director: the cost criterion, which can stop it The patient experience lead: the risk to patients, and what protects them The operations director: how it is delivered Rule. The decision maker, then the test that can stop it. Not the most enthusiastic reader: the operations director wants it most, and that matters least to whether it happens.",
       "href": "../slides/day1.html#order-for-the-decider"
     },
     {
       "deck": "day1",
       "id": "curse-of-knowledge",
-      "n": 20,
+      "n": 22,
       "session": 2,
-      "title": "You know the analysis too well to see what a reader does not know",
-      "text": "The analyst's blind spot You know the analysis too well to see what a reader does not know The analyst writes \"The ITT effect was 4.6 pp (95% CI 2.5 to 6.6), significant at p < 0.001.\" The chief executive needs \"With a reminder, about 5 fewer appointments in every 100 were missed; the true figure could be as low as 3 or as high as 7.\"",
+      "title": "Which of the four readers could repeat the analyst's sentence?",
+      "text": "Writing for a reader Which of the four readers could repeat the analyst's sentence? The analyst writes \"The effect was 4.6 percentage points (95% CI 2.5 to 6.6), statistically significant.\" The chief executive needs \"With a reminder, about 5 fewer appointments in every 100 were missed; the true figure could be as low as 3 or as high as 7.\" You know the analysis too well to see what a reader does not know.",
       "href": "../slides/day1.html#curse-of-knowledge"
     },
     {
       "deck": "day1",
       "id": "phone-numbers-are-personal-data",
-      "n": 21,
+      "n": 23,
       "session": 2,
-      "title": "Using patients' phone numbers for reminders is a new use of personal data",
-      "text": "The patient experience lead's other worry Using patients' phone numbers for reminders is a new use of personal data A phone number collected to reach a patient is personal data under the Personal Data Protection Law The law ties processing to the purpose the data was collected for, with listed exceptions such as the person's consent That question belongs to the data protection officer; the memo names it and who answers it For the frame. This is a criterion with a yes or no: is the use approved?",
+      "title": "May the cluster text reminders to the phone numbers it already holds?",
+      "text": "The patient experience lead's other worry May the cluster text reminders to the phone numbers it already holds? A phone number is personal data: it can identify a person, so the Personal Data Protection Law covers it The law ties processing to the purpose the data was collected for, with listed exceptions such as the person's consent The question belongs to the data protection officer; the memo names it and who answers it For the frame. This is a criterion with a yes or no: is the use approved?",
       "href": "../slides/day1.html#phone-numbers-are-personal-data"
     },
     {
       "deck": "day1",
       "id": "check-audience",
-      "n": 22,
+      "n": 24,
       "session": 2,
       "title": "Which number do you prepare for the finance director?",
       "text": "Checkpoint Which number do you prepare for the finance director? The finance director will approve spending only under SAR 60 per extra attended visit, and she will ask whether the effect lasts. Which number do you have ready for her? 62% of slots cancelled ahead were refilled 81% of surveyed patients want reminders 19.7% of 2025 appointments were missed The effect in each four-week block: 6.2, 5.7 and 1.9 points",
@@ -210,7 +228,7 @@
     {
       "deck": "day1",
       "id": "lab-1-2",
-      "n": 23,
+      "n": 25,
       "session": 2,
       "title": "Four stakeholders",
       "text": "Lab 1.2 · 25 min Four stakeholders Map the chief executive, operations, finance and patient experience by what they know, need and will challenge, and compute from the pilot the number each challenge needs. Open in Colab Read the four briefs 3 min Map what each knows, needs and will challenge 8 min Compute the number each challenge needs 7 min Order the briefing for the decision maker 4 min Ask the tutor what your map misses 3 min ✱ Stretch: Add a fifth stakeholder: the clinic clerks who send the reminders",
@@ -219,7 +237,7 @@
     {
       "deck": "day1",
       "id": "s3",
-      "n": 24,
+      "n": 26,
       "session": 3,
       "title": "From findings to claims",
       "text": "Session 3 From findings to claims Tell a finding, a claim and a recommendation apart Discard fished subgroups, self-selected groups and small cells Give a reason for every finding left out 03 Day 1 Find the decision You are here Day 2 Make it clear Day 3 Brief and defend Capstone",
@@ -228,79 +246,79 @@
     {
       "deck": "day1",
       "id": "finding-claim-recommendation",
-      "n": 25,
+      "n": 27,
       "session": 3,
-      "title": "A finding is what the data shows; a claim is why it matters; a recommendation is what to do",
-      "text": "Three words analysts mix up A finding is what the data shows; a claim is why it matters; a recommendation is what to do Finding Misses fell from 18.6% to 14.0% with a reminder (F01). Claim Reminders work: a randomised test of the option on the table. Recommendation Send a reminder before every outpatient appointment.",
+      "title": "Three sentences from one analysis. What job does each one do?",
+      "text": "What analysts mix up Three sentences from one analysis. What job does each one do? Misses fell from 18.6% to 14.0% with a reminder (F01). Finding: what the data shows. Reminders work: a randomised test of the option on the table. Claim: why the finding matters to the decision. Send a reminder before every outpatient appointment. Recommendation: what to do.",
       "href": "../slides/day1.html#finding-claim-recommendation"
     },
     {
       "deck": "day1",
       "id": "three-buckets",
-      "n": 26,
+      "n": 28,
       "session": 3,
       "title": "Every finding goes into one of three buckets, with a reason",
-      "text": "Sorting fourteen findings Every finding goes into one of three buckets, with a reason Claim Carries the recommendation. Sound, relevant, on the decision. Context True and useful, but too weak or too narrow to carry weight. Discard Off the decision, unsound, or unsafe to publish. Kept in a list with its reason. The reference sort: 5 claims, 4 context, 5 discards.",
+      "text": "Sorting fourteen findings Every finding goes into one of three buckets, with a reason Claim Carries the recommendation. Sound, relevant, on the decision. Context True and useful, but too weak or too narrow to carry weight. Discard Must not reach the memo. Kept in a list, each with its reason. The reference sort: 5 claims, 4 context, 5 discards.",
       "href": "../slides/day1.html#three-buckets"
     },
     {
       "deck": "day1",
       "id": "relevance-test",
-      "n": 27,
+      "n": 29,
       "session": 3,
-      "title": "True is not enough: a finding must bear on this decision",
-      "text": "The first test True is not enough: a finding must bear on this decision F08 · lobby wait The average wait in the clinic lobby was 34 minutes. True, important, and about another decision. F14 · a prediction model An intern's model predicts who will miss (area under the curve 0.71). Not tested, not one of the options. Ask: if this finding were the opposite, would the recommendation change? If not, it is not a claim.",
+      "title": "Where do these two findings go?",
+      "text": "Sorting Where do these two findings go? F08 · lobby wait The average wait in the clinic lobby was 34 minutes. Discard: true, important, and about another decision. F14 · a prediction model An intern's model predicts who will miss an appointment. Discard: not tested, and not one of the options. True is not enough. If this finding were the opposite, would the recommendation change? If not, it is not a claim.",
       "href": "../slides/day1.html#relevance-test"
     },
     {
       "deck": "day1",
       "id": "fished-weekday",
-      "n": 28,
+      "n": 30,
       "session": 3,
-      "title": "The \"best weekday\" is the best of seven, picked after the fact",
-      "text": "Lab 1.3 · trap 1 The \"best weekday\" is the best of seven, picked after the fact Saturday 1.9 Friday 4.1 Monday 4.8 Wednesday 4.9 Tuesday 5.1 Sunday 5.5 Thursday 5.9 Points fewer missed than the control arm, by the weekday the reminder was sent (Lab 1.3). About 320 to 370 appointments each.",
+      "title": "Reminders sent on a Thursday cut misses by 5.9 points. Send them all on Thursday?",
+      "text": "Finding F06 Reminders sent on a Thursday cut misses by 5.9 points. Send them all on Thursday? Saturday 1.9 Friday 4.1 Monday 4.8 Wednesday 4.9 Tuesday 5.1 Sunday 5.5 Thursday 5.9 Points fewer missed than the control arm, by the weekday of the reminder. About 320 to 370 appointments each. Picked after the fact. The pilot planned no weekday comparison, and one of seven always comes first. Chance alone gives a spread like this.",
       "href": "../slides/day1.html#fished-weekday"
     },
     {
       "deck": "day1",
       "id": "self-selection",
-      "n": 29,
+      "n": 31,
       "session": 3,
-      "title": "People who replied \"confirm\" missed 3.0%: they were coming anyway",
-      "text": "Lab 1.3 · trap 2 People who replied \"confirm\" missed 3.0%: they were coming anyway 3.0% missed among repliers (F07) 18.6% missed in the control arm Self-selection. Replying is a choice the patient makes. The randomised comparison is reminder against no reminder, never repliers against everyone else.",
+      "title": "Why did patients who replied \"confirm\" miss so few appointments?",
+      "text": "Finding F07 Why did patients who replied \"confirm\" miss so few appointments? 3.0% missed among repliers 18.6% missed in the control arm They were coming anyway. Replying is a choice the patient makes, so repliers differ from the rest: self-selection. The fair comparison. Reminder against no reminder, never repliers against everyone else.",
       "href": "../slides/day1.html#self-selection"
     },
     {
       "deck": "day1",
       "id": "small-cells",
-      "n": 30,
+      "n": 32,
       "session": 3,
-      "title": "\"2 of 7 in district D-08\" is too small to mean anything, and small enough to identify someone",
-      "text": "Trap 3 \"2 of 7 in district D-08\" is too small to mean anything, and small enough to identify someone Statistically: seven appointments say nothing about a village Privately: in a small place, a count that small can point to a person Suppress small cells in anything that leaves the analysis team, under the data classification rules",
+      "title": "\"In district D-08, 2 of 7 appointments were missed.\" Two reasons to leave it out?",
+      "text": "Finding F09 \"In district D-08, 2 of 7 appointments were missed.\" Two reasons to leave it out? It means nothing: seven appointments are too few to judge a district It can point to a person: D-08 is a small village, where such a count may identify a patient A count of so few people is a small cell: suppress it in anything that leaves the analysis team, under the data classification rules",
       "href": "../slides/day1.html#small-cells"
     },
     {
       "deck": "day1",
       "id": "misleading-emphasis",
-      "n": 31,
+      "n": 33,
       "session": 3,
-      "title": "Every number can be true and the story still mislead",
-      "text": "Selective reporting Every number can be true and the story still mislead Choice Misleading version Honest version Which weeks \"6.2 points fewer misses\" (weeks 1-4) 4.6 points over 12 weeks, smaller at the end Which clinics \"Every clinic benefited\" Five of six; Dermatology 0.3, interval -8.1 to 8.8 Which unit \"A 25% reduction\" 4.6 points, from 18.6% to 14.0%",
+      "title": "Every number here is true. What does each first version leave out?",
+      "text": "Emphasis Every number here is true. What does each first version leave out? Choice First version Honest version Which weeks \"6.2 points fewer misses\" 4.6 points over 12 weeks, smaller at the end Which clinics \"Every clinic benefited\" Five of six by 3 points or more; Dermatology 0.3, interval -8.1 to 8.8 Which unit \"A 25% reduction\" 4.6 points, from 18.6% to 14.0% Selective reporting is choosing the true numbers that flatter the story.",
       "href": "../slides/day1.html#misleading-emphasis"
     },
     {
       "deck": "day1",
       "id": "context-is-not-discard",
-      "n": 32,
+      "n": 34,
       "session": 3,
-      "title": "Context findings stay in the memo, with their weakness stated",
-      "text": "The middle bucket Context findings stay in the memo, with their weakness stated F03 · Dermatology 0.3 points on 301 appointments, a wide interval. Say it; do not build an exclusion on it. F12 · the survey 81% want reminders, but only 9% answered. Mention at most; never as evidence of effect.",
+      "title": "Two more findings: which bucket?",
+      "text": "Sorting Two more findings: which bucket? F03 · Dermatology 0.3 points on 301 appointments, a wide interval. Context: say it; do not build an exclusion on it. F12 · the survey 81% want reminders, but only 9% answered. Context at most: never as evidence of effect. Context stays, with its weakness stated. A discard is off the decision, unsound, or unsafe to publish.",
       "href": "../slides/day1.html#context-is-not-discard"
     },
     {
       "deck": "day1",
       "id": "check-findings",
-      "n": 33,
+      "n": 35,
       "session": 3,
       "title": "What do you do with the repliers' 3.0%?",
       "text": "Checkpoint What do you do with the repliers' 3.0%? Finding F07: patients who replied \"confirm\" to the reminder missed only 3.0% of appointments, against 18.6% in the control arm. Where does it go? A claim: replying cuts misses by over 15 points Context: it supports the recommendation Discard, with the reason: repliers chose to reply and were coming anyway Keep it, since the number itself is correct",
@@ -309,7 +327,7 @@
     {
       "deck": "day1",
       "id": "lab-1-3",
-      "n": 34,
+      "n": 36,
       "session": 3,
       "title": "Sort fourteen findings",
       "text": "Lab 1.3 · 25 min Sort fourteen findings Sort the analysts' fourteen findings into claims, context and discards with a reason each, and test two traps (the best weekday and the repliers) in the pilot data. Open in Colab Read the fourteen findings against the decision 4 min Sort each into claim, context or discard, with a reason 9 min Test two traps in the data: the best weekday and the repliers 5 min Compare with a peer, then with the key 5 min Save the sorted list 2 min ✱ Stretch: Rewrite one discarded finding so it could honestly serve as context",
@@ -318,7 +336,7 @@
     {
       "deck": "day1",
       "id": "s4",
-      "n": 35,
+      "n": 37,
       "session": 4,
       "title": "Answer first",
       "text": "Session 4 Answer first Write situation, complication, question and answer Write a headline a reader could act on alone Group findings under three supporting points 04 Day 1 Find the decision You are here Day 2 Make it clear Day 3 Brief and defend Capstone",
@@ -327,43 +345,43 @@
     {
       "deck": "day1",
       "id": "two-orders",
-      "n": 36,
+      "n": 38,
       "session": 4,
-      "title": "An analysis ends with the answer; a briefing starts with it",
-      "text": "Answer first An analysis ends with the answer; a briefing starts with it How you found it data, methods, results ↓ The answer on the last page The answer in the first sentence ↓ Why to believe it three points, then the detail",
+      "title": "An analysis ends with the answer; a briefing is answer first",
+      "text": "The order of a briefing An analysis ends with the answer; a briefing is answer first How you found it data, methods, results ↓ The answer on the last page The answer in the first sentence ↓ Why to believe it three points, then the detail",
       "href": "../slides/day1.html#two-orders"
     },
     {
       "deck": "day1",
       "id": "scqa",
-      "n": 37,
+      "n": 39,
       "session": 4,
       "title": "Four sentences take the reader from what they accept to what you recommend",
-      "text": "Situation, complication, question, answer Four sentences take the reader from what they accept to what you recommend Part At the cluster Situation One outpatient appointment in five is missed across the cluster's clinics. Complication A 12-week randomised pilot of text reminders has ended, and the platform must be bought or dropped. Question Should the cluster send text reminders for every outpatient appointment? Answer Yes: roll them out in two phases, with a phone call for patients without a mobile.",
+      "text": "Situation, complication, question, answer (SCQA) Four sentences take the reader from what they accept to what you recommend Part At the cluster Situation One outpatient appointment in five is missed across the cluster's clinics. Complication A 12-week randomised pilot of text reminders has ended, and the platform must be bought or dropped. Question Should the cluster send text reminders for every outpatient appointment? Answer Yes: roll them out in two phases, with a phone call for patients without a mobile.",
       "href": "../slides/day1.html#scqa"
     },
     {
       "deck": "day1",
       "id": "the-headline",
-      "n": 38,
+      "n": 40,
       "session": 4,
-      "title": "A headline a reader could act on alone: the action and the one number",
-      "text": "The headline test A headline a reader could act on alone: the action and the one number Send a text reminder before every outpatient appointment: in the pilot it cut missed appointments by 4.6 points, at about SAR 31 per extra visit. 25 words, under the 30-word limit of Lab 1.4 Every number in it is in the ledger",
+      "title": "A reader should be able to act on the headline alone",
+      "text": "The headline test A reader should be able to act on the headline alone Send a text reminder before every outpatient appointment: in the pilot it cut missed appointments by 4.6 points, at about SAR 31 per extra visit. 25 words, under the 30-word limit of Lab 1.4 Every number in it is in the number ledger, the list of approved figures with their sources",
       "href": "../slides/day1.html#the-headline"
     },
     {
       "deck": "day1",
       "id": "three-points",
-      "n": 39,
+      "n": 41,
       "session": 4,
       "title": "Three points answer \"why should I believe the headline?\"",
-      "text": "Group the reasons Three points answer \"why should I believe the headline?\" The problem is large and steady: 5,901 missed slots in 2025 in six clinics (F11, F04) Reminders work and pay for themselves: 4.6 points fewer misses, SAR 31 per extra visit against a SAR 60 ceiling (F01, F02, F13) Two risks have a plan: a phone call for patients without a mobile, and a monthly check of the effect (F05, F10)",
+      "text": "Group the reasons Three points answer \"why should I believe the headline?\" The problem is large and steady: 5,901 missed slots in 2025 in six clinics (F11, F04) Reminders work and pay for themselves: 4.6 points fewer misses, SAR 31 per extra visit against a SAR 60 ceiling (F01, F02, F13) Two risks have a plan: a phone call for patients without a mobile, and a monthly check of the effect (F05, F10) The headline and its three points are the storyline.",
       "href": "../slides/day1.html#three-points"
     },
     {
       "deck": "day1",
       "id": "mece",
-      "n": 40,
+      "n": 42,
       "session": 4,
       "title": "Points that do not overlap and together leave nothing out",
       "text": "Grouping rules Points that do not overlap and together leave nothing out No finding sits under two points Every claim supports some point No discarded finding comes back Points ordered the way the decision maker will ask The name for it. Mutually exclusive, collectively exhaustive (MECE). Use the idea, not the jargon, with your readers.",
@@ -372,7 +390,7 @@
     {
       "deck": "day1",
       "id": "peer-test",
-      "n": 41,
+      "n": 43,
       "session": 4,
       "title": "If a peer cannot repeat it after one reading, it is not finished",
       "text": "Testing a storyline If a peer cannot repeat it after one reading, it is not finished 30 seconds the peer reads the headline and points → Hide it they say back what to do and why → Compare was the action kept? a number? Usual result. The action survives; the numbers do not. Keep one number in the headline, rounded, with its unit.",
@@ -381,7 +399,7 @@
     {
       "deck": "day1",
       "id": "tutor-feedback",
-      "n": 42,
+      "n": 44,
       "session": 4,
       "title": "The tutor comments on your draft; it does not write it",
       "text": "AI-tutor The tutor comments on your draft; it does not write it You are a tutor for analysts learning to brief decision makers. Give at most five short bullet points of feedback. Do not rewrite it. Never add a number that is not in the draft. Runs on a free hosted model when a key is set Without one, a rule-based stand-in checks length, units and jargon, and says it is a stand-in You decide what to change",
@@ -390,7 +408,7 @@
     {
       "deck": "day1",
       "id": "check-answer-first",
-      "n": 43,
+      "n": 45,
       "session": 4,
       "title": "Which opening sentence is answer first?",
       "text": "Checkpoint Which opening sentence is answer first? You have ten minutes with the executive committee. Which first sentence follows the answer-first structure? We ran a 12-week randomised pilot on 5,012 appointments. One outpatient appointment in five is missed. Send a reminder before every appointment: it cut misses by 4.6 points. Should we buy the reminder platform for every clinic?",
@@ -399,7 +417,7 @@
     {
       "deck": "day1",
       "id": "lab-1-4",
-      "n": 44,
+      "n": 46,
       "session": 4,
       "title": "Headline and three points",
       "text": "Lab 1.4 · 25 min Headline and three points Write the situation, complication, question and answer, a headline of 30 words or fewer and three supporting points with their findings, then test them on a peer. Open in Colab Situation, complication, question, answer 5 min Write the headline 5 min Group three supporting points with their findings 7 min Peer test: can they repeat it after one reading? 5 min Tutor feedback and one revision 3 min ✱ Stretch: The same storyline for the finance director in 50 words",
@@ -408,7 +426,7 @@
     {
       "deck": "day1",
       "id": "wrap-up",
-      "n": 45,
+      "n": 47,
       "session": 4,
       "title": "Three things to keep",
       "text": "Day 1 · wrap-up Three things to keep Frame first Who decides, between which options, by which test, and what would change your mind. Sort with reasons Claims carry the recommendation; every discard has its reason written down. Answer first A headline a reader could act on alone, then three points they can repeat.",
@@ -417,7 +435,7 @@
     {
       "deck": "day1",
       "id": "next",
-      "n": 46,
+      "n": 48,
       "session": 4,
       "title": "Day 2: Make it clear",
       "text": "Next Day 2: Make it clear Tomorrow the storyline gets its charts and its uncertainty in plain words. Finish any lab at home; each one starts from supplied files.",
@@ -473,8 +491,8 @@
       "id": "recap-marks-encodings",
       "n": 6,
       "session": 1,
-      "title": "You chose and built the chart in DS-203; here it has to carry a decision",
-      "text": "Recall from DS-203 You chose and built the chart in DS-203; here it has to carry a decision Chart type, order, baseline and colour are DS-203 choices: Lab 2.1 gives you those parts ready made This session adds what a decision maker needs on top: a title that states the finding, a reference line the decision uses, and a labelled break where the measure changed The labs use Vega-Altair; ggplot2 or a business intelligence tool work the same way",
+      "title": "A correct chart needs up to three additions before it can carry a decision",
+      "text": "From correct to ready A correct chart needs up to three additions before it can carry a decision Recap. Building a chart means choosing its type, order, zero line and colours. Lab 2.1 gives you those ready made. A title that states the finding A line at the value the decision compares against A gap in the series where the measure itself changed The labs use Vega-Altair; ggplot2 or a business intelligence tool work the same way.",
       "href": "../slides/day2.html#recap-marks-encodings"
     },
     {
@@ -482,8 +500,8 @@
       "id": "lead-chart-before",
       "n": 7,
       "session": 1,
-      "title": "The analysts' lead-time chart is correct, and still leaves the reader two questions",
-      "text": "The analysts' chart The analysts' lead-time chart is correct, and still leaves the reader two questions What is the finding? The title names two variables Is 27% high? Nothing on the chart says what a normal rate is",
+      "title": "This chart is correct. Which of the three additions does it need?",
+      "text": "The analysts' chart This chart is correct. Which of the three additions does it need? What is the finding? The title names two variables Is 27% high? Nothing on the chart says what a normal rate is",
       "href": "../slides/day2.html#lead-chart-before"
     },
     {
@@ -492,7 +510,7 @@
       "n": 8,
       "session": 1,
       "title": "Write the finding in the title, with its number",
-      "text": "The single biggest change Write the finding in the title, with its number Before: names variables After: states the finding no_show_rate by lead_band Appointments booked over 30 days ahead were missed 27.4% of the time, well above the 19.7% average missed_rate by month The July jump is a new definition of missed, not more patients missing The subtitle says what is measured: the comparison, the population, the year. Compute first, then title: a title that states what the chart does not show is contradicted in front of the committee.",
+      "text": "The single biggest change Write the finding in the title, with its number Before: names variables no_show_rate by lead_band After: states the finding Appointments booked over 30 days ahead were missed 27.4% of the time, well above the 19.7% average The subtitle says what is measured: the comparison, the population, the year Compute first, then title: the committee will check the title against the chart",
       "href": "../slides/day2.html#title-states-finding"
     },
     {
@@ -501,7 +519,7 @@
       "n": 9,
       "session": 1,
       "title": "A reference line puts on the chart the value the decision compares against",
-      "text": "Compared with what? A reference line puts on the chart the value the decision compares against Kind In this case What it lets the reader say Average or baseline The cluster's 2025 rate, 19.7% Which groups are above normal Target or threshold Finance's SAR 60 ceiling; the 2.4-point break-even Whether the option passes Event The month the booking system changed Why the series moves there Thin and dashed, in grey: it is context, not data Labelled on the chart with what it is and its value, never in a legend Only lines the decision uses: a round number nobody chose tells a story you did not compute",
+      "text": "Compared with what? A reference line puts on the chart the value the decision compares against Kind In this case What it lets the reader say Average or baseline The cluster's 2025 rate, 19.7% Which groups are above normal Target or threshold Finance's SAR 60 ceiling Whether the option passes Event The week the reminders start Why the series moves there Thin and dashed, in grey: it is context, not data Labelled on the chart with what it is and its value, never in a legend Only lines the decision uses: a round number nobody chose tells a story you did not compute",
       "href": "../slides/day2.html#reference-lines"
     },
     {
@@ -510,7 +528,7 @@
       "n": 10,
       "session": 1,
       "title": "Same bars: a finding title and the average the reader compares against",
-      "text": "Lab 2.1, the lead-time chart Same bars: a finding title and the average the reader compares against",
+      "text": "The booking chart, rebuilt Same bars: a finding title and the average the reader compares against",
       "href": "../slides/day2.html#lead-chart-after"
     },
     {
@@ -518,8 +536,8 @@
       "id": "series-break-before",
       "n": 11,
       "session": 1,
-      "title": "The monthly report says missed appointments jumped in July",
-      "text": "The cluster's monthly report The monthly report says missed appointments jumped in July 20.0% in June, 24.3% in July: a rise of 4.3 points One line, so it reads as one measure Nothing on the chart says what happened in July",
+      "title": "What will the committee conclude from this report?",
+      "text": "The cluster's monthly report What will the committee conclude from this report? 20.0% in June, 24.3% in July: a rise of 4.3 points One joined line, so it reads as one measure: more patients are missing appointments Nothing on the chart says what happened in July",
       "href": "../slides/day2.html#series-break-before"
     },
     {
@@ -536,8 +554,8 @@
       "id": "series-break-after",
       "n": 13,
       "session": 1,
-      "title": "Break the line where the measure changed, and label the break",
-      "text": "Lab 2.1, the report rebuilt Break the line where the measure changed, and label the break",
+      "title": "A series break is a labelled gap in the line where the measure changed",
+      "text": "The report, rebuilt A series break is a labelled gap in the line where the measure changed",
       "href": "../slides/day2.html#series-break-after"
     },
     {
@@ -581,8 +599,8 @@
       "id": "pilot-by-block",
       "n": 18,
       "session": 2,
-      "title": "The gap between the arms was 6.2, 5.7 and then 1.9 points",
-      "text": "Lab 2.2, computed from the pilot The gap between the arms was 6.2, 5.7 and then 1.9 points Block No reminder With a reminder Gap Weeks 1-4 18.7% 12.5% 6.2 Weeks 5-8 19.1% 13.4% 5.7 Weeks 9-12 17.9% 16.0% 1.9",
+      "title": "Why did the gap narrow: which of the two arms moved?",
+      "text": "The pilot in numbers Why did the gap narrow: which of the two arms moved? Block No reminder With a reminder Gap Weeks 1-4 18.7% 12.5% 6.2 Weeks 5-8 19.1% 13.4% 5.7 Weeks 9-12 17.9% 16.0% 1.9 Both moved: with a reminder 2.6 points up, without one 1.2 points down.",
       "href": "../slides/day2.html#pilot-by-block"
     },
     {
@@ -590,8 +608,8 @@
       "id": "direct-labels",
       "n": 19,
       "session": 2,
-      "title": "Label the lines where they end, and drop the legend",
-      "text": "Legends make readers look away Label the lines where they end, and drop the legend With a legend eye on the line, then the legend, then back to the line → Direct labels the name and the last value sit at the end of each line Bonus. Direct labels do not depend on telling colours apart.",
+      "title": "A direct label names each line where it ends, so the legend can go",
+      "text": "Labels A direct label names each line where it ends, so the legend can go With a legend eye on the line, then the legend, then back to the line → Direct labels the name and the last value sit at the end of each line Bonus. Direct labels do not depend on telling colours apart.",
       "href": "../slides/day2.html#direct-labels"
     },
     {
@@ -599,8 +617,8 @@
       "id": "one-colour",
       "n": 20,
       "session": 2,
-      "title": "The reminder line in colour, the comparison in grey",
-      "text": "Colour is emphasis The reminder line in colour, the comparison in grey The subject The line the message is about: a strong colour, thicker The comparison Grey: present, readable, quiet The annotation One accent, at the point that matters",
+      "title": "Three roles on the chart, three treatments",
+      "text": "Colour is emphasis Three roles on the chart, three treatments The subject The reminder line, the one the message is about: a strong colour, thicker The comparison The line without a reminder, in grey: present, readable, quiet The annotation A short note on the chart: one accent, at the point that matters",
       "href": "../slides/day2.html#one-colour"
     },
     {
@@ -609,7 +627,7 @@
       "n": 21,
       "session": 2,
       "title": "One annotation, at the moment the message is about",
-      "text": "Lab 2.2, the English version One annotation, at the moment the message is about",
+      "text": "The pilot chart in English One annotation, at the moment the message is about",
       "href": "../slides/day2.html#pilot-chart-annotated"
     },
     {
@@ -627,7 +645,7 @@
       "n": 23,
       "session": 2,
       "title": "The same chart for an Arabic reader, with the same numbers",
-      "text": "Lab 2.2, the Arabic version The same chart for an Arabic reader, with the same numbers",
+      "text": "The pilot chart in Arabic The same chart for an Arabic reader, with the same numbers",
       "href": "../slides/day2.html#pilot-chart-arabic"
     },
     {
@@ -662,8 +680,8 @@
       "id": "interval-answers-how-sure",
       "n": 27,
       "session": 3,
-      "title": "4.6 points fewer misses, and the interval says how sure: 2.5 to 6.6",
-      "text": "What the analysis gives you 4.6 points fewer misses, and the interval says how sure: 2.5 to 6.6 18.6% missed without a reminder 14.0% missed with a reminder 2.5 to 6.6 points fewer, 95% interval",
+      "title": "The pilot found 4.6 points fewer misses. Could the true effect be 3? Could it be 1?",
+      "text": "What the analysis gives you The pilot found 4.6 points fewer misses. Could the true effect be 3? Could it be 1? 18.6% missed without a reminder 14.0% missed with a reminder 2.5 to 6.6 points fewer, 95% interval An effect of 3 points fits the data; 1 point does not.",
       "href": "../slides/day2.html#interval-answers-how-sure"
     },
     {
@@ -671,8 +689,8 @@
       "id": "two-methods-agree",
       "n": 28,
       "session": 3,
-      "title": "A bootstrap gives the same range: the method is not the message",
-      "text": "Where the interval comes from A bootstrap gives the same range: the method is not the message Method Interval, points Normal approximation 2.5 to 6.6 Bootstrap, 4,000 resamples 2.6 to 6.5 Resampling each arm with replacement, the middle 95% of the differences (DS-201).",
+      "title": "Does a second method give the same range?",
+      "text": "Where the interval comes from Does a second method give the same range? Recap. A bootstrap draws new samples from the data itself, with replacement, many times, and keeps the middle 95% of the results. Method Interval, points Formula (normal approximation) 2.5 to 6.6 Bootstrap, 4,000 resamples 2.6 to 6.5 The method is not the message.",
       "href": "../slides/day2.html#two-methods-agree"
     },
     {
@@ -680,8 +698,8 @@
       "id": "natural-frequencies",
       "n": 29,
       "session": 3,
-      "title": "Say it as people out of a group: about 5 fewer missed in every 100",
-      "text": "Natural frequencies Say it as people out of a group: about 5 fewer missed in every 100 19 in 100 missed without a reminder 14 in 100 missed with a reminder 3 to 7 fewer in every 100, the range Per 1,000 appointments: 186 and 140 missed, 46 fewer (between 25 and 66).",
+      "title": "How would you say this result without a percentage?",
+      "text": "For a reader who is not an analyst How would you say this result without a percentage? 18.6% missed without a reminder, 14.0% with one; 4.6 points fewer (2.5 to 6.6). 19 in 100 missed without a reminder 14 in 100 missed with a reminder 3 to 7 fewer in every 100, the range around 5 A count of cases out of a stated group is a natural frequency. Per 1,000 appointments: 186 and 140 missed, 46 fewer (between 25 and 66).",
       "href": "../slides/day2.html#natural-frequencies"
     },
     {
@@ -689,8 +707,8 @@
       "id": "verbal-probability",
       "n": 30,
       "session": 3,
-      "title": "\"Likely\" meant anything from 40% to 90% to the same 46 readers",
-      "text": "Words readers misread \"Likely\" meant anything from 40% to 90% to the same 46 readers Phrase Median answer Middle 80% of answers Almost certainly 95% 85% to 99% Likely 70% 60% to 86% We believe 70% 50% to 85% We doubt 25% 9% to 43% Unlikely 20% 9% to 35%",
+      "title": "What percentage does \"likely\" mean to you?",
+      "text": "Words for chance What percentage does \"likely\" mean to you? Phrase Median answer Middle 80% of answers Almost certainly 95% 85% to 99% Likely 70% 60% to 86% We believe 70% 50% to 85% We doubt 25% 9% to 43% Unlikely 20% 9% to 35% The full range for \"likely\", from 46 readers: 40% to 90%. Give the number, not the word.",
       "href": "../slides/day2.html#verbal-probability"
     },
     {
@@ -699,7 +717,7 @@
       "n": 31,
       "session": 3,
       "title": "\"A 25% reduction\" and \"4.6 points fewer\" are the same result; lead with the one people can picture",
-      "text": "Absolute and relative \"A 25% reduction\" and \"4.6 points fewer\" are the same result; lead with the one people can picture Relative 25% fewer missed appointments. Sounds large; hides that the start was 18.6%. Absolute From about 19 to about 14 in every 100. The reader sees the start and the end. Rule. Absolute first, in natural frequencies. Add the relative figure only if someone asks for it.",
+      "text": "Two ways to state one change \"A 25% reduction\" and \"4.6 points fewer\" are the same result; lead with the one people can picture Relative The fall as a share of the start: 25% fewer missed. Sounds large; hides that the start was 18.6%. Absolute The fall itself: from about 19 to about 14 in every 100. The reader sees the start and the end. Rule. Absolute first, in natural frequencies. Add the relative figure only if someone asks for it.",
       "href": "../slides/day2.html#absolute-before-relative"
     },
     {
@@ -708,7 +726,7 @@
       "n": 32,
       "session": 3,
       "title": "58 words a chief executive can restate after one reading",
-      "text": "Lab 2.3, the reference paragraph 58 words a chief executive can restate after one reading Without a reminder, about 19 in every 100 appointments were missed; with a text reminder, about 14. So reminders saved about 5 appointments in every 100. The true saving could be as low as 3 or as high as 7 in every 100. Even at the low end, the cost per extra visit stays under the finance ceiling. No \"confidence interval\", no \"percentage points\", no \"significant\" The range as two numbers, and what the range means for the decision",
+      "text": "The reference paragraph 58 words a chief executive can restate after one reading Without a reminder, about 19 in every 100 appointments were missed; with a text reminder, about 14. So reminders saved about 5 appointments in every 100. The true saving could be as low as 3 or as high as 7 in every 100. Even at the low end, the cost per extra visit stays under the finance ceiling. No \"confidence interval\", no \"percentage points\", no \"significant\" The range as two numbers, and what the range means for the decision",
       "href": "../slides/day2.html#the-paragraph"
     },
     {
@@ -717,7 +735,7 @@
       "n": 33,
       "session": 3,
       "title": "The test is whether a non-specialist restates it correctly, against a timer",
-      "text": "The evidence for this outcome The test is whether a non-specialist restates it correctly, against a timer Read once 30 seconds, then hide the paragraph → Restate in their own words, timed → Score the saving and a range kept, within a minute",
+      "text": "Does the paragraph work? The test is whether a non-specialist restates it correctly, against a timer Read once 30 seconds, then hide the paragraph → Restate in their own words, timed → Score the saving and a range kept, within a minute",
       "href": "../slides/day2.html#timed-restatement"
     },
     {
@@ -752,8 +770,8 @@
       "id": "assumptions-under-it",
       "n": 37,
       "session": 4,
-      "title": "Every recommendation rests on assumptions; list them with the sign that one has failed",
-      "text": "What the recommendation rests on Every recommendation rests on assumptions; list them with the sign that one has failed Assumption You would see, if it were wrong The pilot's effect holds in every clinic The miss rate falls by less than the break-even The effect stops fading The monthly gap keeps shrinking Fee and message price stay as quoted Cost per visit over the ceiling at the same effect Patients without a mobile can be reached Their miss rate rises",
+      "title": "List each assumption with the sign that it has failed",
+      "text": "What the recommendation rests on List each assumption with the sign that it has failed Assumption You would see, if it were wrong The pilot's effect holds in every clinic The miss rate falls by less than 2 points The effect stops fading The monthly gap keeps shrinking Fee and message price stay as quoted Cost per visit over the ceiling at the same effect Patients without a mobile can be reached Their miss rate rises",
       "href": "../slides/day2.html#assumptions-under-it"
     },
     {
@@ -761,8 +779,8 @@
       "id": "break-even",
       "n": 38,
       "session": 4,
-      "title": "Below 2.4 points, each extra visit costs more than SAR 60",
-      "text": "Lab 2.4, from costs.json Below 2.4 points, each extra visit costs more than SAR 60 reminded = 540_000 * mobile_share annual = 640_000 + 0.07 * reminded # SAR per visit = annual / (effect/100 * reminded) breakeven = 100 * annual / (60 * reminded) 2.4 points: the break-even effect 2.5 points: the low end of the pilot's interval",
+      "title": "How small can the effect get before an extra visit costs more than SAR 60?",
+      "text": "Finance's test, turned around How small can the effect get before an extra visit costs more than SAR 60? reminded = 540_000 * mobile_share annual = 640_000 + 0.07 * reminded # SAR per visit = annual / (effect/100 * reminded) breakeven = 100 * annual / (60 * reminded) 2.4 points: the break-even; below it, a visit costs over SAR 60 2.5 points: the low end of the pilot's interval",
       "href": "../slides/day2.html#break-even"
     },
     {
@@ -770,8 +788,8 @@
       "id": "three-scenarios",
       "n": 39,
       "session": 4,
-      "title": "Three scenarios: two pass finance's test, one fails it",
-      "text": "Lab 2.4 Three scenarios: two pass finance's test, one fails it Scenario Effect, points SAR per extra visit The pilot's effect 4.6 31 Low end of the interval 2.5 56 Weeks 9 to 12 only 1.9 76 The ceiling is SAR 60 per extra attended visit.",
+      "title": "Three scenarios: what would each extra visit cost?",
+      "text": "After the rollout Three scenarios: what would each extra visit cost? Scenario Effect, points SAR per extra visit The pilot's effect 4.6 31 Low end of the interval 2.5 56 Weeks 9 to 12 only 1.9 76 The ceiling is SAR 60 per extra attended visit: two scenarios pass finance's test, one fails it.",
       "href": "../slides/day2.html#three-scenarios"
     },
     {
@@ -780,7 +798,7 @@
       "n": 40,
       "session": 4,
       "title": "The cost per extra visit climbs steeply as the effect shrinks",
-      "text": "Lab 2.4 stretch The cost per extra visit climbs steeply as the effect shrinks",
+      "text": "Every scenario on one chart The cost per extra visit climbs steeply as the effect shrinks",
       "href": "../slides/day2.html#cost-curve"
     },
     {
@@ -788,8 +806,8 @@
       "id": "who-could-be-harmed",
       "n": 41,
       "session": 4,
-      "title": "The patients the pilot could not include are the ones most likely to miss",
-      "text": "Who could be harmed The patients the pilot could not include are the ones most likely to miss 11.9% of 2025 appointments had no registered mobile 24.0% of their appointments were missed 31.4% of appointments for patients aged 60 or over had no mobile",
+      "title": "A text cannot reach a patient with no mobile: how many are they?",
+      "text": "Who could be harmed A text cannot reach a patient with no mobile: how many are they? 11.9% of 2025 appointments had no registered mobile 31.4% of appointments for patients aged 60 or over had no mobile 24.0% of appointments with no mobile were missed The patients the pilot could not include already miss more than most.",
       "href": "../slides/day2.html#who-could-be-harmed"
     },
     {
@@ -797,8 +815,8 @@
       "id": "protection-costs",
       "n": 42,
       "session": 4,
-      "title": "A phone call in place of the text adds about SAR 289,000 a year",
-      "text": "Protecting them has a price A phone call in place of the text adds about SAR 289,000 a year Reminders alone: SAR 673,302 a year With a call for every appointment without a mobile: SAR 962,715 a year The pilot cannot say whether calls cut misses: that is a limit to state, not to hide",
+      "title": "What would it add, each year, to phone the patients a text cannot reach?",
+      "text": "Protecting them has a price What would it add, each year, to phone the patients a text cannot reach? Reminders alone: SAR 673,302 a year With the calls: SAR 962,715 a year, about SAR 289,000 more The pilot cannot say whether calls cut misses: that is a limit to state, not to hide",
       "href": "../slides/day2.html#protection-costs"
     },
     {
@@ -806,8 +824,8 @@
       "id": "reversal-statement",
       "n": 43,
       "session": 4,
-      "title": "Say in advance what result would make you change your recommendation",
-      "text": "The sentence that makes you credible Say in advance what result would make you change your recommendation If, after rollout, reminders cut missed appointments by less than 2.4 points for two months in a row, the cost per extra visit is over SAR 60 and we would return to the committee to narrow reminders to appointments booked over 30 days ahead. The measure, the threshold, and what you would do It goes into the memo's \"What we will monitor\"",
+      "title": "A reversal statement says in advance what result would change your recommendation",
+      "text": "The sentence that makes you credible A reversal statement says in advance what result would change your recommendation If, after rollout, reminders cut missed appointments by less than 2.4 points for two months in a row, the cost per extra visit is over SAR 60 and we would return to the committee to narrow reminders to appointments booked over 30 days ahead. The measure, the threshold, and what you would do It goes into the memo's \"What we will monitor\"",
       "href": "../slides/day2.html#reversal-statement"
     },
     {
@@ -815,8 +833,8 @@
       "id": "mix-shift-total",
       "n": 44,
       "session": 4,
-      "title": "The total can rise while every kind of booking is missed less",
-      "text": "Recall from DS-203: when the total reverses The total can rise while every kind of booking is missed less Booked ahead Share, Q4 2025 Missed, Q4 2025 Share, Q1 2026 Missed, Q1 2026 Under 7 days 24.7% 11.9% 14.0% 11.0% 7 to 14 days 25.5% 18.0% 17.0% 16.7% 15 to 30 days 27.9% 21.0% 24.0% 19.5% Over 30 days 21.9% 27.2% 45.0% 25.3% All appointments 100% 19.3% 100% 20.4% Every band fell by 0.9 to 1.9 points. The total rose 1.1 points, because bookings over 30 days ahead, the ones missed most, went from about a fifth of appointments to almost half.",
+      "title": "The total rose from 19.3% to 20.4%. Are the reminders failing?",
+      "text": "After the first quarter of phase one The total rose from 19.3% to 20.4%. Are the reminders failing? Booked ahead Share, Q4 2025 Missed, Q4 2025 Share, Q1 2026 Missed, Q1 2026 Under 7 days 24.7% 11.9% 14.0% 11.0% 7 to 14 days 25.5% 18.0% 17.0% 16.7% 15 to 30 days 27.9% 21.0% 24.0% 19.5% Over 30 days 21.9% 27.2% 45.0% 25.3% All appointments 100% 19.3% 100% 20.4% Every band fell by 0.9 to 1.9 points. The total rose 1.1 points, because bookings over 30 days ahead, the ones missed most, went from about a fifth of appointments to almost half: a mix shift.",
       "href": "../slides/day2.html#mix-shift-total"
     },
     {
@@ -824,8 +842,8 @@
       "id": "mix-shift-brief",
       "n": 45,
       "session": 4,
-      "title": "Give the like-for-like figure first, then the total and why they differ",
-      "text": "How to brief it Give the like-for-like figure first, then the total and why they differ 18.0% Q1 2026 rates at the Q4 2025 mix, against 19.3% 20.4% the total as recorded: more far-ahead bookings \"Every kind of booking was missed less than last quarter. The overall rate rose because far more appointments are now booked over 30 days ahead, the kind missed most. At last quarter's mix, the rate fell from 19.3% to 18.0%.\" Compute the like-for-like figure: this quarter's rates weighted by the earlier quarter's shares Show the parts beside the total, and name what moved the mix",
+      "title": "How would you say this to the committee in two sentences?",
+      "text": "How to brief it How would you say this to the committee in two sentences? 18.0% like for like: Q1 2026 rates at the Q4 2025 mix, against 19.3% 20.4% the total as recorded: more far-ahead bookings \"Every kind of booking was missed less than last quarter. The overall rate rose because far more appointments are now booked over 30 days ahead, the kind missed most. At last quarter's mix, the rate fell from 19.3% to 18.0%.\" Compute the like-for-like figure: this quarter's rates weighted by the earlier quarter's shares Show the parts beside the total, and name what moved the mix",
       "href": "../slides/day2.html#mix-shift-brief"
     },
     {
@@ -879,7 +897,7 @@
       "n": 2,
       "session": 0,
       "title": "Brief and defend",
-      "text": "Today Brief and defend Session 1 · The two-page memo A memo the decision maker can act on: recommendation, evidence, uncertainty, alternatives, what to monitor, limits Session 2 · Significance, value and the stated objective A clear effect can be worth less than it costs and an unclear one can be a good bet; decide on expected value, measured on what the decision maker asked for Session 3 · Spoken briefings A briefing is not the memo read aloud: answer first, signposts, timing, and saying what is not known Session 4 · Handling hard questions Answer, evidence, limit; and when the evidence cannot answer, say so and say how you would find out",
+      "text": "Today Brief and defend Session 1 · The two-page memo A memo the decision maker can act on: recommendation, evidence, uncertainty, alternatives, what to monitor, limits Session 2 · Significance, value and the stated objective Is a clear effect worth its cost, and did the pilot measure what the decision maker asked for? Decide on expected value Session 3 · Spoken briefings A briefing is not the memo read aloud: answer first, signposts, timing, and saying what is not known Session 4 · Handling hard questions Answer, evidence, limit; and when the evidence cannot answer, say so and say how you would find out",
       "href": "../slides/day3.html#agenda"
     },
     {
@@ -915,7 +933,7 @@
       "n": 6,
       "session": 1,
       "title": "The first paragraph must be enough to decide",
-      "text": "Section 1, from the reference memo The first paragraph must be enough to decide Buy the text-reminder platform and send a reminder before every outpatient appointment, in two phases, with a phone call for patients who have no registered mobile. In the pilot, reminders cut missed appointments by 4.6 points, at about SAR 31 per extra attended visit, under finance's ceiling of SAR 60. We will check the effect every month and return to the committee if it falls below 2.4 points. The action first; then the one number, the cost against the test, the protection, the condition",
+      "text": "Section 1, from the reference memo The first paragraph must be enough to decide Buy the text-reminder platform and send a reminder before every outpatient appointment, in two phases, with a phone call for patients who have no registered mobile. In the pilot, reminders cut missed appointments by 4.6 points, at about SAR 31 per extra attended visit, under finance's ceiling of SAR 60. We will check the effect every month and return to the committee if it falls below 2.4 points. Action first; then one number, the cost against the test, the protection, the condition",
       "href": "../slides/day3.html#recommendation-leads"
     },
     {
@@ -932,8 +950,8 @@
       "id": "number-ledger",
       "n": 8,
       "session": 1,
-      "title": "Every number in the memo comes from one list, with its unit and its source",
-      "text": "The number ledger Every number in the memo comes from one list, with its unit and its source name value unit source effect_pp 4.6 points F01 cost_per_visit 31 SAR F02; costs.json breakeven_pp 2.4 points costs.json; computed nomobile_share 11.9 % F05 Four of the 52 rows of labs/data/ledger.csv.",
+      "title": "Every number in the memo comes from one list, with unit and source",
+      "text": "The number ledger Every number in the memo comes from one list, with unit and source name value unit source effect_pp 4.6 points F01 cost_per_visit 31 SAR F02; costs.json breakeven_pp 2.4 points costs.json; computed nomobile_share 11.9 % F05 Four of the 52 rows of labs/data/ledger.csv.",
       "href": "../slides/day3.html#number-ledger"
     },
     {
@@ -941,8 +959,8 @@
       "id": "trace-every-number",
       "n": 9,
       "session": 1,
-      "title": "Trace every number before anyone else reads the draft",
-      "text": "Lab 3.1, step 4 Trace every number before anyone else reads the draft draft = rec + \"\\n\" + \"\\n\".join(ev) missing = U.untraced(draft) U.check(not missing, \"every number is in the ledger\") Lists each number with the ledger entry it matches A number with no match is a typo, a rounding the ledger lacks, or a number nobody approved Fix it, or add it to the ledger with its source: never leave it untraced",
+      "title": "Trace every number in the draft to the ledger",
+      "text": "Before anyone else reads the draft Trace every number in the draft to the ledger draft = rec + \"\\n\" + \"\\n\".join(ev) missing = U.untraced(draft) U.check(not missing, \"every number is in the ledger\") Lists each number with the ledger entry it matches No match: a typo, a rounding the ledger lacks, or a number nobody approved Fix it, or add it to the ledger with its source",
       "href": "../slides/day3.html#trace-every-number"
     },
     {
@@ -950,8 +968,8 @@
       "id": "monitor-and-limits",
       "n": 10,
       "session": 1,
-      "title": "What you will monitor, and who could be harmed, are part of the recommendation",
-      "text": "Sections 5 and 6 What you will monitor, and who could be harmed, are part of the recommendation Monitor The monthly gap between clinics with and without reminders in phase one; review below 2.4 points two months running. The miss rate of patients without a mobile (24.0% in 2025) must not rise. Limits and harm 11.9% of appointments had no mobile; the pilot could not include them. Calls cost about SAR 289,413 a year and are untested. Dermatology: too few to decide.",
+      "title": "What you will monitor and who could be harmed belong in the recommendation",
+      "text": "Sections 5 and 6 What you will monitor and who could be harmed belong in the recommendation Monitor The monthly gap between clinics with and without reminders in phase one; review below 2.4 points two months running. The miss rate of patients without a mobile (24.0% in 2025) must not rise. Limits and harm 11.9% of appointments had no mobile; the pilot could not include them. Calls cost SAR 289,413 a year and are untested. Dermatology: too few to decide.",
       "href": "../slides/day3.html#monitor-and-limits"
     },
     {
@@ -959,8 +977,8 @@
       "id": "two-pages",
       "n": 11,
       "session": 1,
-      "title": "Two pages forces the choices a decision maker would otherwise make for you",
-      "text": "The limit is the point Two pages forces the choices a decision maker would otherwise make for you 578 words in the reference memo 6 sections 0 numbers outside the ledger What goes wrong. Filling two pages because they are there. The limit is a ceiling, not a target.",
+      "title": "Two pages force the choices a decision maker would otherwise make",
+      "text": "The limit is the point Two pages force the choices a decision maker would otherwise make 578 words in the reference memo 6 sections 0 numbers outside the ledger What goes wrong. Filling two pages because they are there.",
       "href": "../slides/day3.html#two-pages"
     },
     {
@@ -995,8 +1013,8 @@
       "id": "breakeven-recall",
       "n": 15,
       "session": 2,
-      "title": "The memo's cost line clears yesterday's break-even by 0.1 points",
-      "text": "Recall from Day 2 The memo's cost line clears yesterday's break-even by 0.1 points 2.4 points: below it, an extra visit costs over SAR 60 2.5 to 6.6 points fewer missed appointments, the pilot's range SAR 31 per extra visit in the Session 1 memo Two checks: is a clear result a good buy, and was the right thing measured?",
+      "title": "Even at its low end, the pilot only just clears yesterday's break-even",
+      "text": "Before the memo goes out Even at its low end, the pilot only just clears yesterday's break-even 2.4 points: below it, an extra visit costs over SAR 60 2.5 to 6.6 points fewer missed appointments, the pilot's range SAR 31 per extra visit in the Session 1 memo Two checks: is a clear result a good buy, and was the right thing measured?",
       "href": "../slides/day3.html#breakeven-recall"
     },
     {
@@ -1005,7 +1023,7 @@
       "n": 16,
       "session": 2,
       "title": "Significance asks \"is it zero?\"; value asks \"is it worth what it costs?\"",
-      "text": "Builds on DS-201: practical significance Significance asks \"is it zero?\"; value asks \"is it worth what it costs?\" Significance Whether the interval excludes zero. \"p < 0.05\" is a convention about chance, not about price or size. Value The gain times what one unit is worth, minus the cost, across the whole interval. Rule. Decide on expected value, with the interval beside it, not on p < 0.05.",
+      "text": "Two questions about one result Significance asks \"is it zero?\"; value asks \"is it worth what it costs?\" Significance The interval excludes zero. The p-value says how rare data like this would be if there were no effect; p < 0.05 is a convention about chance, not price or size. Value The gain times what one unit is worth, minus the cost, across the whole interval. Rule. Decide on value, with the interval beside it, not on p < 0.05.",
       "href": "../slides/day3.html#significance-vs-value"
     },
     {
@@ -1013,8 +1031,8 @@
       "id": "clear-not-worth-it",
       "n": 17,
       "session": 2,
-      "title": "Clear but not worth it: reminders for far-ahead bookings only",
-      "text": "Lab 3.2, step 1 Clear but not worth it: reminders for far-ahead bookings only 5.8 points fewer missed (0.9 to 10.8): clearly above zero 22.0% of appointments are booked over 30 days ahead SAR 106 per extra visit, against a ceiling of SAR 60 A fixed fee over a fifth of the reminders: almost twice the ceiling per visit.",
+      "title": "Remind only the bookings made over 30 days ahead. Would you buy it?",
+      "text": "One of the alternatives Remind only the bookings made over 30 days ahead. Would you buy it? 5.8 points fewer missed (0.9 to 10.8) 22.0% of appointments are booked over 30 days ahead SAR 106 per extra visit, against a ceiling of SAR 60 Clear, but not worth it. The fixed fee falls on a fifth of the reminders: almost twice the ceiling per visit.",
       "href": "../slides/day3.html#clear-not-worth-it"
     },
     {
@@ -1022,8 +1040,8 @@
       "id": "unclear-worth-it",
       "n": 18,
       "session": 2,
-      "title": "Unclear but worth it: the next message in Dermatology",
-      "text": "Lab 3.2, step 2 Unclear but worth it: the next message in Dermatology Dermatology alone: 0.3 points, between −8.1 and 8.8. Not significant With the platform bought, one more message costs SAR 0.07 It pays above 0.07 / 60 = 0.12 points SAR 70 of messages per 1,000 appointments SAR 2,760 of visits per 1,000, if it behaves like the cluster",
+      "title": "What would leaving Dermatology out of the rollout save?",
+      "text": "A clinic with an unclear result What would leaving Dermatology out of the rollout save? Dermatology alone: 0.3 points, between −8.1 and 8.8. Not significant With the platform bought, one more message costs SAR 0.07 It pays above 100 × 0.07 / 60 = 0.12 points SAR 70 of messages per 1,000 appointments SAR 2,760 of visits per 1,000, if it behaves like the cluster Unclear, but worth it.",
       "href": "../slides/day3.html#unclear-worth-it"
     },
     {
@@ -1031,8 +1049,8 @@
       "id": "expected-value",
       "n": 19,
       "session": 2,
-      "title": "Expected value and the chance of a loss use the whole interval",
-      "text": "Builds on DS-201: expected value Expected value and the chance of a loss use the whole interval net = 60 * gain / 100 * reminders - annual_cost g = rng.normal(gain, se, 10_000) # plausible gains loss = ((60 * g / 100 * reminders - annual_cost) < 0).mean() Expected net value: the net value at the estimate Chance of a loss: the share of plausible gains below the break-even On missed appointments: about SAR 630,000 a year; 2 chances in 100 of a loss",
+      "title": "How much is the option worth on average, and how often would it lose money?",
+      "text": "The whole interval, priced How much is the option worth on average, and how often would it lose money? Recap. An expected value is the average result over everything that could happen, weighted by chance. net = 60 * gain / 100 * reminders - annual_cost # se: the spread behind the interval g = rng.normal(gain, se, 10_000) # plausible gains loss = ((60 * g / 100 * reminders - annual_cost) < 0).mean() Expected net value: the net value at the estimate Chance of a loss: the share of plausible gains below the break-even On missed appointments: about SAR 630,000 a year; 2 chances in 100 of a loss",
       "href": "../slides/day3.html#expected-value"
     },
     {
@@ -1040,8 +1058,8 @@
       "id": "stated-objective",
       "n": 20,
       "session": 2,
-      "title": "The committee asked for visits; the pilot reported missed appointments",
-      "text": "Measure what was asked The committee asked for visits; the pilot reported missed appointments The proxy The missed-appointment rate: easy to count, and the pilot's headline. The stated objective Slots that served a patient: the booked patient came, or the slot went to someone else. Finance pays per visit. What goes wrong. A reminder turns a miss into a cancellation; if nobody takes the slot, no extra patient is seen.",
+      "title": "Did the pilot report what the committee asked for?",
+      "text": "Back to the request Did the pilot report what the committee asked for? The proxy A measure that stands in for the real one. Here the miss rate: easy to count, and the pilot's headline. The stated objective What the decision maker asked for. Here slots that served a patient: the booked patient came, or the slot went to someone else. What goes wrong. A reminder turns a miss into a cancellation; if nobody takes the slot, no extra patient is seen.",
       "href": "../slides/day3.html#stated-objective"
     },
     {
@@ -1049,8 +1067,8 @@
       "id": "proxy-moved-more",
       "n": 21,
       "session": 2,
-      "title": "Missed appointments fell 4.6 points; slots that served a patient rose 3.2",
-      "text": "Lab 3.2, step 3 Missed appointments fell 4.6 points; slots that served a patient rose 3.2 In the pilot Without a reminder With a reminder Missed 18.6% 14.0% Cancelled ahead 2.1% 6.1% The booked patient came 79.3% 79.9% Slot served a patient 80.6% 83.8% Most of the drop became cancellations, and 62% of cancelled slots were refilled. Gain: 3.2 points (1.1 to 5.3).",
+      "title": "Missed appointments fell 4.6 points. How much did slots that served a patient rise?",
+      "text": "The pilot, counted again Missed appointments fell 4.6 points. How much did slots that served a patient rise? In the pilot Without a reminder With a reminder Missed 18.6% 14.0% Cancelled ahead 2.1% 6.1% The booked patient came 79.3% 79.9% Slot served a patient 80.6% 83.8% The gain is 3.2 points (1.1 to 5.3): most of the drop became cancellations, and 62% of cancelled slots were refilled.",
       "href": "../slides/day3.html#proxy-moved-more"
     },
     {
@@ -1058,8 +1076,8 @@
       "id": "priced-on-objective",
       "n": 22,
       "session": 2,
-      "title": "On slots served: SAR 44 per extra visit, and about a 1 in 5 chance of falling short",
-      "text": "The same option, priced on what was asked On slots served: SAR 44 per extra visit, and about a 1 in 5 chance of falling short Measure Gain, points SAR per extra visit Expected net value a year Chance below break-even Missed appointments 4.6 (2.5 to 6.6) 31 about SAR 630,000 about 2 in 100 Slots that served a patient 3.2 (1.1 to 5.3) 44 about SAR 239,000 about 1 in 5 The decision. Still worth buying, but not safe across the interval: phase one is the test.",
+      "title": "With a gain of 3.2 points, what does a visit cost, and how likely is a loss?",
+      "text": "The same option, priced on what was asked With a gain of 3.2 points, what does a visit cost, and how likely is a loss? Measure Gain, points SAR per extra visit Expected net value a year Chance below break-even Missed appointments 4.6 (2.5 to 6.6) 31 about SAR 630,000 about 2 in 100 Slots that served a patient 3.2 (1.1 to 5.3) 44 about SAR 239,000 about 1 in 5 The decision. Still worth buying, but not safe across the interval: phase one is the test.",
       "href": "../slides/day3.html#priced-on-objective"
     },
     {
@@ -1068,7 +1086,7 @@
       "n": 23,
       "session": 2,
       "title": "What changes in the memo before it goes out",
-      "text": "Lab 3.2, step 5 What changes in the memo before it goes out Section Session 1 draft After the check Evidence 3 SAR 31 per extra visit SAR 44, on slots that served a patient Uncertainty Under the ceiling across the range 1 in 5 chance the gain is below 2.4 points Alternatives Far-ahead only: not priced SAR 106 per extra visit Monitor The miss-rate gap Slots served, and the refill rate The lever: at 90% of cancelled slots refilled, the gain would be about 4.2 points.",
+      "text": "The memo, revised What changes in the memo before it goes out Section Session 1 draft After the check Evidence 3 SAR 31 per extra visit SAR 44, on slots that served a patient Uncertainty Under the ceiling across the range 1 in 5 chance the gain is below 2.4 points Alternatives Far-ahead only: not priced SAR 106 per extra visit Monitor The miss-rate gap Slots served, and the refill rate The lever: at 90% of cancelled slots refilled, the gain would be about 4.2 points.",
       "href": "../slides/day3.html#memo-after-check"
     },
     {
@@ -1104,7 +1122,7 @@
       "n": 27,
       "session": 3,
       "title": "A briefing is not the memo read aloud: a listener cannot go back",
-      "text": "Speaking is a different text A briefing is not the memo read aloud: a listener cannot go back The memo 578 words, six headings, about fifty numbers. The reader skims, rereads, checks a figure. The three-minute briefing 321 words, five signposts, a handful of round numbers, each said in words a listener can hold.",
+      "text": "Speaking is a different text A briefing is not the memo read aloud: a listener cannot go back The memo 578 words, six headings, about fifty numbers. The reader skims, rereads, checks a figure. The three-minute briefing 321 words, a handful of round numbers, and five signposts: spoken words such as \"first\" or \"now the condition\" that tell the listener where you are.",
       "href": "../slides/day3.html#not-the-memo-aloud"
     },
     {
@@ -1113,7 +1131,7 @@
       "n": 28,
       "session": 3,
       "title": "Measure your own speaking rate before you write a timed script",
-      "text": "Lab 3.3, step 1 Measure your own speaking rate before you write a timed script 58 words in the test paragraph 30 s to read it at meeting pace 116 words a minute: 348 words in three minutes",
+      "text": "Timing Measure your own speaking rate before you write a timed script 58 words in the test paragraph 30 s to read it at meeting pace 116 words a minute: 348 words in three minutes",
       "href": "../slides/day3.html#speaking-rate"
     },
     {
@@ -1121,8 +1139,8 @@
       "id": "spoken-structure",
       "n": 29,
       "session": 3,
-      "title": "Answer, three reasons, one condition, the answer again",
-      "text": "A spoken structure Answer, three reasons, one condition, the answer again Answer in the first 30 seconds, with one number → First, second, third one reason and one number each → The condition what you do not know, and how you will find out → Close the answer again, then questions",
+      "title": "One structure carries any short briefing",
+      "text": "A spoken structure One structure carries any short briefing Answer in the first 30 seconds, with one number → First, second, third one reason and one number each → The condition what you do not know, and how you will find out → Close the answer again, then questions",
       "href": "../slides/day3.html#spoken-structure"
     },
     {
@@ -1130,8 +1148,8 @@
       "id": "first-thirty-seconds",
       "n": 30,
       "session": 3,
-      "title": "In 30 seconds the committee knows what you recommend and why it is affordable",
-      "text": "The opening of the reference script In 30 seconds the committee knows what you recommend and why it is affordable \"Chief Executive, my recommendation is to buy the text-reminder platform and send a reminder before every outpatient appointment, in two phases. In our pilot, reminders cut missed appointments by about 5 in every 100. Counting only the slots that served a patient, each extra visit cost about SAR 44, under finance's limit of SAR 60.\"",
+      "title": "The committee hears the recommendation and its price first",
+      "text": "The opening of the reference script The committee hears the recommendation and its price first \"Chief Executive, my recommendation is to buy the text-reminder platform and send a reminder before every outpatient appointment, in two phases. In our pilot, reminders cut missed appointments by about 5 in every 100. Counting only the slots that served a patient, each extra visit cost about SAR 44, under finance's limit of SAR 60.\"",
       "href": "../slides/day3.html#first-thirty-seconds"
     },
     {
@@ -1139,8 +1157,8 @@
       "id": "say-what-is-not-known",
       "n": 31,
       "session": 3,
-      "title": "Name the gap before the panel finds it, and say how you will close it",
-      "text": "Saying what is not known Name the gap before the panel finds it, and say how you will close it \"The effect was smaller in the last four weeks of the pilot. That may be chance, and we do not know yet. So we will check slots served every month, and if the gain falls below 2.4 points two months running, I will come back to this committee.\" Pattern. What we see, what we do not know, what we will do, and when you will hear.",
+      "title": "Name the gap before the panel finds it, and how you will close it",
+      "text": "Saying what is not known Name the gap before the panel finds it, and how you will close it \"The effect was smaller in the last four weeks of the pilot. That may be chance, and we do not know yet. So we will check slots served every month, and if the gain falls below 2.4 points two months running, I will come back to this committee.\" Pattern. What we see, what we do not know, what we will do, and when you will hear.",
       "href": "../slides/day3.html#say-what-is-not-known"
     },
     {
@@ -1149,7 +1167,7 @@
       "n": 32,
       "session": 3,
       "title": "Two peers, a timer and three questions after the briefing",
-      "text": "Lab 3.3, steps 4 and 5 Two peers, a timer and three questions after the briefing What was the recommendation? Which number do you remember? Where did you lose the thread? Pass: within 20 seconds of three minutes, and the recommendation heard correctly.",
+      "text": "Rehearse with listeners Two peers, a timer and three questions after the briefing What was the recommendation? Which number do you remember? Where did you lose the thread? Pass: within 20 seconds of three minutes, and the recommendation heard correctly.",
       "href": "../slides/day3.html#timed-feedback"
     },
     {
@@ -1194,7 +1212,7 @@
       "n": 37,
       "session": 4,
       "title": "Knowing what a question tests tells you which evidence to reach for",
-      "text": "What a challenge tests Knowing what a question tests tells you which evidence to reach for Type Example from the practice set Evidence How sure are you the effect is not just luck? Cost What if the effect is half what the pilot showed? Scope What happens to the patients who have no mobile? Durability Will the effect last after the first months? Alternative Why not remind only appointments booked far ahead? Unanswerable Will this reduce emergency admissions?",
+      "text": "What lies behind a question Knowing what a question tests tells you which evidence to reach for Question from the practice set What it tests How sure are you the effect is not just luck? Evidence What if the effect is half what the pilot showed? Cost What happens to the patients who have no mobile? Scope Will the effect last after the first months? Durability Why not remind only appointments booked far ahead? Alternative Will this reduce emergency admissions? Unanswerable",
       "href": "../slides/day3.html#question-types"
     },
     {
@@ -1211,8 +1229,8 @@
       "id": "evidence-question",
       "n": 39,
       "session": 4,
-      "title": "\"Is it just luck?\" is answered by the design, then the range",
-      "text": "Practice question C1 \"Is it just luck?\" is answered by the design, then the range Answer It is very unlikely to be luck. Evidence Patients were randomised; the effect runs from 2.5 to 6.6 points, all above zero. Limit That rules out chance as the whole story, not a smaller effect after rollout.",
+      "title": "\"How sure are you the effect is not just luck?\"",
+      "text": "A question about the evidence \"How sure are you the effect is not just luck?\" Answer It is very unlikely to be luck. Evidence Patients were randomised; the effect runs from 2.5 to 6.6 points, all above zero. Limit That rules out chance as the whole story, not a smaller effect after rollout.",
       "href": "../slides/day3.html#evidence-question"
     },
     {
@@ -1220,8 +1238,8 @@
       "id": "cannot-be-answered",
       "n": 40,
       "session": 4,
-      "title": "\"We do not know, and here is how we would find out\"",
-      "text": "The question the evidence cannot answer \"We do not know, and here is how we would find out\" \"We do not know. The pilot measured missed outpatient appointments, not admissions, so nothing in it can answer that. We could find out by linking phase one's reminded patients to their emergency visits over the following year, with the data protection officer's approval.\" What goes wrong. A plausible guess dressed as an answer: \"probably, since fewer missed appointments means better care\".",
+      "title": "\"Will this reduce emergency admissions?\"",
+      "text": "The question the evidence cannot answer \"Will this reduce emergency admissions?\" \"We do not know. The pilot measured missed outpatient appointments, not admissions, so nothing in it can answer that. We could find out by linking phase one's reminded patients to their emergency visits over the following year, with the data protection officer's approval.\" What goes wrong. A plausible guess dressed as an answer: \"probably, since fewer missed appointments means better care\".",
       "href": "../slides/day3.html#cannot-be-answered"
     },
     {
@@ -1230,7 +1248,7 @@
       "n": 41,
       "session": 4,
       "title": "Answer the question, not the tone",
-      "text": "When the tone is hard Answer the question, not the tone Repeat the question in neutral words if it helps you and the room Give the direct answer in the first sentence, even if it is \"no\" Do not defend the analysis; show the evidence and its limit Bridge back to the recommendation in one sentence, then stop",
+      "text": "When the tone is hard Answer the question, not the tone Repeat the question in neutral words if it helps Give the direct answer in the first sentence, even if it is \"no\" Do not defend the analysis; show the evidence and its limit Bridge back to the recommendation in one sentence, then stop",
       "href": "../slides/day3.html#hostile-questions"
     },
     {
@@ -1239,7 +1257,7 @@
       "n": 42,
       "session": 4,
       "title": "A second decision: a school-bus routing tool at a regional education directorate",
-      "text": "The capstone case A second decision: a school-bus routing tool at a regional education directorate The tool ran on 36 of 110 bus routes last term One person wants it everywhere, one asks if it pays for its licence, one hears that village rides got longer Twelve findings of mixed value, a routes file, costs and a rule on the longest ride You submit A public GitHub repository with the two-page memo, the source charts, the number ledger and the memo's drafting history. Then a ten-minute briefing and five minutes of questions.",
+      "text": "The capstone case A second decision: a school-bus routing tool at a regional education directorate The tool ran on 36 of 110 bus routes last term One wants it everywhere, one asks if it pays, one hears that village rides got longer Twelve findings of mixed value, a routes file, costs and a rule on the longest ride You submit A public GitHub repository with the memo, charts, number ledger and drafting history. Then a ten-minute briefing and five minutes of questions.",
       "href": "../slides/day3.html#capstone-case"
     },
     {
@@ -1392,7 +1410,7 @@
       "n": 13,
       "session": 0,
       "title": "Keep going",
-      "text": "After the course Keep going The follow-up task: brief one real decision at work with a two-page memo and its number ledger, and share it with your trainer Your memo and charts stay yours: keep the repository as a portfolio piece Next Academy courses: DS-310 Problem Framing and Analytical Review, and the DS-390 Data Science Practicum",
+      "text": "After the course Keep going The follow-up task: brief one real decision at work with a two-page memo and its number ledger, and share it with your trainer Your memo and charts stay yours: keep the repository as a portfolio piece Next Academy course: DS-310 Problem Framing and Analytical Review",
       "href": "../slides/capstone.html#what-next"
     },
     {

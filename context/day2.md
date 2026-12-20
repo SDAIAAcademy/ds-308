@@ -1,7 +1,7 @@
 ---
 course: "Data Storytelling and Decision Briefings"
 code: "DS-308"
-version: "2027.2.0"
+version: "2027.3.0"
 deck: "day2"
 day: 2
 language: "en"
@@ -64,15 +64,19 @@ Course map: Day 2 of 3, session 1 of 4
 
 > **What goes wrong.** Pasting the exploratory chart into the memo because it is correct. Correct is not the same as clear.
 
-#### [day2#recap-marks-encodings] You chose and built the chart in DS-203; here it has to carry a decision
+#### [day2#recap-marks-encodings] A correct chart needs up to three additions before it can carry a decision
 
-*Recall from DS-203*
+*From correct to ready*
 
-- Chart type, order, baseline and colour are DS-203 choices: Lab 2.1 gives you those parts ready made
-- This session adds what a decision maker needs on top: a **title that states the finding**, a **reference line** the decision uses, and a **labelled break** where the measure changed
-- The labs use Vega-Altair; ggplot2 or a business intelligence tool work the same way
+> **Recap.** Building a chart means choosing its type, order, zero line and colours. Lab 2.1 gives you those ready made.
 
-#### [day2#lead-chart-before] The analysts' lead-time chart is correct, and still leaves the reader two questions
+- A **title** that states the finding
+- A **line** at the value the decision compares against
+- A **gap** in the series where the measure itself changed
+
+The labs use Vega-Altair; ggplot2 or a business intelligence tool work the same way.
+
+#### [day2#lead-chart-before] This chart is correct. Which of the three additions does it need?
 
 *The analysts' chart*
 
@@ -85,12 +89,11 @@ Figure: Bar chart titled no_show_rate by lead_band: four bars, each a different 
 
 *The single biggest change*
 
-| Before: names variables | After: states the finding |
-| --- | --- |
-| `no_show_rate by lead_band` | Appointments booked over 30 days ahead were missed 27.4% of the time, well above the 19.7% average |
-| `missed_rate by month` | The July jump is a new definition of missed, not more patients missing |
+- **Before: names variables.** `no_show_rate by lead_band`
+- **After: states the finding.** Appointments booked over 30 days ahead were missed 27.4% of the time, well above the 19.7% average
 
-The subtitle says what is measured: the comparison, the population, the year. Compute first, then title: a title that states what the chart does not show is contradicted in front of the committee.
+- The subtitle says what is measured: the comparison, the population, the year
+- Compute first, then title: the committee will check the title against the chart
 
 #### [day2#reference-lines] A reference line puts on the chart the value the decision compares against
 
@@ -99,8 +102,8 @@ The subtitle says what is measured: the comparison, the population, the year. Co
 | Kind | In this case | What it lets the reader say |
 | --- | --- | --- |
 | Average or baseline | The cluster's 2025 rate, 19.7% | Which groups are above normal |
-| Target or threshold | Finance's SAR 60 ceiling; the 2.4-point break-even | Whether the option passes |
-| Event | The month the booking system changed | Why the series moves there |
+| Target or threshold | Finance's SAR 60 ceiling | Whether the option passes |
+| Event | The week the reminders start | Why the series moves there |
 
 - Thin and dashed, in grey: it is context, not data
 - Labelled on the chart with what it is and its value, never in a legend
@@ -108,18 +111,18 @@ The subtitle says what is measured: the comparison, the population, the year. Co
 
 #### [day2#lead-chart-after] Same bars: a finding title and the average the reader compares against
 
-*Lab 2.1, the lead-time chart*
+*The booking chart, rebuilt*
 
 Figure: Bar chart titled: appointments booked over 30 days ahead were missed 27.4% of the time, well above the 19.7% average. Grey bars in order of days with a dashed line at 19.7% labelled 2025 average
 
-#### [day2#series-break-before] The monthly report says missed appointments jumped in July
+#### [day2#series-break-before] What will the committee conclude from this report?
 
 *The cluster's monthly report*
 
 Figure: Line chart titled missed_rate by month: one joined line from January to December 2025 that jumps from 20.0% in June to 24.3% in July, on an axis that starts near 18%
 
 - 20.0% in June, 24.3% in July: a rise of 4.3 points
-- One line, so it reads as one measure
+- One joined line, so it reads as one measure: more patients are missing appointments
 - Nothing on the chart says what happened in July
 
 #### [day2#series-break-why] From July the booking system counts a late cancellation as missed
@@ -134,9 +137,9 @@ Figure: Line chart titled missed_rate by month: one joined line from January to 
 
 Three months were counted both ways while the systems overlapped: the new definition adds 2.3 to 2.7 points, about 2.5. In July it is 2.3 of the 4.3 points; on the old definition, July rose 2.0 points from June.
 
-#### [day2#series-break-after] Break the line where the measure changed, and label the break
+#### [day2#series-break-after] A series break is a labelled gap in the line where the measure changed
 
-*Lab 2.1, the report rebuilt*
+*The report, rebuilt*
 
 Figure: Line chart titled: the July jump is a new definition of missed, not more patients missing. Two separate segments, January to June labelled no-shows only and July to December labelled no-shows and late cancellations, with a dashed rule at July labelled new booking system
 
@@ -187,9 +190,9 @@ Course map: Day 2 of 3, session 2 of 4
 - At most 20 words, with a number: it becomes the title
 - Everything else on the chart either supports that sentence or goes
 
-#### [day2#pilot-by-block] The gap between the arms was 6.2, 5.7 and then 1.9 points
+#### [day2#pilot-by-block] Why did the gap narrow: which of the two arms moved?
 
-*Lab 2.2, computed from the pilot*
+*The pilot in numbers*
 
 | Block | No reminder | With a reminder | Gap |
 | --- | --- | --- | --- |
@@ -197,26 +200,28 @@ Course map: Day 2 of 3, session 2 of 4
 | Weeks 5-8 | 19.1% | 13.4% | 5.7 |
 | Weeks 9-12 | 17.9% | 16.0% | 1.9 |
 
-#### [day2#direct-labels] Label the lines where they end, and drop the legend
+Both moved: with a reminder 2.6 points up, without one 1.2 points down.
 
-*Legends make readers look away*
+#### [day2#direct-labels] A direct label names each line where it ends, so the legend can go
+
+*Labels*
 
 1. **With a legend** eye on the line, then the legend, then back to the line
 2. **Direct labels** the name and the last value sit at the end of each line
 
 > **Bonus.** Direct labels do not depend on telling colours apart.
 
-#### [day2#one-colour] The reminder line in colour, the comparison in grey
+#### [day2#one-colour] Three roles on the chart, three treatments
 
 *Colour is emphasis*
 
-- **The subject.** The line the message is about: a strong colour, thicker
-- **The comparison.** Grey: present, readable, quiet
-- **The annotation.** One accent, at the point that matters
+- **The subject.** The reminder line, the one the message is about: a strong colour, thicker
+- **The comparison.** The line without a reminder, in grey: present, readable, quiet
+- **The annotation.** A short note on the chart: one accent, at the point that matters
 
 #### [day2#pilot-chart-annotated] One annotation, at the moment the message is about
 
-*Lab 2.2, the English version*
+*The pilot chart in English*
 
 Figure: Line chart of missed appointments by four-week block: the reminder line in blue at 12.5%, 13.4% and 16.0%, the no-reminder line in grey at 18.7%, 19.1% and 17.9%, labelled at their ends, with one note at weeks 9 to 12: gap 1.9 points, check monthly after rollout
 
@@ -233,7 +238,7 @@ Figure: Line chart of missed appointments by four-week block: the reminder line 
 
 #### [day2#pilot-chart-arabic] The same chart for an Arabic reader, with the same numbers
 
-*Lab 2.2, the Arabic version*
+*The pilot chart in Arabic*
 
 Figure: The same line chart with Arabic title, labels and annotation, the title aligned to the right, and the same values in Western digits: 12.5%, 13.4%, 16.0% with a reminder and 18.7%, 19.1%, 17.9% without
 
@@ -276,7 +281,7 @@ Annotate the pilot chart for one message, with direct labels and one annotation,
 
 Course map: Day 2 of 3, session 3 of 4
 
-#### [day2#interval-answers-how-sure] 4.6 points fewer misses, and the interval says how sure: 2.5 to 6.6
+#### [day2#interval-answers-how-sure] The pilot found 4.6 points fewer misses. Could the true effect be 3? Could it be 1?
 
 *What the analysis gives you*
 
@@ -284,30 +289,36 @@ Course map: Day 2 of 3, session 3 of 4
 - **14.0%** missed with a reminder
 - **2.5 to 6.6** points fewer, 95% interval
 
-#### [day2#two-methods-agree] A bootstrap gives the same range: the method is not the message
+An effect of 3 points fits the data; 1 point does not.
+
+#### [day2#two-methods-agree] Does a second method give the same range?
 
 *Where the interval comes from*
 
+> **Recap.** A bootstrap draws new samples from the data itself, with replacement, many times, and keeps the middle 95% of the results.
+
 | Method | Interval, points |
 | --- | --- |
-| Normal approximation | 2.5 to 6.6 |
+| Formula (normal approximation) | 2.5 to 6.6 |
 | Bootstrap, 4,000 resamples | 2.6 to 6.5 |
 
-Resampling each arm with replacement, the middle 95% of the differences (DS-201).
+The method is not the message.
 
-#### [day2#natural-frequencies] Say it as people out of a group: about 5 fewer missed in every 100
+#### [day2#natural-frequencies] How would you say this result without a percentage?
 
-*Natural frequencies*
+*For a reader who is not an analyst*
+
+18.6% missed without a reminder, 14.0% with one; 4.6 points fewer (2.5 to 6.6).
 
 - **19 in 100** missed without a reminder
 - **14 in 100** missed with a reminder
-- **3 to 7** fewer in every 100, the range
+- **3 to 7** fewer in every 100, the range around 5
 
-Per 1,000 appointments: 186 and 140 missed, 46 fewer (between 25 and 66).
+A count of cases out of a stated group is a natural frequency. Per 1,000 appointments: 186 and 140 missed, 46 fewer (between 25 and 66).
 
-#### [day2#verbal-probability] "Likely" meant anything from 40% to 90% to the same 46 readers
+#### [day2#verbal-probability] What percentage does "likely" mean to you?
 
-*Words readers misread*
+*Words for chance*
 
 | Phrase | Median answer | Middle 80% of answers |
 | --- | --- | --- |
@@ -317,18 +328,20 @@ Per 1,000 appointments: 186 and 140 missed, 46 fewer (between 25 and 66).
 | We doubt | 25% | 9% to 43% |
 | Unlikely | 20% | 9% to 35% |
 
+The full range for "likely", from 46 readers: 40% to 90%. Give the number, not the word.
+
 #### [day2#absolute-before-relative] "A 25% reduction" and "4.6 points fewer" are the same result; lead with the one people can picture
 
-*Absolute and relative*
+*Two ways to state one change*
 
-- **Relative.** 25% fewer missed appointments. Sounds large; hides that the start was 18.6%.
-- **Absolute.** From about 19 to about 14 in every 100. The reader sees the start and the end.
+- **Relative.** The fall as a share of the start: 25% fewer missed. Sounds large; hides that the start was 18.6%.
+- **Absolute.** The fall itself: from about 19 to about 14 in every 100. The reader sees the start and the end.
 
 > **Rule.** Absolute first, in natural frequencies. Add the relative figure only if someone asks for it.
 
 #### [day2#the-paragraph] 58 words a chief executive can restate after one reading
 
-*Lab 2.3, the reference paragraph*
+*The reference paragraph*
 
 - Without a reminder, about 19 in every 100 appointments were missed; with a text reminder, about 14. So reminders saved about 5 appointments in every 100. The true saving could be as low as 3 or as high as 7 in every 100. Even at the low end, the cost per extra visit stays under the finance ceiling.
 
@@ -337,7 +350,7 @@ Per 1,000 appointments: 186 and 140 missed, 46 fewer (between 25 and 66).
 
 #### [day2#timed-restatement] The test is whether a non-specialist restates it correctly, against a timer
 
-*The evidence for this outcome*
+*Does the paragraph work?*
 
 1. **Read once** 30 seconds, then hide the paragraph
 2. **Restate** in their own words, timed
@@ -382,20 +395,20 @@ Recompute the pilot's interval, check it with a bootstrap, rewrite it as natural
 
 Course map: Day 2 of 3, session 4 of 4
 
-#### [day2#assumptions-under-it] Every recommendation rests on assumptions; list them with the sign that one has failed
+#### [day2#assumptions-under-it] List each assumption with the sign that it has failed
 
 *What the recommendation rests on*
 
 | Assumption | You would see, if it were wrong |
 | --- | --- |
-| The pilot's effect holds in every clinic | The miss rate falls by less than the break-even |
+| The pilot's effect holds in every clinic | The miss rate falls by less than 2 points |
 | The effect stops fading | The monthly gap keeps shrinking |
 | Fee and message price stay as quoted | Cost per visit over the ceiling at the same effect |
 | Patients without a mobile can be reached | Their miss rate rises |
 
-#### [day2#break-even] Below 2.4 points, each extra visit costs more than SAR 60
+#### [day2#break-even] How small can the effect get before an extra visit costs more than SAR 60?
 
-*Lab 2.4, from costs.json*
+*Finance's test, turned around*
 
 ```python
 # file: Lab 2.4 · break-even
@@ -405,12 +418,12 @@ annual = 640_000 + 0.07 * reminded
 breakeven = 100 * annual / (60 * reminded)
 ```
 
-- **2.4** points: the break-even effect
+- **2.4** points: the break-even; below it, a visit costs over SAR 60
 - **2.5** points: the low end of the pilot's interval
 
-#### [day2#three-scenarios] Three scenarios: two pass finance's test, one fails it
+#### [day2#three-scenarios] Three scenarios: what would each extra visit cost?
 
-*Lab 2.4*
+*After the rollout*
 
 | Scenario | Effect, points | SAR per extra visit |
 | --- | --- | --- |
@@ -418,31 +431,33 @@ breakeven = 100 * annual / (60 * reminded)
 | Low end of the interval | 2.5 | 56 |
 | Weeks 9 to 12 only | 1.9 | 76 |
 
-The ceiling is SAR 60 per extra attended visit.
+The ceiling is SAR 60 per extra attended visit: two scenarios pass finance's test, one fails it.
 
 #### [day2#cost-curve] The cost per extra visit climbs steeply as the effect shrinks
 
-*Lab 2.4 stretch*
+*Every scenario on one chart*
 
 Figure: Curve of SAR per extra visit against the effect from 1 to 8 points, falling from over 140 to under 20, crossing the dashed SAR 60 ceiling at 2.4 points, with the pilot's interval from 2.5 to 6.6 shaded
 
-#### [day2#who-could-be-harmed] The patients the pilot could not include are the ones most likely to miss
+#### [day2#who-could-be-harmed] A text cannot reach a patient with no mobile: how many are they?
 
 *Who could be harmed*
 
 - **11.9%** of 2025 appointments had no registered mobile
-- **24.0%** of their appointments were missed
 - **31.4%** of appointments for patients aged 60 or over had no mobile
+- **24.0%** of appointments with no mobile were missed
 
-#### [day2#protection-costs] A phone call in place of the text adds about SAR 289,000 a year
+The patients the pilot could not include already miss more than most.
+
+#### [day2#protection-costs] What would it add, each year, to phone the patients a text cannot reach?
 
 *Protecting them has a price*
 
 - Reminders alone: SAR 673,302 a year
-- With a call for every appointment without a mobile: SAR 962,715 a year
+- With the calls: SAR 962,715 a year, about SAR 289,000 more
 - The pilot cannot say whether calls cut misses: that is a **limit to state**, not to hide
 
-#### [day2#reversal-statement] Say in advance what result would make you change your recommendation
+#### [day2#reversal-statement] A reversal statement says in advance what result would change your recommendation
 
 *The sentence that makes you credible*
 
@@ -451,9 +466,9 @@ Figure: Curve of SAR per extra visit against the effect from 1 to 8 points, fall
 - The measure, the threshold, and what you would do
 - It goes into the memo's "What we will monitor"
 
-#### [day2#mix-shift-total] The total can rise while every kind of booking is missed less
+#### [day2#mix-shift-total] The total rose from 19.3% to 20.4%. Are the reminders failing?
 
-*Recall from DS-203: when the total reverses*
+*After the first quarter of phase one*
 
 | Booked ahead | Share, Q4 2025 | Missed, Q4 2025 | Share, Q1 2026 | Missed, Q1 2026 |
 | --- | --- | --- | --- | --- |
@@ -463,13 +478,13 @@ Figure: Curve of SAR per extra visit against the effect from 1 to 8 points, fall
 | Over 30 days | 21.9% | 27.2% | 45.0% | 25.3% |
 | **All appointments** | 100% | **19.3%** | 100% | **20.4%** |
 
-Every band fell by 0.9 to 1.9 points. The total rose 1.1 points, because bookings over 30 days ahead, the ones missed most, went from about a fifth of appointments to almost half.
+Every band fell by 0.9 to 1.9 points. The total rose 1.1 points, because bookings over 30 days ahead, the ones missed most, went from about a fifth of appointments to almost half: a mix shift.
 
-#### [day2#mix-shift-brief] Give the like-for-like figure first, then the total and why they differ
+#### [day2#mix-shift-brief] How would you say this to the committee in two sentences?
 
 *How to brief it*
 
-- **18.0%** Q1 2026 rates at the Q4 2025 mix, against 19.3%
+- **18.0%** like for like: Q1 2026 rates at the Q4 2025 mix, against 19.3%
 - **20.4%** the total as recorded: more far-ahead bookings
 
 - "Every kind of booking was missed less than last quarter. The overall rate rose because far more appointments are now booked over 30 days ahead, the kind missed most. At last quarter's mix, the rate fell from 19.3% to 18.0%."

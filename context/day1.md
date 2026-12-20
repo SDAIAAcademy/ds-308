@@ -1,7 +1,7 @@
 ---
 course: "Data Storytelling and Decision Briefings"
 code: "DS-308"
-version: "2027.2.0"
+version: "2027.3.0"
 deck: "day1"
 day: 1
 language: "en"
@@ -32,6 +32,10 @@ Data Science Track · 3 teaching days + capstone day · 4 sessions · 4 labs · 
 - **Session 3 · From findings to claims**: Sort findings into claims that carry the recommendation, context and discards, and see where selective reporting starts
 - **Session 4 · Answer first**: Lead with the answer, then group the reasons under three points a reader can repeat
 
+#### [day1#course-map] The course at a glance
+
+*Data Storytelling and Decision Briefings*
+
 ### Session 1: Analyses serve decisions
 
 #### [day1#s1] Analyses serve decisions
@@ -44,59 +48,72 @@ Data Science Track · 3 teaching days + capstone day · 4 sessions · 4 labs · 
 
 Course map: Day 1 of 3, session 1 of 4
 
+#### [day1#course-assumes] What this course assumes you know
+
+*Refresher*
+
+- In a randomised pilot, chance decides who gets the new service. Those who do not are the control arm.
+- The effect is the gap between the two groups. A gap between two percentages is counted in percentage points, or points.
+- A 95% interval (confidence interval, CI) is the range of true effects that fit the data.
+- A result is statistically significant when chance alone would rarely produce it; its interval then excludes zero.
+
+More depth: DS-201.
+
 #### [day1#the-case] An analysis is finished; a decision is three weeks away
 
 *A regional public health cluster*
 
 - **The problem:** missed outpatient appointments in six clinics
 - **The pilot:** 12 weeks, 5,012 appointments randomised to a text reminder or none
-- **The analysts** left fourteen findings, three exploratory charts and a number ledger
+- **The analysts** left fourteen findings, three charts and a list of approved numbers
 - **The ask:** two pages and ten minutes on the executive committee's agenda
 
 - **The people.** The chief executive decides. The operations director runs outpatient operations, the finance director holds the budget, the patient experience lead speaks for patients. The analyst is you, for three days.
 
-#### [day1#request-is-not-decision] "Did the pilot work?" asks about the past; the decision is about next year
+#### [day1#request-is-not-decision] What must the chief executive decide?
 
 *Read the request twice*
 
 - **What was asked.** "Did the pilot work? I need something I can decide on, not the whole analysis. Two pages at most, and ten minutes on the agenda."
 - **What must be decided.** Should the cluster buy the text-reminder platform for every outpatient clinic this year?
 
-> **What goes wrong.** Answering the literal question: "yes, it worked" leaves the chief executive to do the deciding alone.
+> **What goes wrong.** Answering the literal question, which is about the past: "yes, it worked" leaves the chief executive to do the deciding alone.
 
-#### [day1#four-parts-of-a-frame] Four parts turn a request into a decision someone can make
+#### [day1#four-parts-of-a-frame] A decision frame is one page that turns a request into a choice someone can make
 
-*A decision frame*
+*From request to decision*
 
 - **Who decides.** One person or one committee, named
-- **Options.** Three or more, and "do nothing" is one
-- **Criteria.** The tests each option is judged by, each measurable
+- **Options.** At least three courses of action
+- **Criteria.** The tests each option is judged by
 - **What would change it.** The result that would make you recommend another option
 
-The frame fits on one page. A reviewer accepts it when they can say who decides, between what, and by which test.
+A reviewer accepts it when they can say who decides, between what, and by which test.
 
-#### [day1#do-nothing-is-an-option] "Do nothing" stays on the list: every other option is measured against it
+#### [day1#do-nothing-is-an-option] Which option is missing from this list?
 
-*The baseline option*
+*The options at the cluster*
 
 | Option | What it costs or risks |
 | --- | --- |
 | Roll out reminders to every clinic, in two phases | Platform fee and messages; patients without a mobile |
 | Remind only appointments booked over 30 days ahead | Same fee, fewer messages, misses some |
 | Extend the pilot for another 12 weeks | Three more months of misses while waiting |
-| Do nothing: keep the current process | The missed slots continue |
+| **Do nothing: keep the current process** | The missed slots continue |
 
-#### [day1#size-the-problem] One appointment in five is missed: 5,901 slots in a year
+"Do nothing" stays on the list: every other option is measured against it.
 
-*Lab 1.1, recomputed from the 2025 appointments*
+#### [day1#size-the-problem] How many appointments were missed in 2025?
+
+*The size of the problem*
 
 - **30,000** appointments in six clinics, 2025
 - **5,901** missed (no-show)
-- **19.7%** miss rate
+- **19.7%** miss rate: about one in five
 
 Booked under 7 days ahead: 11.4% missed. Booked over 30 days ahead: 27.4% missed.
 
-#### [day1#criteria-are-measurable] A criterion is a test with a threshold, owned by someone in the room
+#### [day1#criteria-are-measurable] What do these criteria still need before they can judge an option?
 
 *Criteria*
 
@@ -106,7 +123,7 @@ Booked under 7 days ahead: 11.4% missed. Booked over 30 days ahead: 27.4% missed
 | Fall in the miss rate | Operations | at least 2 points |
 | No group of patients worse served | Patient experience | yes or no |
 
-> **Test.** If you cannot say what number would fail it, it is a wish, not a criterion.
+> **Test.** If you cannot say what result would fail it, it is a wish, not a criterion.
 
 #### [day1#what-would-change-the-choice] Write down the result that would make you recommend something else
 
@@ -120,7 +137,7 @@ Booked under 7 days ahead: 11.4% missed. Booked over 30 days ahead: 27.4% missed
 
 #### [day1#framing-is-ai-off] Framing is judgement: the first lab is done without an assistant
 
-*AI policy for this lab*
+*AI policy in the labs*
 
 - **AI-off.** Lab 1.1 and the supervised rewrite of the assessment
 - **AI-tutor.** Feedback on your drafts in the other labs; you write, it comments
@@ -164,7 +181,7 @@ Recompute the size of the problem from the 2025 appointments and write a one-pag
 
 Course map: Day 1 of 3, session 2 of 4
 
-#### [day1#four-readers] Each reader arrives knowing something different and fearing something different
+#### [day1#four-readers] Each reader arrives knowing something different and needing something different
 
 *One decision, four readers*
 
@@ -175,9 +192,9 @@ Course map: Day 1 of 3, session 2 of 4
 | Finance director | The budget and the SAR 60 ceiling | Cost per extra visit, and how sure we are |
 | Patient experience lead | Complaints from older patients | Assurance nobody is left worse off |
 
-#### [day1#know-need-challenge] Three questions per reader: what they know, what they need, what they will challenge
+#### [day1#know-need-challenge] A stakeholder map answers three questions about each reader
 
-*A stakeholder map*
+*Preparing for the readers*
 
 1. **Knows** sets what you can skip and what you must explain
 2. **Needs** sets what the memo must contain for them
@@ -187,17 +204,17 @@ Course map: Day 1 of 3, session 2 of 4
 
 #### [day1#challenge-needs-a-number] Every challenge you can predict deserves a number you have already checked
 
-*Lab 1.2, computed from the pilot*
+*Before the meeting*
 
 | Challenge | Who | The number that answers it |
 | --- | --- | --- |
-| Will the effect last after the first months? | The finance director | 6.2, 5.7, 1.9 points in weeks 1-4, 5-8, 9-12 |
 | What happens to slots freed at short notice? | The operations director | 62% of slots cancelled ahead were refilled |
 | What about patients without a mobile? | The patient experience lead | They missed 24.0% of appointments in 2025 |
+| Will the effect last after the first months? | The finance director | The effect in each four-week block of the pilot |
 
-#### [day1#effect-by-block] The effect was smaller in the last four weeks of the pilot
+#### [day1#effect-by-block] Did the effect last for all twelve weeks?
 
-*The finance director's question, answered honestly*
+*The effect over time*
 
 | Item | Value |
 | --- | --- |
@@ -205,9 +222,11 @@ Course map: Day 1 of 3, session 2 of 4
 | Weeks 5-8 | 5.7 points |
 | Weeks 9-12 | 1.9 points |
 
-Fewer missed appointments with a reminder than without, per four-week block (Lab 1.2).
+Fewer missed appointments with a reminder than without, per four-week block.
 
-#### [day1#order-for-the-decider] Order the briefing around the decision maker, then the test that can stop it
+The effect was smaller in the last four weeks. Say so before someone asks.
+
+#### [day1#order-for-the-decider] The chief executive comes first. Whose question comes second?
 
 *Ordering a briefing*
 
@@ -216,22 +235,24 @@ Fewer missed appointments with a reminder than without, per four-week block (Lab
 3. **The patient experience lead:** the risk to patients, and what protects them
 4. **The operations director:** how it is delivered
 
-> **What goes wrong.** Ordering by who is most enthusiastic. The operations director wants it most; his question matters least to whether it happens.
+> **Rule.** The decision maker, then the test that can stop it. Not the most enthusiastic reader: the operations director wants it most, and that matters least to whether it happens.
 
-#### [day1#curse-of-knowledge] You know the analysis too well to see what a reader does not know
+#### [day1#curse-of-knowledge] Which of the four readers could repeat the analyst's sentence?
 
-*The analyst's blind spot*
+*Writing for a reader*
 
-- **The analyst writes.** "The ITT effect was 4.6 pp (95% CI 2.5 to 6.6), significant at p < 0.001."
+- **The analyst writes.** "The effect was 4.6 percentage points (95% CI 2.5 to 6.6), statistically significant."
 - **The chief executive needs.** "With a reminder, about 5 fewer appointments in every 100 were missed; the true figure could be as low as 3 or as high as 7."
 
-#### [day1#phone-numbers-are-personal-data] Using patients' phone numbers for reminders is a new use of personal data
+You know the analysis too well to see what a reader does not know.
+
+#### [day1#phone-numbers-are-personal-data] May the cluster text reminders to the phone numbers it already holds?
 
 *The patient experience lead's other worry*
 
-- A phone number collected to reach a patient is personal data under the **Personal Data Protection Law**
+- A phone number is personal data: it can identify a person, so the **Personal Data Protection Law** covers it
 - The law ties processing to the purpose the data was collected for, with listed exceptions such as the person's consent
-- That question belongs to the data protection officer; the memo names it and who answers it
+- The question belongs to the data protection officer; the memo names it and who answers it
 
 > **For the frame.** This is a criterion with a yes or no: is the use approved?
 
@@ -273,13 +294,13 @@ Map the chief executive, operations, finance and patient experience by what they
 
 Course map: Day 1 of 3, session 3 of 4
 
-#### [day1#finding-claim-recommendation] A finding is what the data shows; a claim is why it matters; a recommendation is what to do
+#### [day1#finding-claim-recommendation] Three sentences from one analysis. What job does each one do?
 
-*Three words analysts mix up*
+*What analysts mix up*
 
-- **Finding.** Misses fell from 18.6% to 14.0% with a reminder (F01).
-- **Claim.** Reminders work: a randomised test of the option on the table.
-- **Recommendation.** Send a reminder before every outpatient appointment.
+- Misses fell from 18.6% to 14.0% with a reminder (F01). **Finding:** what the data shows.
+- Reminders work: a randomised test of the option on the table. **Claim:** why the finding matters to the decision.
+- Send a reminder before every outpatient appointment. **Recommendation:** what to do.
 
 #### [day1#three-buckets] Every finding goes into one of three buckets, with a reason
 
@@ -287,22 +308,22 @@ Course map: Day 1 of 3, session 3 of 4
 
 - **Claim.** Carries the recommendation. Sound, relevant, on the decision.
 - **Context.** True and useful, but too weak or too narrow to carry weight.
-- **Discard.** Off the decision, unsound, or unsafe to publish. Kept in a list with its reason.
+- **Discard.** Must not reach the memo. Kept in a list, each with its reason.
 
 The reference sort: 5 claims, 4 context, 5 discards.
 
-#### [day1#relevance-test] True is not enough: a finding must bear on this decision
+#### [day1#relevance-test] Where do these two findings go?
 
-*The first test*
+*Sorting*
 
-- **F08 · lobby wait.** The average wait in the clinic lobby was 34 minutes. True, important, and about another decision.
-- **F14 · a prediction model.** An intern's model predicts who will miss (area under the curve 0.71). Not tested, not one of the options.
+- **F08 · lobby wait.** The average wait in the clinic lobby was 34 minutes. **Discard:** true, important, and about another decision.
+- **F14 · a prediction model.** An intern's model predicts who will miss an appointment. **Discard:** not tested, and not one of the options.
 
-> **Ask:** if this finding were the opposite, would the recommendation change? If not, it is not a claim.
+> **True is not enough.** If this finding were the opposite, would the recommendation change? If not, it is not a claim.
 
-#### [day1#fished-weekday] The "best weekday" is the best of seven, picked after the fact
+#### [day1#fished-weekday] Reminders sent on a Thursday cut misses by 5.9 points. Send them all on Thursday?
 
-*Lab 1.3 · trap 1*
+*Finding F06*
 
 | Item | Value |
 | --- | --- |
@@ -314,41 +335,49 @@ The reference sort: 5 claims, 4 context, 5 discards.
 | Sunday | 5.5 |
 | Thursday | 5.9 |
 
-Points fewer missed than the control arm, by the weekday the reminder was sent (Lab 1.3). About 320 to 370 appointments each.
+Points fewer missed than the control arm, by the weekday of the reminder. About 320 to 370 appointments each.
 
-#### [day1#self-selection] People who replied "confirm" missed 3.0%: they were coming anyway
+**Picked after the fact.** The pilot planned no weekday comparison, and one of seven always comes first. Chance alone gives a spread like this.
 
-*Lab 1.3 · trap 2*
+#### [day1#self-selection] Why did patients who replied "confirm" miss so few appointments?
 
-- **3.0%** missed among repliers (F07)
+*Finding F07*
+
+- **3.0%** missed among repliers
 - **18.6%** missed in the control arm
 
-> **Self-selection.** Replying is a choice the patient makes. The randomised comparison is reminder against no reminder, never repliers against everyone else.
+> **They were coming anyway.** Replying is a choice the patient makes, so repliers differ from the rest: self-selection.
 
-#### [day1#small-cells] "2 of 7 in district D-08" is too small to mean anything, and small enough to identify someone
+> **The fair comparison.** Reminder against no reminder, never repliers against everyone else.
 
-*Trap 3*
+#### [day1#small-cells] "In district D-08, 2 of 7 appointments were missed." Two reasons to leave it out?
 
-- **Statistically:** seven appointments say nothing about a village
-- **Privately:** in a small place, a count that small can point to a person
-- Suppress small cells in anything that leaves the analysis team, under the data classification rules
+*Finding F09*
 
-#### [day1#misleading-emphasis] Every number can be true and the story still mislead
+- **It means nothing:** seven appointments are too few to judge a district
+- **It can point to a person:** D-08 is a small village, where such a count may identify a patient
+- A count of so few people is a small cell: suppress it in anything that leaves the analysis team, under the data classification rules
 
-*Selective reporting*
+#### [day1#misleading-emphasis] Every number here is true. What does each first version leave out?
 
-| Choice | Misleading version | Honest version |
+*Emphasis*
+
+| Choice | First version | Honest version |
 | --- | --- | --- |
-| Which weeks | "6.2 points fewer misses" (weeks 1-4) | 4.6 points over 12 weeks, smaller at the end |
-| Which clinics | "Every clinic benefited" | Five of six; Dermatology 0.3, interval -8.1 to 8.8 |
+| Which weeks | "6.2 points fewer misses" | 4.6 points over 12 weeks, smaller at the end |
+| Which clinics | "Every clinic benefited" | Five of six by 3 points or more; Dermatology 0.3, interval -8.1 to 8.8 |
 | Which unit | "A 25% reduction" | 4.6 points, from 18.6% to 14.0% |
 
-#### [day1#context-is-not-discard] Context findings stay in the memo, with their weakness stated
+> **Selective reporting** is choosing the true numbers that flatter the story.
 
-*The middle bucket*
+#### [day1#context-is-not-discard] Two more findings: which bucket?
 
-- **F03 · Dermatology.** 0.3 points on 301 appointments, a wide interval. Say it; do not build an exclusion on it.
-- **F12 · the survey.** 81% want reminders, but only 9% answered. Mention at most; never as evidence of effect.
+*Sorting*
+
+- **F03 · Dermatology.** 0.3 points on 301 appointments, a wide interval. **Context:** say it; do not build an exclusion on it.
+- **F12 · the survey.** 81% want reminders, but only 9% answered. **Context at most:** never as evidence of effect.
+
+Context stays, with its weakness stated. A discard is off the decision, unsound, or unsafe to publish.
 
 #### [day1#check-findings] What do you do with the repliers' 3.0%?
 
@@ -388,9 +417,9 @@ Sort the analysts' fourteen findings into claims, context and discards with a re
 
 Course map: Day 1 of 3, session 4 of 4
 
-#### [day1#two-orders] An analysis ends with the answer; a briefing starts with it
+#### [day1#two-orders] An analysis ends with the answer; a briefing is answer first
 
-*Answer first*
+*The order of a briefing*
 
 1. **How you found it** data, methods, results
 2. **The answer** on the last page
@@ -400,7 +429,7 @@ Course map: Day 1 of 3, session 4 of 4
 
 #### [day1#scqa] Four sentences take the reader from what they accept to what you recommend
 
-*Situation, complication, question, answer*
+*Situation, complication, question, answer (SCQA)*
 
 | Part | At the cluster |
 | --- | --- |
@@ -409,14 +438,14 @@ Course map: Day 1 of 3, session 4 of 4
 | Question | Should the cluster send text reminders for every outpatient appointment? |
 | Answer | Yes: roll them out in two phases, with a phone call for patients without a mobile. |
 
-#### [day1#the-headline] A headline a reader could act on alone: the action and the one number
+#### [day1#the-headline] A reader should be able to act on the headline alone
 
 *The headline test*
 
 - Send a text reminder before every outpatient appointment: in the pilot it cut missed appointments by 4.6 points, at about SAR 31 per extra visit.
 
 - 25 words, under the 30-word limit of Lab 1.4
-- Every number in it is in the ledger
+- Every number in it is in the number ledger, the list of approved figures with their sources
 
 #### [day1#three-points] Three points answer "why should I believe the headline?"
 
@@ -425,6 +454,8 @@ Course map: Day 1 of 3, session 4 of 4
 1. **The problem is large and steady:** 5,901 missed slots in 2025 in six clinics (F11, F04)
 2. **Reminders work and pay for themselves:** 4.6 points fewer misses, SAR 31 per extra visit against a SAR 60 ceiling (F01, F02, F13)
 3. **Two risks have a plan:** a phone call for patients without a mobile, and a monthly check of the effect (F05, F10)
+
+The headline and its three points are the storyline.
 
 #### [day1#mece] Points that do not overlap and together leave nothing out
 

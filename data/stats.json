@@ -2,26 +2,26 @@
   "v": 1,
   "engine": "1.1.1",
   "build": {
-    "at": "2026-12-15T07:32:32Z",
-    "version": "2027.2.0",
-    "commit": "ccd28a6"
+    "at": "2026-12-20T00:04:08Z",
+    "version": "2027.3.0",
+    "commit": "bb87211"
   },
   "lang": "en",
   "dir": "ltr",
   "totals": {
     "decks": 4,
-    "slides": 155,
-    "words": 9955,
-    "notes": 139,
+    "slides": 157,
+    "words": 10259,
+    "notes": 141,
     "notes_ratio": 0.9,
     "activities": 14,
     "styles": 16,
     "slide_minutes": null,
     "components": {
-      "cards": 70,
+      "cards": 72,
       "pills": 0,
-      "callouts": 39,
-      "tables": 22,
+      "callouts": 44,
+      "tables": 21,
       "code": 3,
       "tokens": 0,
       "flows": 7,
@@ -39,10 +39,10 @@
       "figures": 7,
       "matrices": 0,
       "timers": 3,
-      "columns": 58,
+      "columns": 59,
       "images": 7,
       "drawings": 12,
-      "fragments": 0
+      "fragments": 324
     },
     "minutes": 600
   },
@@ -52,17 +52,17 @@
       "kind": "day",
       "label": "Day 1",
       "title": "Find the decision",
-      "slides": 46,
-      "words": 3043,
-      "notes": 41,
-      "notes_ratio": 0.89,
+      "slides": 48,
+      "words": 3229,
+      "notes": 43,
+      "notes_ratio": 0.9,
       "activities": 4,
       "styles": 10,
       "slide_minutes": null,
       "components": {
         "cards": 26,
         "pills": 0,
-        "callouts": 14,
+        "callouts": 16,
         "tables": 6,
         "code": 0,
         "tokens": 0,
@@ -84,7 +84,7 @@
         "columns": 19,
         "images": 0,
         "drawings": 4,
-        "fragments": 0
+        "fragments": 122
       },
       "minutes": 200,
       "sessions": [
@@ -92,10 +92,10 @@
           "n": 1,
           "label": "Session 1",
           "title": "Analyses serve decisions",
-          "slides": 11,
-          "words": 782,
-          "notes": 10,
-          "notes_ratio": 0.91,
+          "slides": 12,
+          "words": 864,
+          "notes": 11,
+          "notes_ratio": 0.92,
           "activities": 1,
           "styles": 0,
           "slide_minutes": null,
@@ -124,7 +124,7 @@
             "columns": 6,
             "images": 0,
             "drawings": 1,
-            "fragments": 0
+            "fragments": 31
           },
           "minutes": 50,
           "lab_minutes": 25
@@ -134,7 +134,7 @@
           "label": "Session 2",
           "title": "Know the audience",
           "slides": 10,
-          "words": 716,
+          "words": 725,
           "notes": 9,
           "notes_ratio": 0.9,
           "activities": 1,
@@ -165,7 +165,7 @@
             "columns": 2,
             "images": 0,
             "drawings": 1,
-            "fragments": 0
+            "fragments": 30
           },
           "minutes": 50,
           "lab_minutes": 25
@@ -175,7 +175,7 @@
           "label": "Session 3",
           "title": "From findings to claims",
           "slides": 11,
-          "words": 685,
+          "words": 751,
           "notes": 10,
           "notes_ratio": 0.91,
           "activities": 1,
@@ -184,7 +184,7 @@
           "components": {
             "cards": 10,
             "pills": 0,
-            "callouts": 3,
+            "callouts": 5,
             "tables": 1,
             "code": 0,
             "tokens": 0,
@@ -206,7 +206,7 @@
             "columns": 6,
             "images": 0,
             "drawings": 1,
-            "fragments": 0
+            "fragments": 32
           },
           "minutes": 50,
           "lab_minutes": 25
@@ -216,7 +216,7 @@
           "label": "Session 4",
           "title": "Answer first",
           "slides": 12,
-          "words": 732,
+          "words": 751,
           "notes": 11,
           "notes_ratio": 0.92,
           "activities": 1,
@@ -247,7 +247,7 @@
             "columns": 5,
             "images": 0,
             "drawings": 1,
-            "fragments": 0
+            "fragments": 29
           },
           "minutes": 50,
           "lab_minutes": 25
@@ -260,17 +260,17 @@
       "label": "Day 2",
       "title": "Make it clear",
       "slides": 49,
-      "words": 3056,
+      "words": 3166,
       "notes": 44,
       "notes_ratio": 0.9,
       "activities": 5,
       "styles": 0,
       "slide_minutes": null,
       "components": {
-        "cards": 14,
+        "cards": 16,
         "pills": 0,
-        "callouts": 9,
-        "tables": 9,
+        "callouts": 11,
+        "tables": 8,
         "code": 1,
         "tokens": 0,
         "flows": 2,
@@ -288,10 +288,10 @@
         "figures": 7,
         "matrices": 0,
         "timers": 0,
-        "columns": 15,
+        "columns": 16,
         "images": 7,
         "drawings": 4,
-        "fragments": 0
+        "fragments": 98
       },
       "minutes": 200,
       "sessions": [
@@ -300,17 +300,17 @@
           "label": "Session 1",
           "title": "Titles, reference lines and breaks",
           "slides": 12,
-          "words": 811,
+          "words": 785,
           "notes": 11,
           "notes_ratio": 0.92,
           "activities": 1,
           "styles": 0,
           "slide_minutes": null,
           "components": {
-            "cards": 2,
+            "cards": 4,
             "pills": 0,
-            "callouts": 2,
-            "tables": 3,
+            "callouts": 3,
+            "tables": 2,
             "code": 0,
             "tokens": 0,
             "flows": 0,
@@ -328,10 +328,10 @@
             "figures": 4,
             "matrices": 0,
             "timers": 0,
-            "columns": 4,
+            "columns": 5,
             "images": 4,
             "drawings": 1,
-            "fragments": 0
+            "fragments": 21
           },
           "minutes": 50,
           "lab_minutes": 25
@@ -341,7 +341,7 @@
           "label": "Session 2",
           "title": "Annotation and emphasis",
           "slides": 10,
-          "words": 500,
+          "words": 523,
           "notes": 9,
           "notes_ratio": 0.9,
           "activities": 1,
@@ -372,7 +372,7 @@
             "columns": 2,
             "images": 2,
             "drawings": 1,
-            "fragments": 0
+            "fragments": 16
           },
           "minutes": 50,
           "lab_minutes": 25
@@ -382,7 +382,7 @@
           "label": "Session 3",
           "title": "Uncertainty people can use",
           "slides": 10,
-          "words": 588,
+          "words": 668,
           "notes": 9,
           "notes_ratio": 0.9,
           "activities": 1,
@@ -391,7 +391,7 @@
           "components": {
             "cards": 3,
             "pills": 0,
-            "callouts": 2,
+            "callouts": 3,
             "tables": 2,
             "code": 0,
             "tokens": 0,
@@ -413,7 +413,7 @@
             "columns": 4,
             "images": 0,
             "drawings": 1,
-            "fragments": 0
+            "fragments": 29
           },
           "minutes": 50,
           "lab_minutes": 25
@@ -423,7 +423,7 @@
           "label": "Session 4",
           "title": "What would change our mind",
           "slides": 14,
-          "words": 909,
+          "words": 942,
           "notes": 13,
           "notes_ratio": 0.93,
           "activities": 1,
@@ -454,7 +454,7 @@
             "columns": 5,
             "images": 1,
             "drawings": 1,
-            "fragments": 0
+            "fragments": 32
           },
           "minutes": 50,
           "lab_minutes": 25
@@ -467,7 +467,7 @@
       "label": "Day 3",
       "title": "Brief and defend",
       "slides": 46,
-      "words": 3218,
+      "words": 3232,
       "notes": 41,
       "notes_ratio": 0.89,
       "activities": 5,
@@ -476,7 +476,7 @@
       "components": {
         "cards": 19,
         "pills": 0,
-        "callouts": 13,
+        "callouts": 14,
         "tables": 6,
         "code": 2,
         "tokens": 0,
@@ -498,7 +498,7 @@
         "columns": 19,
         "images": 0,
         "drawings": 4,
-        "fragments": 0
+        "fragments": 89
       },
       "minutes": 200,
       "sessions": [
@@ -507,7 +507,7 @@
           "label": "Session 1",
           "title": "The two-page memo",
           "slides": 10,
-          "words": 712,
+          "words": 690,
           "notes": 9,
           "notes_ratio": 0.9,
           "activities": 1,
@@ -538,7 +538,7 @@
             "columns": 4,
             "images": 0,
             "drawings": 1,
-            "fragments": 0
+            "fragments": 20
           },
           "minutes": 50,
           "lab_minutes": 25
@@ -548,7 +548,7 @@
           "label": "Session 2",
           "title": "Significance, value and the stated objective",
           "slides": 12,
-          "words": 912,
+          "words": 980,
           "notes": 11,
           "notes_ratio": 0.92,
           "activities": 1,
@@ -557,7 +557,7 @@
           "components": {
             "cards": 4,
             "pills": 0,
-            "callouts": 4,
+            "callouts": 5,
             "tables": 3,
             "code": 1,
             "tokens": 0,
@@ -579,7 +579,7 @@
             "columns": 7,
             "images": 0,
             "drawings": 1,
-            "fragments": 0
+            "fragments": 30
           },
           "minutes": 50,
           "lab_minutes": 25
@@ -589,7 +589,7 @@
           "label": "Session 3",
           "title": "Spoken briefings",
           "slides": 10,
-          "words": 576,
+          "words": 571,
           "notes": 9,
           "notes_ratio": 0.9,
           "activities": 1,
@@ -620,7 +620,7 @@
             "columns": 4,
             "images": 0,
             "drawings": 1,
-            "fragments": 0
+            "fragments": 15
           },
           "minutes": 50,
           "lab_minutes": 25
@@ -630,7 +630,7 @@
           "label": "Session 4",
           "title": "Handling hard questions",
           "slides": 11,
-          "words": 753,
+          "words": 735,
           "notes": 10,
           "notes_ratio": 0.91,
           "activities": 1,
@@ -661,7 +661,7 @@
             "columns": 4,
             "images": 0,
             "drawings": 1,
-            "fragments": 0
+            "fragments": 24
           },
           "minutes": 50,
           "lab_minutes": 25
@@ -674,7 +674,7 @@
       "label": "Capstone",
       "title": "Capstone project presentations",
       "slides": 14,
-      "words": 638,
+      "words": 632,
       "notes": 13,
       "notes_ratio": 0.93,
       "activities": 0,
@@ -705,7 +705,7 @@
         "columns": 5,
         "images": 0,
         "drawings": 0,
-        "fragments": 0
+        "fragments": 15
       },
       "minutes": null,
       "sessions": []
@@ -717,6 +717,7 @@
       "text": "Analyse a decision context to name the decision maker, options, criteria and the evidence that would change the choice, given a stakeholder request and the completed analysis",
       "level": "Applied",
       "slides": [
+        "day1#course-assumes",
         "day1#the-case",
         "day1#request-is-not-decision",
         "day1#four-parts-of-a-frame",

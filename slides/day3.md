@@ -1,7 +1,7 @@
 ---
 course: "Data Storytelling and Decision Briefings"
 code: "DS-308"
-version: "2027.2.0"
+version: "2027.3.0"
 deck: "day3"
 day: 3
 language: "en"
@@ -28,7 +28,7 @@ Data Science Track · 3 teaching days + capstone day · 4 sessions · 4 labs · 
 *Today*
 
 - **Session 1 · The two-page memo**: A memo the decision maker can act on: recommendation, evidence, uncertainty, alternatives, what to monitor, limits
-- **Session 2 · Significance, value and the stated objective**: A clear effect can be worth less than it costs and an unclear one can be a good bet; decide on expected value, measured on what the decision maker asked for
+- **Session 2 · Significance, value and the stated objective**: Is a clear effect worth its cost, and did the pilot measure what the decision maker asked for? Decide on expected value
 - **Session 3 · Spoken briefings**: A briefing is not the memo read aloud: answer first, signposts, timing, and saying what is not known
 - **Session 4 · Handling hard questions**: Answer, evidence, limit; and when the evidence cannot answer, say so and say how you would find out
 
@@ -74,7 +74,7 @@ Course map: Day 3 of 3, session 1 of 4
 
 - Buy the text-reminder platform and send a reminder before every outpatient appointment, in two phases, with a phone call for patients who have no registered mobile. In the pilot, reminders cut missed appointments by 4.6 points, at about SAR 31 per extra attended visit, under finance's ceiling of SAR 60. We will check the effect every month and return to the committee if it falls below 2.4 points.
 
-- The action first; then the one number, the cost against the test, the protection, the condition
+- Action first; then one number, the cost against the test, the protection, the condition
 
 #### [day3#evidence-points] Each evidence point: one claim, its number, its source
 
@@ -86,7 +86,7 @@ Course map: Day 3 of 3, session 1 of 4
 
 > **The source in brackets** lets a reviewer audit a claim in seconds.
 
-#### [day3#number-ledger] Every number in the memo comes from one list, with its unit and its source
+#### [day3#number-ledger] Every number in the memo comes from one list, with unit and source
 
 *The number ledger*
 
@@ -99,9 +99,9 @@ Course map: Day 3 of 3, session 1 of 4
 
 Four of the 52 rows of `labs/data/ledger.csv`.
 
-#### [day3#trace-every-number] Trace every number before anyone else reads the draft
+#### [day3#trace-every-number] Trace every number in the draft to the ledger
 
-*Lab 3.1, step 4*
+*Before anyone else reads the draft*
 
 ```python
 # file: Lab 3.1
@@ -112,17 +112,17 @@ U.check(not missing,
 ```
 
 - Lists each number with the ledger entry it matches
-- A number with no match is a typo, a rounding the ledger lacks, or a number nobody approved
-- Fix it, or add it to the ledger with its source: never leave it untraced
+- No match: a typo, a rounding the ledger lacks, or a number nobody approved
+- Fix it, or add it to the ledger with its source
 
-#### [day3#monitor-and-limits] What you will monitor, and who could be harmed, are part of the recommendation
+#### [day3#monitor-and-limits] What you will monitor and who could be harmed belong in the recommendation
 
 *Sections 5 and 6*
 
 - **Monitor.** The monthly gap between clinics with and without reminders in phase one; review below 2.4 points two months running. The miss rate of patients without a mobile (24.0% in 2025) must not rise.
-- **Limits and harm.** 11.9% of appointments had no mobile; the pilot could not include them. Calls cost about SAR 289,413 a year and are untested. Dermatology: too few to decide.
+- **Limits and harm.** 11.9% of appointments had no mobile; the pilot could not include them. Calls cost SAR 289,413 a year and are untested. Dermatology: too few to decide.
 
-#### [day3#two-pages] Two pages forces the choices a decision maker would otherwise make for you
+#### [day3#two-pages] Two pages force the choices a decision maker would otherwise make
 
 *The limit is the point*
 
@@ -130,7 +130,7 @@ U.check(not missing,
 - **6** sections
 - **0** numbers outside the ledger
 
-> **What goes wrong.** Filling two pages because they are there. The limit is a ceiling, not a target.
+> **What goes wrong.** Filling two pages because they are there.
 
 #### [day3#check-memo] A number in your draft is not in the ledger. What do you do?
 
@@ -170,9 +170,9 @@ Draft the memo's recommendation and evidence sections from the two-page template
 
 Course map: Day 3 of 3, session 2 of 4
 
-#### [day3#breakeven-recall] The memo's cost line clears yesterday's break-even by 0.1 points
+#### [day3#breakeven-recall] Even at its low end, the pilot only just clears yesterday's break-even
 
-*Recall from Day 2*
+*Before the memo goes out*
 
 - **2.4** points: below it, an extra visit costs over SAR 60
 - **2.5 to 6.6** points fewer missed appointments, the pilot's range
@@ -182,41 +182,46 @@ Two checks: is a clear result a good buy, and was the right thing measured?
 
 #### [day3#significance-vs-value] Significance asks "is it zero?"; value asks "is it worth what it costs?"
 
-*Builds on DS-201: practical significance*
+*Two questions about one result*
 
-- **Significance.** Whether the interval excludes zero. "p < 0.05" is a convention about chance, not about price or size.
+- **Significance.** The interval excludes zero. The p-value says how rare data like this would be if there were no effect; p < 0.05 is a convention about chance, not price or size.
 - **Value.** The gain times what one unit is worth, minus the cost, across the whole interval.
 
-> **Rule.** Decide on expected value, with the interval beside it, not on p < 0.05.
+> **Rule.** Decide on value, with the interval beside it, not on p < 0.05.
 
-#### [day3#clear-not-worth-it] Clear but not worth it: reminders for far-ahead bookings only
+#### [day3#clear-not-worth-it] Remind only the bookings made over 30 days ahead. Would you buy it?
 
-*Lab 3.2, step 1*
+*One of the alternatives*
 
-- **5.8** points fewer missed (0.9 to 10.8): clearly above zero
+- **5.8** points fewer missed (0.9 to 10.8)
 - **22.0%** of appointments are booked over 30 days ahead
 - **SAR 106** per extra visit, against a ceiling of SAR 60
 
-A fixed fee over a fifth of the reminders: almost twice the ceiling per visit.
+**Clear, but not worth it.** The fixed fee falls on a fifth of the reminders: almost twice the ceiling per visit.
 
-#### [day3#unclear-worth-it] Unclear but worth it: the next message in Dermatology
+#### [day3#unclear-worth-it] What would leaving Dermatology out of the rollout save?
 
-*Lab 3.2, step 2*
+*A clinic with an unclear result*
 
 - Dermatology alone: 0.3 points, between −8.1 and 8.8. Not significant
 - With the platform bought, one more message costs SAR 0.07
-- It pays above 0.07 / 60 = **0.12 points**
+- It pays above 100 × 0.07 / 60 = **0.12 points**
 
 - **SAR 70** of messages per 1,000 appointments
 - **SAR 2,760** of visits per 1,000, if it behaves like the cluster
 
-#### [day3#expected-value] Expected value and the chance of a loss use the whole interval
+**Unclear, but worth it.**
 
-*Builds on DS-201: expected value*
+#### [day3#expected-value] How much is the option worth on average, and how often would it lose money?
+
+*The whole interval, priced*
+
+> **Recap.** An expected value is the average result over everything that could happen, weighted by chance.
 
 ```python
 # file: Lab 3.2 · step 4
 net = 60 * gain / 100 * reminders - annual_cost
+# se: the spread behind the interval
 g = rng.normal(gain, se, 10_000)   # plausible gains
 loss = ((60 * g / 100 * reminders - annual_cost) < 0).mean()
 ```
@@ -225,29 +230,29 @@ loss = ((60 * g / 100 * reminders - annual_cost) < 0).mean()
 - Chance of a loss: the share of plausible gains below the break-even
 - On missed appointments: about SAR 630,000 a year; 2 chances in 100 of a loss
 
-#### [day3#stated-objective] The committee asked for visits; the pilot reported missed appointments
+#### [day3#stated-objective] Did the pilot report what the committee asked for?
 
-*Measure what was asked*
+*Back to the request*
 
-- **The proxy.** The missed-appointment rate: easy to count, and the pilot's headline.
-- **The stated objective.** Slots that served a patient: the booked patient came, or the slot went to someone else. Finance pays per visit.
+- **The proxy.** A measure that stands in for the real one. Here the miss rate: easy to count, and the pilot's headline.
+- **The stated objective.** What the decision maker asked for. Here slots that served a patient: the booked patient came, or the slot went to someone else.
 
 > **What goes wrong.** A reminder turns a miss into a cancellation; if nobody takes the slot, no extra patient is seen.
 
-#### [day3#proxy-moved-more] Missed appointments fell 4.6 points; slots that served a patient rose 3.2
+#### [day3#proxy-moved-more] Missed appointments fell 4.6 points. How much did slots that served a patient rise?
 
-*Lab 3.2, step 3*
+*The pilot, counted again*
 
 | In the pilot | Without a reminder | With a reminder |
 | --- | --- | --- |
 | Missed | 18.6% | 14.0% |
 | Cancelled ahead | 2.1% | 6.1% |
 | The booked patient came | 79.3% | 79.9% |
-| Slot served a patient | 80.6% | 83.8% |
+| **Slot served a patient** | **80.6%** | **83.8%** |
 
-Most of the drop became cancellations, and 62% of cancelled slots were refilled. Gain: 3.2 points (1.1 to 5.3).
+The gain is 3.2 points (1.1 to 5.3): most of the drop became cancellations, and 62% of cancelled slots were refilled.
 
-#### [day3#priced-on-objective] On slots served: SAR 44 per extra visit, and about a 1 in 5 chance of falling short
+#### [day3#priced-on-objective] With a gain of 3.2 points, what does a visit cost, and how likely is a loss?
 
 *The same option, priced on what was asked*
 
@@ -260,7 +265,7 @@ Most of the drop became cancellations, and 62% of cancelled slots were refilled.
 
 #### [day3#memo-after-check] What changes in the memo before it goes out
 
-*Lab 3.2, step 5*
+*The memo, revised*
 
 | Section | Session 1 draft | After the check |
 | --- | --- | --- |
@@ -314,17 +319,17 @@ Course map: Day 3 of 3, session 3 of 4
 *Speaking is a different text*
 
 - **The memo.** 578 words, six headings, about fifty numbers. The reader skims, rereads, checks a figure.
-- **The three-minute briefing.** 321 words, five signposts, a handful of round numbers, each said in words a listener can hold.
+- **The three-minute briefing.** 321 words, a handful of round numbers, and five signposts: spoken words such as "first" or "now the condition" that tell the listener where you are.
 
 #### [day3#speaking-rate] Measure your own speaking rate before you write a timed script
 
-*Lab 3.3, step 1*
+*Timing*
 
 - **58** words in the test paragraph
 - **30 s** to read it at meeting pace
 - **116** words a minute: 348 words in three minutes
 
-#### [day3#spoken-structure] Answer, three reasons, one condition, the answer again
+#### [day3#spoken-structure] One structure carries any short briefing
 
 *A spoken structure*
 
@@ -333,13 +338,13 @@ Course map: Day 3 of 3, session 3 of 4
 3. **The condition** what you do not know, and how you will find out
 4. **Close** the answer again, then questions
 
-#### [day3#first-thirty-seconds] In 30 seconds the committee knows what you recommend and why it is affordable
+#### [day3#first-thirty-seconds] The committee hears the recommendation and its price first
 
 *The opening of the reference script*
 
 - "Chief Executive, my recommendation is to buy the text-reminder platform and send a reminder before every outpatient appointment, in two phases. In our pilot, reminders cut missed appointments by about 5 in every 100. Counting only the slots that served a patient, each extra visit cost about SAR 44, under finance's limit of SAR 60."
 
-#### [day3#say-what-is-not-known] Name the gap before the panel finds it, and say how you will close it
+#### [day3#say-what-is-not-known] Name the gap before the panel finds it, and how you will close it
 
 *Saying what is not known*
 
@@ -349,7 +354,7 @@ Course map: Day 3 of 3, session 3 of 4
 
 #### [day3#timed-feedback] Two peers, a timer and three questions after the briefing
 
-*Lab 3.3, steps 4 and 5*
+*Rehearse with listeners*
 
 1. What was the recommendation?
 2. Which number do you remember?
@@ -405,16 +410,16 @@ Course map: Day 3 of 3, session 4 of 4
 
 #### [day3#question-types] Knowing what a question tests tells you which evidence to reach for
 
-*What a challenge tests*
+*What lies behind a question*
 
-| Type | Example from the practice set |
+| Question from the practice set | What it tests |
 | --- | --- |
-| Evidence | How sure are you the effect is not just luck? |
-| Cost | What if the effect is half what the pilot showed? |
-| Scope | What happens to the patients who have no mobile? |
-| Durability | Will the effect last after the first months? |
-| Alternative | Why not remind only appointments booked far ahead? |
-| Unanswerable | Will this reduce emergency admissions? |
+| How sure are you the effect is not just luck? | Evidence |
+| What if the effect is half what the pilot showed? | Cost |
+| What happens to the patients who have no mobile? | Scope |
+| Will the effect last after the first months? | Durability |
+| Why not remind only appointments booked far ahead? | Alternative |
+| Will this reduce emergency admissions? | Unanswerable |
 
 #### [day3#answer-evidence-limit] A direct answer, the evidence, and its limit
 
@@ -425,15 +430,15 @@ Course map: Day 3 of 3, session 4 of 4
 - evidence: The cost passes SAR 60 below 2.4 points; half of 3.2 is 1.6, about SAR 88 per visit.
 - limit: That is why phase one is checked every month before phase two.
 
-#### [day3#evidence-question] "Is it just luck?" is answered by the design, then the range
+#### [day3#evidence-question] "How sure are you the effect is not just luck?"
 
-*Practice question C1*
+*A question about the evidence*
 
 - **Answer.** It is very unlikely to be luck.
 - **Evidence.** Patients were randomised; the effect runs from 2.5 to 6.6 points, all above zero.
 - **Limit.** That rules out chance as the whole story, not a smaller effect after rollout.
 
-#### [day3#cannot-be-answered] "We do not know, and here is how we would find out"
+#### [day3#cannot-be-answered] "Will this reduce emergency admissions?"
 
 *The question the evidence cannot answer*
 
@@ -445,7 +450,7 @@ Course map: Day 3 of 3, session 4 of 4
 
 *When the tone is hard*
 
-- Repeat the question in neutral words if it helps you and the room
+- Repeat the question in neutral words if it helps
 - Give the direct answer in the first sentence, even if it is "no"
 - Do not defend the analysis; show the evidence and its limit
 - Bridge back to the recommendation in one sentence, then stop
@@ -455,10 +460,10 @@ Course map: Day 3 of 3, session 4 of 4
 *The capstone case*
 
 - The tool ran on 36 of 110 bus routes last term
-- One person wants it everywhere, one asks if it pays for its licence, one hears that village rides got longer
+- One wants it everywhere, one asks if it pays, one hears that village rides got longer
 - Twelve findings of mixed value, a routes file, costs and a rule on the longest ride
 
-- **You submit.** A public GitHub repository with the two-page memo, the source charts, the number ledger and the memo's drafting history. Then a ten-minute briefing and five minutes of questions.
+- **You submit.** A public GitHub repository with the memo, charts, number ledger and drafting history. Then a ten-minute briefing and five minutes of questions.
 
 #### [day3#check-hard-questions] How do you answer a question the evidence cannot answer?
 

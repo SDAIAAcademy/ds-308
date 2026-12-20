@@ -2,9 +2,9 @@
   "v": 1,
   "engine": "1.1.1",
   "build": {
-    "at": "2026-12-15T07:32:32Z",
-    "version": "2027.2.0",
-    "commit": "ccd28a6"
+    "at": "2026-12-20T00:04:08Z",
+    "version": "2027.3.0",
+    "commit": "bb87211"
   },
   "lang": "en",
   "dir": "ltr",
@@ -15,7 +15,7 @@
   "course": {
     "id": "ds-308",
     "code": "DS-308",
-    "version": "2027.2.0",
+    "version": "2027.3.0",
     "title": "Data Storytelling and Decision Briefings",
     "tagline": "Turn a finished analysis into a recommendation a decision maker can act on, in two pages and ten minutes",
     "description": "Participants turn a completed analysis into a recommendation a decision maker can act on. Analysts at a fictional regional public health cluster (the case organisation) have finished a study of missed outpatient appointments and a text-reminder pilot. Participants frame the decision, build an answer-first storyline from fourteen findings of mixed value, redesign exploratory charts to explain, state uncertainty in plain Arabic and English, weigh whether a result is worth its cost on the measure the committee asked for, write a two-page decision memo and give an assessed live briefing to a panel playing the cluster's executives. Chart construction is DS-203.",
@@ -548,7 +548,7 @@
             "n": 2,
             "label": "Session 2",
             "title": "Significance, value and the stated objective",
-            "summary": "A clear effect can be worth less than it costs and an unclear one can be a good bet; decide on expected value, measured on what the decision maker asked for",
+            "summary": "Is a clear effect worth its cost, and did the pilot measure what the decision maker asked for? Decide on expected value",
             "outcomes": [
               "Tell whether a result is significant from whether it is worth its cost",
               "Weigh an option by expected value and the chance of a loss, using the interval",
