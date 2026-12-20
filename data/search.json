@@ -2,9 +2,9 @@
   "v": 1,
   "engine": "1.1.2",
   "build": {
-    "at": "2026-12-20T08:48:40Z",
-    "version": "2027.4.0",
-    "commit": "fbe8b8a"
+    "at": "2026-12-20T13:32:21Z",
+    "version": "2027.5.0",
+    "commit": "bfb9287"
   },
   "lang": "en",
   "dir": "ltr",
@@ -123,7 +123,7 @@
       "n": 13,
       "session": 1,
       "title": "Framing is judgement: the first lab is done without an assistant",
-      "text": "AI policy in the labs Framing is judgement: the first lab is done without an assistant AI-off Lab 1.1 and the supervised rewrite of the assessment AI-tutor Feedback on your drafts in the other labs; you write, it comments AI-full Polishing the capstone memo, with every number checked and logged",
+      "text": "AI policy in the labs Framing is judgement: the first lab is done without an assistant AI-off Lab 1.1: you frame the decision before any assistant does AI-tutor Feedback on your drafts in the other labs; you write, it comments AI-full Polishing the capstone memo, with every number checked and logged",
       "href": "../slides/day1.html#framing-is-ai-off"
     },
     {
@@ -1311,7 +1311,7 @@
       "n": 2,
       "session": 0,
       "title": "How the day runs",
-      "text": "Capstone How the day runs Supervised rewrite without AI: a findings list turned into a one-page answer-first summary Final preparation a last rehearsal of the ten-minute briefing, the charts on this screen Briefings ten minutes each, then five minutes of questions from the panel Review and closing the panel's review, what comes next",
+      "text": "Capstone How the day runs Final preparation a last rehearsal of the ten-minute briefing, the charts on this screen Briefings ten minutes each, then five minutes of questions from the panel Review and closing the panel's review, what comes next",
       "href": "../slides/capstone.html#agenda"
     },
     {
@@ -1346,8 +1346,8 @@
       "id": "course-result",
       "n": 6,
       "session": 0,
-      "title": "Three assessed pieces make the course result",
-      "text": "The course result Three assessed pieces make the course result 20% the supervised rewrite: 45 minutes, without AI 35% the decision memo, on the rubric 45% the live briefing and questions, two assessors Passing. 70% overall, and at least 60% on the live briefing.",
+      "title": "Two assessed pieces make the course result",
+      "text": "The course result Two assessed pieces make the course result 45% the decision memo, on the rubric 55% the live briefing and questions, two assessors Passing. 70% overall, and at least 60% on the live briefing.",
       "href": "../slides/capstone.html#course-result"
     },
     {

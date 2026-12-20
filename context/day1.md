@@ -1,7 +1,7 @@
 ---
 course: "Data Storytelling and Decision Briefings"
 code: "DS-308"
-version: "2027.4.0"
+version: "2027.5.0"
 deck: "day1"
 day: 1
 language: "en"
@@ -139,7 +139,7 @@ Booked under 7 days ahead: 11.4% missed. Booked over 30 days ahead: 27.4% missed
 
 *AI policy in the labs*
 
-- **AI-off.** Lab 1.1 and the supervised rewrite of the assessment
+- **AI-off.** Lab 1.1: you frame the decision before any assistant does
 - **AI-tutor.** Feedback on your drafts in the other labs; you write, it comments
 - **AI-full.** Polishing the capstone memo, with every number checked and logged
 

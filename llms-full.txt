@@ -1,7 +1,7 @@
 ---
 course: "Data Storytelling and Decision Briefings"
 code: "DS-308"
-version: "2027.4.0"
+version: "2027.5.0"
 scope: "course"
 language: "en"
 view: "trainee"
@@ -155,7 +155,7 @@ Booked under 7 days ahead: 11.4% missed. Booked over 30 days ahead: 27.4% missed
 
 *AI policy in the labs*
 
-- **AI-off.** Lab 1.1 and the supervised rewrite of the assessment
+- **AI-off.** Lab 1.1: you frame the decision before any assistant does
 - **AI-tutor.** Feedback on your drafts in the other labs; you write, it comments
 - **AI-full.** Polishing the capstone memo, with every number checked and logged
 
@@ -1579,7 +1579,6 @@ Data Science Track · 3 teaching days + capstone day · 10 min talk and demo · 
 
 *Capstone*
 
-- **Supervised rewrite**: without AI: a findings list turned into a one-page answer-first summary
 - **Final preparation**: a last rehearsal of the ten-minute briefing, the charts on this screen
 - **Briefings**: ten minutes each, then five minutes of questions from the panel
 - **Review and closing**: the panel's review, what comes next
@@ -1619,13 +1618,12 @@ Data Science Track · 3 teaching days + capstone day · 10 min talk and demo · 
 | Every number traced to the ledger | 10% |
 | The briefing and the answers | 20% |
 
-#### [capstone#course-result] Three assessed pieces make the course result
+#### [capstone#course-result] Two assessed pieces make the course result
 
 *The course result*
 
-- **20%** the supervised rewrite: 45 minutes, without AI
-- **35%** the decision memo, on the rubric
-- **45%** the live briefing and questions, two assessors
+- **45%** the decision memo, on the rubric
+- **55%** the live briefing and questions, two assessors
 
 > **Passing.** 70% overall, and at least 60% on the live briefing.
 

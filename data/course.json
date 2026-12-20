@@ -2,9 +2,9 @@
   "v": 1,
   "engine": "1.1.2",
   "build": {
-    "at": "2026-12-20T08:48:40Z",
-    "version": "2027.4.0",
-    "commit": "fbe8b8a"
+    "at": "2026-12-20T13:32:21Z",
+    "version": "2027.5.0",
+    "commit": "bfb9287"
   },
   "lang": "en",
   "dir": "ltr",
@@ -15,7 +15,7 @@
   "course": {
     "id": "ds-308",
     "code": "DS-308",
-    "version": "2027.4.0",
+    "version": "2027.5.0",
     "title": "Data Storytelling and Decision Briefings",
     "tagline": "Turn a finished analysis into a recommendation a decision maker can act on, in two pages and ten minutes",
     "description": "Participants turn a completed analysis into a recommendation a decision maker can act on. Analysts at a fictional regional public health cluster (the case organisation) have finished a study of missed outpatient appointments and a text-reminder pilot. Participants frame the decision, build an answer-first storyline from fourteen findings of mixed value, redesign exploratory charts to explain, state uncertainty in plain Arabic and English, weigh whether a result is worth its cost on the measure the committee asked for, write a two-page decision memo and give an assessed live briefing to a panel playing the cluster's executives. Chart construction is DS-203.",
