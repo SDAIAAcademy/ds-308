@@ -58,9 +58,9 @@ and to share it with the trainer.
 the other labs: a free hosted model when a key is set, a rule-based stand-in otherwise. AI-full for polishing the
 capstone memo, provided every number is traced to the ledger. The briefing and its answers are unaided.
 
-**Responsible use.** All data is synthetic and patient-level rows never reach a memo: only aggregated figures, with
-small cells suppressed. Every number in a memo traces to a ledger with its source, and every memo states its
-limits and who could be harmed by the recommendation.
+**Responsible use.** The health cluster, its patients and its costs are made up for teaching. Lab 1.3 includes a
+finding about a group so small that it could point to a person, and participants practise leaving it out. The memo
+template has a section for limits and for the people a recommendation could leave behind.
 
 <!-- academy:labs -->
 ## Labs
