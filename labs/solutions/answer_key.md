@@ -39,7 +39,7 @@ reference answers the safety-net cells load are in `labs/data/reference/`.
 | Dermatology shows no effect: a small, noisy subgroup | F03 | Labs 1.3 and 2.4 |
 | The effect fades in weeks 9 to 12 | F10, `week` | Labs 1.2, 2.2 and 2.4 |
 | Patients without a mobile were excluded from the pilot | F05 | Labs 1.2, 2.4 and 3.1 |
-| The July jump in the monthly report is a change of definition | `monthly_report.csv` | Lab 2.1 step 4 |
+| About half of the July jump in the monthly report is a change of definition (2.3 of 4.3 points) | `monthly_report.csv` | Lab 2.1 step 4 |
 | The total rises while every booking band falls: a mix shift | `phase_one_bands.csv` | Day 2 Session 4; Day 3 review |
 | The miss rate moved more than slots that served a patient | `pilot.csv` `status`, `slot_refilled` | Lab 3.2 step 3 |
 | A significant option that is not worth it; an unclear one that is | `pilot.csv` `lead_days`, `clinic` | Lab 3.2 steps 1 and 2 |

@@ -4,7 +4,7 @@
 
 Corrections after a check of every figure and statement against the full run of the labs. No measured number, lab computation, data table, checkpoint key or practice-bank key changed.
 
-- Corrected: the title of the rebuilt monthly report (`series-break-after`, Lab 2.1) now says that about half of the July jump is a new definition of missed. It said that the jump was not more patients missing, but 2.0 of the 4.3 points are a rise on the old definition. The task, the solution and the change notes of Lab 2.1 say the same.
+- Corrected: the title of the rebuilt monthly report (`series-break-after`, Lab 2.1) now says that about half of the July jump is a new definition of missed. It said that the jump was not more patients missing, but 2.0 of the 4.3 points are a rise on the old definition. The task, the solution, the change notes and the answer key of Lab 2.1 say the same.
 - Corrected: two model answers in the solution of Lab 3.4. U2 says that most of the gain is refilled slots; U5 says that the case is a bet with a positive expected value and about a 1 in 5 chance of falling short.
 - Corrected: word counts. The reference memo has 571 words (`two-pages`, `not-the-memo-aloud`, the answer key, checkpoint 1 of Lab 3.3); the script in the solution of Lab 3.3 has 331 words, 2.9 minutes.
 - Corrected, trainer notes: `say-what-is-not-known` no longer says that its passage is in the reference script; `mix-shift-total` no longer says that the new booking rule opened appointments up to 60 days ahead, since bookings already ran to 75 days.
