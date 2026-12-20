@@ -1,7 +1,7 @@
 ---
 course: "Data Storytelling and Decision Briefings"
 code: "DS-308"
-version: "2027.3.0"
+version: "2027.4.0"
 deck: "capstone"
 day: 4
 language: "en"

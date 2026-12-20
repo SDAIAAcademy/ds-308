@@ -1,7 +1,7 @@
 ---
 course: "Data Storytelling and Decision Briefings"
 code: "DS-308"
-version: "2027.3.0"
+version: "2027.4.0"
 deck: "day3"
 day: 3
 language: "en"
@@ -126,7 +126,7 @@ U.check(not missing,
 
 *The limit is the point*
 
-- **578** words in the reference memo
+- **571** words in the reference memo
 - **6** sections
 - **0** numbers outside the ledger
 
@@ -318,8 +318,8 @@ Course map: Day 3 of 3, session 3 of 4
 
 *Speaking is a different text*
 
-- **The memo.** 578 words, six headings, about fifty numbers. The reader skims, rereads, checks a figure.
-- **The three-minute briefing.** 321 words, a handful of round numbers, and five signposts: spoken words such as "first" or "now the condition" that tell the listener where you are.
+- **The memo.** 571 words, six headings, about fifty numbers. The reader skims, rereads, checks a figure.
+- **The three-minute briefing.** 331 words, a handful of round numbers, and five signposts: spoken words such as "first" or "now the condition" that tell the listener where you are.
 
 #### [day3#speaking-rate] Measure your own speaking rate before you write a timed script
 

@@ -683,7 +683,7 @@ def day2_references(base, pil, N, mobile_share):
                  "the line labelled where it ends", "axis titles in words"],
         "report": ["the line broken in July, where the definition of missed changed",
                    "each segment labelled with its definition", "a labelled rule at the month of the change",
-                   "title says the jump is a change of definition, not of patients"]})
+                   "title says how much of the jump is a change of definition"]})
     rows = []
     for name, (a, b) in {"Weeks 1-4": (1, 4), "Weeks 5-8": (5, 8), "Weeks 9-12": (9, 12)}.items():
         part = [r for r in pil if a <= r["week"] <= b]
@@ -751,7 +751,7 @@ def series_break(base) -> dict:
 def mix_shift(base):
     """A rehearsal for reading monitoring after rollout (Day 2 Session 4; synthetic): the first quarter of phase one
     against the last quarter of 2025, by booking lead time. Phase one reminds in half the clinics, and a new booking
-    rule opened appointments up to 60 days ahead, so far more appointments were booked over 30 days ahead."""
+    rule opened more appointments far ahead, so far more were booked over 30 days ahead."""
     q4 = [r for r in base if r["month"] in ("2025-10", "2025-11", "2025-12")]
     next_share = {"under 7 days": 0.14, "7 to 14 days": 0.17, "15 to 30 days": 0.24, "over 30 days": 0.45}
     n_next, rows = 7_600, []
@@ -849,7 +849,7 @@ def capstone():
     cf = [
         ("K01", f"On the {n1} re-routed routes, the average daily ride changed by {C['ride_did']} minutes against the "
                 f"{n0} unchanged routes (95% interval {C['ride_lo']} to {C['ride_hi']})."),
-        ("K02", f"On rural re-routed routes the change was {C['rural_did']} minutes."),
+        ("K02", f"On rural re-routed routes the change was {C['rural_did']} minutes against unchanged rural routes."),
         ("K03", f"Students riding more than 60 minutes on rural re-routed routes went from {long_b} to {long_a}."),
         ("K04", f"On-time arrival changed by {C['on_time_did']} points on re-routed routes against unchanged ones."),
         ("K05", f"Running costs of the re-routed routes fell by SAR {saving_term:,} over the 90-day term."),

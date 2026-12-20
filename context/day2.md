@@ -1,7 +1,7 @@
 ---
 course: "Data Storytelling and Decision Briefings"
 code: "DS-308"
-version: "2027.3.0"
+version: "2027.4.0"
 deck: "day2"
 day: 2
 language: "en"
@@ -141,7 +141,7 @@ Three months were counted both ways while the systems overlapped: the new defini
 
 *The report, rebuilt*
 
-Figure: Line chart titled: the July jump is a new definition of missed, not more patients missing. Two separate segments, January to June labelled no-shows only and July to December labelled no-shows and late cancellations, with a dashed rule at July labelled new booking system
+Figure: Line chart titled: about half of the July jump is a new definition of missed. Two separate segments, January to June labelled no-shows only and July to December labelled no-shows and late cancellations, with a dashed rule at July labelled new booking system
 
 #### [day2#check-series-break] How should the report show a change of definition?
 
@@ -151,7 +151,7 @@ Figure: Line chart titled: the July jump is a new definition of missed, not more
 
 - A. One joined line, with the change of definition explained in a footnote below it
 - B. A break in July, each definition labelled, and about 2.5 points named as the new count
-- C. One line, with 2.5 points subtracted from every month from July
+- C. One line, with 2.5 points subtracted from July on and no note saying so
 - D. Only January to June on the chart, so that the two definitions never meet
 
 #### [day2#lab-2-1] A finding title, a reference line and a labelled break
@@ -501,7 +501,7 @@ Every band fell by 0.9 to 1.9 points. The total rose 1.1 points, because booking
 - A. One month in which the effect is 2.1 points
 - B. An effect of 3.5 points, below the pilot's 4.6
 - C. An effect below 2.4 points for two months in a row
-- D. A fall in patient satisfaction with the messages
+- D. A slight fall in patient satisfaction with the messages
 
 #### [day2#lab-2-4] Assumptions and the reversal point
 

@@ -1,10 +1,10 @@
 {
   "v": 1,
-  "engine": "1.1.1",
+  "engine": "1.1.2",
   "build": {
-    "at": "2026-12-20T00:04:08Z",
-    "version": "2027.3.0",
-    "commit": "bb87211"
+    "at": "2026-12-20T08:48:40Z",
+    "version": "2027.4.0",
+    "commit": "fbe8b8a"
   },
   "lang": "en",
   "dir": "ltr",
@@ -564,7 +564,7 @@
       "n": 14,
       "session": 1,
       "title": "How should the report show a change of definition?",
-      "text": "Checkpoint How should the report show a change of definition? The published rate rose from 20.0% in June to 24.3% in July, when late cancellations began to count as missed. Months counted both ways differ by 2.5 points. What should the chart show? One joined line, with the change of definition explained in a footnote below it A break in July, each definition labelled, and about 2.5 points named as the new count One line, with 2.5 points subtracted from every month from July Only January to June on the chart, so that the two definitions never meet",
+      "text": "Checkpoint How should the report show a change of definition? The published rate rose from 20.0% in June to 24.3% in July, when late cancellations began to count as missed. Months counted both ways differ by 2.5 points. What should the chart show? One joined line, with the change of definition explained in a footnote below it A break in July, each definition labelled, and about 2.5 points named as the new count One line, with 2.5 points subtracted from July on and no note saying so Only January to June on the chart, so that the two definitions never meet",
       "href": "../slides/day2.html#check-series-break"
     },
     {
@@ -852,7 +852,7 @@
       "n": 46,
       "session": 4,
       "title": "Which result should reverse the recommendation?",
-      "text": "Checkpoint Which result should reverse the recommendation? Finance's ceiling is SAR 60 per extra attended visit, which the pilot's costs reach at an effect of 2.4 points. After rollout, which result should send you back to the committee? One month in which the effect is 2.1 points An effect of 3.5 points, below the pilot's 4.6 An effect below 2.4 points for two months in a row A fall in patient satisfaction with the messages",
+      "text": "Checkpoint Which result should reverse the recommendation? Finance's ceiling is SAR 60 per extra attended visit, which the pilot's costs reach at an effect of 2.4 points. After rollout, which result should send you back to the committee? One month in which the effect is 2.1 points An effect of 3.5 points, below the pilot's 4.6 An effect below 2.4 points for two months in a row A slight fall in patient satisfaction with the messages",
       "href": "../slides/day2.html#check-reversal"
     },
     {
@@ -978,7 +978,7 @@
       "n": 11,
       "session": 1,
       "title": "Two pages force the choices a decision maker would otherwise make",
-      "text": "The limit is the point Two pages force the choices a decision maker would otherwise make 578 words in the reference memo 6 sections 0 numbers outside the ledger What goes wrong. Filling two pages because they are there.",
+      "text": "The limit is the point Two pages force the choices a decision maker would otherwise make 571 words in the reference memo 6 sections 0 numbers outside the ledger What goes wrong. Filling two pages because they are there.",
       "href": "../slides/day3.html#two-pages"
     },
     {
@@ -1122,7 +1122,7 @@
       "n": 27,
       "session": 3,
       "title": "A briefing is not the memo read aloud: a listener cannot go back",
-      "text": "Speaking is a different text A briefing is not the memo read aloud: a listener cannot go back The memo 578 words, six headings, about fifty numbers. The reader skims, rereads, checks a figure. The three-minute briefing 321 words, a handful of round numbers, and five signposts: spoken words such as \"first\" or \"now the condition\" that tell the listener where you are.",
+      "text": "Speaking is a different text A briefing is not the memo read aloud: a listener cannot go back The memo 571 words, six headings, about fifty numbers. The reader skims, rereads, checks a figure. The three-minute briefing 331 words, a handful of round numbers, and five signposts: spoken words such as \"first\" or \"now the condition\" that tell the listener where you are.",
       "href": "../slides/day3.html#not-the-memo-aloud"
     },
     {

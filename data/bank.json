@@ -6,7 +6,7 @@
     "code": "DS-308",
     "title": "Data Storytelling and Decision Briefings",
     "lang": "en",
-    "version": "2027.3.0"
+    "version": "2027.4.0"
   },
   "questions": [
     {
@@ -165,7 +165,7 @@
       "options": [
         "One joined line, with the change of definition explained in a footnote below it",
         "A break in July, each definition labelled, and about 2.5 points named as the new count",
-        "One line, with 2.5 points subtracted from every month from July",
+        "One line, with 2.5 points subtracted from July on and no note saying so",
         "Only January to June on the chart, so that the two definitions never meet"
       ],
       "correct": [
@@ -256,14 +256,14 @@
         "One month in which the effect is 2.1 points",
         "An effect of 3.5 points, below the pilot's 4.6",
         "An effect below 2.4 points for two months in a row",
-        "A fall in patient satisfaction with the messages"
+        "A slight fall in patient satisfaction with the messages"
       ],
       "correct": [
         2
       ],
       "explanation": "It uses the break-even that the criterion sets, and asks for a sustained result rather than one noisy month.",
       "misconceptions": [
-        "Treats one noisy month as a trend: a single month of a few thousand appointments moves by chance",
+        "Treats one noisy month as a trend: the effect in a single month moves by chance",
         "Confuses a smaller effect with a failed one: 3.5 points still passes the test",
         "",
         "Uses a measure that is not the criterion: satisfaction is not the cost test"
@@ -975,7 +975,7 @@
       "options": [
         "The paragraph works: the main number came through intact",
         "The reader was not paying attention during the test",
-        "Add the confidence interval in brackets after the number",
+        "Add the words 'confidence interval' in brackets after the number",
         "The range did not come through: put it in the same sentence"
       ],
       "correct": [
